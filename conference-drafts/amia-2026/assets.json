@@ -1,5 +1,5 @@
 {
-  "storage": "JIMINU result store; existing bytes read only. No JIMINX access. All stills resized only; no crop, grade or AI edit.",
+  "storage": "JIMINU result store; existing verified bytes read only. No JIMINX access. Zero cropping, grading, retouching, or new AI inference; high-resolution Lanczos derivatives exported directly from approved masters (1344x1008 for Counter Attack -> 199 ppi; 1122x816 for Fatty's Day Off -> 171 ppi) so poster.pdf stays below the 1 MiB repository check while exceeding 170 ppi across every print image.",
   "assets": [
     {
       "asset": "assets/counter-source-074.jpg",
@@ -12,18 +12,18 @@
         1920,
         1440
       ],
-      "draft_dimensions": [
-        960,
-        720
+      "print_dimensions_px": [
+        1344,
+        1008
       ],
-      "sha256": "89ad75ed74f5b8b45343aeefeb59752ef4129b24c4ec9f688b94abec926ddac1",
+      "sha256": "ae18da388e3fe71f4eaeacb94902a1b0f796c3aa08ed8b65422c6fd900dc8447",
       "approval": "T182 approved 2026-09-30; exact master only",
       "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
     },
     {
       "asset": "assets/counter-result-074.jpg",
       "title": "Counter Attack (1976)",
-      "role": "original luma plus inferred chroma across entire frame",
+      "role": "original brightness plus inferred color across entire frame",
       "frame_index_zero_based": 74,
       "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
       "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
@@ -31,11 +31,11 @@
         1920,
         1440
       ],
-      "draft_dimensions": [
-        960,
-        720
+      "print_dimensions_px": [
+        1344,
+        1008
       ],
-      "sha256": "2e981c447cce5e53066174f21d54fa6e0e34fba64336994a2b9a0712b1cfdc73",
+      "sha256": "97a209e27246537b87109903c8213455e23cb66e9f7bd029261f2b6dd7a7bc3d",
       "approval": "T182 approved 2026-09-30; exact master only",
       "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
     },
@@ -50,18 +50,18 @@
         1920,
         1440
       ],
-      "draft_dimensions": [
-        960,
-        720
+      "print_dimensions_px": [
+        1344,
+        1008
       ],
-      "sha256": "49ba7c64e13fd91b9ca6c6b59552b13b8686df027f15809e049800c8ace0bc10",
+      "sha256": "fea212443b3901a4467896d631159639c7b5ffded9305b6ebef4a5e2e5aaaec1",
       "approval": "T182 approved 2026-09-30; exact master only",
       "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
     },
     {
       "asset": "assets/counter-result-112.jpg",
       "title": "Counter Attack (1976)",
-      "role": "original luma plus inferred chroma across entire frame",
+      "role": "original brightness plus inferred color across entire frame",
       "frame_index_zero_based": 112,
       "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
       "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
@@ -69,89 +69,133 @@
         1920,
         1440
       ],
-      "draft_dimensions": [
-        960,
-        720
+      "print_dimensions_px": [
+        1344,
+        1008
       ],
-      "sha256": "e4d037edff8678133cec2cbc159653c6e8b31d91ae259a115de8aa61f073e65f",
+      "sha256": "fa6efdd0dcffa459357fb579a74f8d5d6e35fb7372b1e930643fcabb94e32265",
       "approval": "T182 approved 2026-09-30; exact master only",
       "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
     },
     {
-      "asset": "assets/tinterillo-source-080.jpg",
-      "title": "El Tinterillo",
-      "role": "original 16mm scan",
-      "frame_number_one_based": 80,
-      "input": "DIFFUSION UPSCALING/runs/inputs/tinterillo_stairs_coverage_whole_20260908/FG_01_rec709/FG_01.00000080.png",
-      "input_sha256": "26ee2a40dc0c202a07c088265008710c70b41ab1b9fb8e2abe776221cf419c2b",
+      "asset": "assets/fdo-source-1962.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "original nitrate scan (severe bloom over heads and decayed edges)",
+      "stream_frame_number": 1962,
+      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1962.png",
+      "input_sha256": "3e7d821041145c07259c232cef99a08f3db00e112af5387f5d368e9b746882fe",
       "decoded_dimensions": [
-        1920,
-        1080
+        1408,
+        1024
       ],
-      "draft_dimensions": [
-        768,
-        432
+      "print_dimensions_px": [
+        1122,
+        816
       ],
-      "sha256": "ba18f031da9ea3e194d8034c3efa16bf9c1d224658513562a79cbbe4bfb8ddab",
-      "approval": "Q47 approved 2026-09-26, submitted revision 1; 768x432",
-      "publication": "Fabio: Tinterillo OK, 2026-11-15 task"
+      "sha256": "8ba47bde2707ad258ef8db89aee221a65ed9533d9dc92f832d8270869445911d",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
     },
     {
-      "asset": "assets/tinterillo-result-080.jpg",
-      "title": "El Tinterillo",
-      "role": "whole generated picture; declared Q47 tone blend and dissolve",
-      "frame_number_one_based": 80,
-      "input": "DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv",
-      "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
+      "asset": "assets/fdo-healed-1962.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "selective local healing (60.5% original scan pixels bit-identical outside repair mask)",
+      "stream_frame_number": 1962,
+      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/3f3e95ec9ff24217a4f4170c88d6135c/final_1962.png",
+      "input_sha256": "8b8ab9323de2b031aa8e895a35df16ab3d474a4bbcdeffbf5cb8490aebb252da",
       "decoded_dimensions": [
-        768,
-        432
+        1408,
+        1024
       ],
-      "draft_dimensions": [
-        768,
-        432
+      "print_dimensions_px": [
+        1122,
+        816
       ],
-      "sha256": "ff9e1db5388dd163c870f497fcfc57c9cddb644aee6f694d9f3bcaa31f09ecfd",
-      "approval": "Q47 approved 2026-09-26, submitted revision 1; 768x432",
-      "publication": "Fabio: Tinterillo OK, 2026-11-15 task"
+      "sha256": "5c8b166ea964002f8d1b16e18421a3462308e37ff3e319e6fd740b550f824033",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
     },
     {
-      "asset": "assets/tinterillo-source-480.jpg",
-      "title": "El Tinterillo",
-      "role": "original 16mm scan",
-      "frame_number_one_based": 480,
-      "input": "DIFFUSION UPSCALING/runs/inputs/tinterillo_stairs_coverage_whole_20260908/FG_01_rec709/FG_01.00000480.png",
-      "input_sha256": "507a0a3991393df2891ab1276729c53a65c009bf1a27b6b55cdfe25b47128ada",
+      "asset": "assets/fdo-mask-1962.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "diagnostic provenance overlay showing exact repair support (39.5% generated pixels tinted rust)",
+      "stream_frame_number": 1962,
+      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/4a8ff3f214fb4996a08bb63d95334257/support_1962.png",
+      "input_sha256": "9eeff88295aa051a85da204c1a57f798a2d70bb51742e6ccf3773aaea7e61bf2",
       "decoded_dimensions": [
-        1920,
-        1080
+        1408,
+        1024
       ],
-      "draft_dimensions": [
-        768,
-        432
+      "print_dimensions_px": [
+        1122,
+        816
       ],
-      "sha256": "c2f1b0f46c93bb6c8e84a0ad00158f774fff189efea4de11fa5583fe4109c28e",
-      "approval": "Q47 approved 2026-09-26, submitted revision 1; 768x432",
-      "publication": "Fabio: Tinterillo OK, 2026-11-15 task"
+      "sha256": "c2ccf00c5f540e5252733245caac6cc6e3db6f1f80199a8dff66ce7b44c3814a",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
     },
     {
-      "asset": "assets/tinterillo-result-480.jpg",
-      "title": "El Tinterillo",
-      "role": "whole generated picture; declared Q47 tone blend and dissolve",
-      "frame_number_one_based": 480,
-      "input": "DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv",
-      "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
+      "asset": "assets/fdo-neighbor-1944.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "intact surrounding exposure immediately before two-frame whiteout gap",
+      "stream_frame_number": 1944,
+      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1944.png",
+      "input_sha256": "ace176aa6d53fd6ae2717ba5ace8341908644070b86aca48e195521e4e4fb060",
       "decoded_dimensions": [
-        768,
-        432
+        1408,
+        1024
       ],
-      "draft_dimensions": [
-        768,
-        432
+      "print_dimensions_px": [
+        1122,
+        816
       ],
-      "sha256": "ea9f09f813587ce59f366ab6fa142d4038c3d9452634fcbbd4f02d14bbe168db",
-      "approval": "Q47 approved 2026-09-26, submitted revision 1; 768x432",
-      "publication": "Fabio: Tinterillo OK, 2026-11-15 task"
+      "sha256": "9a8bc00629568957a979ce8776ea1da0947f868f06b5bfa7385060465ce86a27",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+    },
+    {
+      "asset": "assets/fdo-source-1946.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "original nitrate scan (99.9% whiteout during arm-and-hat gesture)",
+      "stream_frame_number": 1946,
+      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1946.png",
+      "input_sha256": "b460464dd0f2544af2f9b09de54b68a5cd123120932a8c8ad82a41bf6028aaa7",
+      "decoded_dimensions": [
+        1408,
+        1024
+      ],
+      "print_dimensions_px": [
+        1122,
+        816
+      ],
+      "sha256": "d15e9dd72c952e2baae916d4966029162ec2a0e6f1302aa9d613bb52d0d501e7",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+    },
+    {
+      "asset": "assets/fdo-rebuilt-1946.jpg",
+      "title": "Fatty's Day Off (Keystone, 1913)",
+      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+      "role": "missing exposure rebuilt locally from surrounding frames 1944 and 1949",
+      "stream_frame_number": 1946,
+      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/9a10c5e6a22c4c3d842e6eac130513a3/final_1946.png",
+      "input_sha256": "f117418959af62ca55654a2e1c4e1d9afbbe0d81d0bbf5f86b2a19e925b7ba9b",
+      "decoded_dimensions": [
+        1408,
+        1024
+      ],
+      "print_dimensions_px": [
+        1122,
+        816
+      ],
+      "sha256": "933ac2987dadf1b8bcb2ea2504857d64e783464ef90332fcdd28c30eb050bea3",
+      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
     }
   ]
 }

@@ -11,39 +11,135 @@
       "images": [
         {
           "src": "assets/counter-source-074.jpg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 1344,
+          "naturalHeight": 1008,
+          "renderedInches": [
+            6.75,
+            5.063
+          ],
+          "effectivePpiX": 199.1,
+          "effectivePpiY": 199.1
         },
         {
           "src": "assets/counter-result-074.jpg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 1344,
+          "naturalHeight": 1008,
+          "renderedInches": [
+            6.75,
+            5.063
+          ],
+          "effectivePpiX": 199.1,
+          "effectivePpiY": 199.1
         },
         {
           "src": "assets/counter-source-112.jpg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 1344,
+          "naturalHeight": 1008,
+          "renderedInches": [
+            6.75,
+            5.063
+          ],
+          "effectivePpiX": 199.1,
+          "effectivePpiY": 199.1
         },
         {
           "src": "assets/counter-result-112.jpg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 1344,
+          "naturalHeight": 1008,
+          "renderedInches": [
+            6.75,
+            5.063
+          ],
+          "effectivePpiX": 199.1,
+          "effectivePpiY": 199.1
         },
         {
-          "src": "assets/tinterillo-source-080.jpg",
-          "loaded": true
+          "src": "assets/fdo-source-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
         },
         {
-          "src": "assets/tinterillo-result-080.jpg",
-          "loaded": true
+          "src": "assets/fdo-healed-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
         },
         {
-          "src": "assets/tinterillo-source-480.jpg",
-          "loaded": true
+          "src": "assets/fdo-mask-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
         },
         {
-          "src": "assets/tinterillo-result-480.jpg",
-          "loaded": true
+          "src": "assets/fdo-neighbor-1944.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
         },
         {
-          "src": "assets/qr-talk.svg",
-          "loaded": true
+          "src": "assets/fdo-source-1946.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
+        },
+        {
+          "src": "assets/fdo-rebuilt-1946.jpg",
+          "loaded": true,
+          "naturalWidth": 1122,
+          "naturalHeight": 816,
+          "renderedInches": [
+            6.567,
+            4.776
+          ],
+          "effectivePpiX": 170.9,
+          "effectivePpiY": 170.9
+        },
+        {
+          "src": "assets/qr-site.svg",
+          "loaded": true,
+          "naturalWidth": 155,
+          "naturalHeight": 155,
+          "renderedInches": [
+            2.2,
+            2.2
+          ],
+          "effectivePpiX": null,
+          "effectivePpiY": null
         }
       ],
       "pdf_points": [
@@ -51,8 +147,8 @@
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 595142,
-      "pdf_sha256": "140a6d8904cb953e9aad12a6305e8eb01f7534f7150a64813caa16ef4d499148"
+      "pdf_bytes": 973353,
+      "pdf_sha256": "01db854def468b1cd3dd7b6946ee9b65f50096c5cba8bb4b362128f70e064813"
     },
     "handout": {
       "width": 816,
@@ -64,15 +160,39 @@
       "images": [
         {
           "src": "assets/qr-repo.svg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 155,
+          "naturalHeight": 155,
+          "renderedInches": [
+            0.88,
+            0.88
+          ],
+          "effectivePpiX": null,
+          "effectivePpiY": null
         },
         {
           "src": "assets/qr-kits.svg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 170,
+          "naturalHeight": 170,
+          "renderedInches": [
+            0.88,
+            0.88
+          ],
+          "effectivePpiX": null,
+          "effectivePpiY": null
         },
         {
           "src": "assets/qr-talk.svg",
-          "loaded": true
+          "loaded": true,
+          "naturalWidth": 185,
+          "naturalHeight": 185,
+          "renderedInches": [
+            0.88,
+            0.88
+          ],
+          "effectivePpiX": null,
+          "effectivePpiY": null
         }
       ],
       "pdf_points": [
@@ -80,8 +200,8 @@
         792.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 68739,
-      "pdf_sha256": "953a4ef43e6175143cfccd4402f8eb0cb448e42cc0b9cc705f0b9059ede1fd84"
+      "pdf_bytes": 68427,
+      "pdf_sha256": "fb447e62b4c28331c76a305a82fb9d8ef4fc60956c703872085efc7584c344e4"
     }
   },
   "chromium_version": "155.0.8059.84"

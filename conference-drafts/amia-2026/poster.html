@@ -1,112 +1,531 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>AMIA 2026 • Poster working draft</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One Local AI Pipeline for Restoring Faded and Damaged Film — AMIA 2026 Poster</title>
 <style>
 @page { size: 36in 36in; margin: 0; }
 * { box-sizing: border-box; }
-:root { --paper:#f6f3eb; --ink:#182c32; --teal:#145c5b; --orange:#b84c2b; --line:#c9d0c9; }
-body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans",Arial,sans-serif; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-.poster { width:36in; height:36in; padding:0.85in 0.95in 0.65in; display:flex; flex-direction:column; gap:0.25in; }
-p,h1,h2,h3,figure { margin:0; }
-p { font-size:27pt; line-height:1.35; }
-.kicker { display:flex; justify-content:space-between; align-items:center; font-size:25pt; font-weight:600; letter-spacing:0.025em; }
-.draft { border:2pt solid var(--orange); color:var(--orange); padding:0.08in 0.2in; font-size:24pt; letter-spacing:0; }
-h1 { font-size:95pt; line-height:1.08; letter-spacing:-0.04em; font-weight:650; margin:0.23in 0 0.2in; }
-.byline { font-size:29pt; }
-.rule { background:var(--teal); color:white; padding:0.28in 0.4in; }
-.rule strong { display:block; font-size:43pt; line-height:1.23; font-weight:600; }
-.rule p { font-size:26pt; margin-top:0.14in; }
-.cases { display:grid; grid-template-columns:1fr 1fr; gap:0.65in; }
-.case { border-top:3pt solid var(--teal); padding-top:0.2in; }
-.eyebrow { color:var(--teal); font-size:25pt; font-weight:650; margin-bottom:0.1in; }
-h2 { font-size:45pt; line-height:1.17; font-weight:600; letter-spacing:-0.025em; }
-.case-intro { min-height:1.32in; margin:0.14in 0 0.2in; }
-.film-title { font-size:28pt; font-weight:600; margin-bottom:0.15in; }
-.frames { max-width:14.8in; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:0.18in; }
-figure { min-width:0; }
-figcaption { font-size:24pt; line-height:1.2; padding:0 0 0.12in; }
-figure img { display:block; width:100%; height:auto; }
-.case-foot { margin-top:0.22in; }
-.case-foot p + p { margin-top:0.15in; }
-.tag { color:var(--orange); font-weight:600; }
-.chroma { border-bottom:5pt solid var(--orange); }
-.synthetic { border:5pt solid var(--orange); }
-.tinterillo .frames { row-gap:0.28in; }
-.tinterillo .case-foot { padding-top:0.15in; }
-.local-aim { margin-top:auto; border-top:2pt solid var(--ink); padding-top:0.24in; }
-.section-head { display:flex; justify-content:space-between; align-items:baseline; gap:0.4in; margin-bottom:0.2in; }
-.section-head h2 { font-size:40pt; }
-.section-head p { font-size:25pt; }
-.flow { display:grid; grid-template-columns:1fr 1fr 1fr 1.12fr; gap:0.3in; }
-.step { position:relative; background:#e5ebe4; padding:0.2in 0.25in; min-height:1.6in; }
-.step:not(:last-child)::after { content:'→'; position:absolute; right:-0.27in; top:0.45in; font-size:32pt; color:var(--teal); }
-.step h3 { font-size:29pt; margin-bottom:0.12in; }
-.step p { font-size:25pt; }
-.bottom { display:grid; grid-template-columns:1.08fr 1fr 3.05in; gap:0.5in; border-top:1.5pt solid var(--line); padding-top:0.23in; }
-.bottom h3 { font-size:31pt; margin-bottom:0.15in; }
-.bottom p { font-size:25pt; }
-.qr { text-align:center; }
-.qr img { width:2.5in; height:2.5in; display:block; margin:0 auto 0.12in; }
-.qr p { font-size:24pt; font-weight:600; }
-.footer { display:flex; justify-content:space-between; align-items:flex-end; gap:0.5in; font-size:24pt; border-top:1.5pt solid var(--line); padding-top:0.15in; }
-.footer a { color:inherit; text-decoration:none; }
-</style></head>
-<body><main class="poster" data-page>
-<header>
-  <div class="kicker"><span>AMIA 2026 · Pittsburgh · Poster Session II</span><span class="draft">WORKING DRAFT · 15 NOV 2026</span></div>
-  <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
-  <p class="byline">Fabio P. Bedoya Huerta · Independent research in film restoration · info@fabiocolor.com</p>
-</header>
-<section class="rule">
-  <strong>Whatever survives in the film is evidence.<br>The models only fill what is lost.</strong>
-  <p>Keep the scan. Check the whole shot. Record what came from the film and what was generated.</p>
-</section>
-<div class="cases">
-<section class="case">
-  <div class="eyebrow">01 / FADED COLOUR + TEMPORAL CbCr</div>
-  <h2>Keep the picture. Infer the colour.</h2>
-  <p class="case-intro">Build colour references from the faded scan. Carry them through the shot, then keep only the chroma. The original luma stays.</p>
-  <div class="film-title">Counter Attack (1976) · T182</div>
-  <div class="frames">
-    <figure><figcaption>Faded scan</figcaption><img src="assets/counter-source-074.jpg" alt="Faded Counter Attack crowd frame, original scan"></figure>
-    <figure><figcaption>Scan luma + model chroma</figcaption><img class="chroma" src="assets/counter-result-074.jpg" alt="Same frame with inferred chroma from the approved T182 result"></figure>
-    <figure><figcaption>Faded scan</figcaption><img src="assets/counter-source-112.jpg" alt="Later frame of the faded crowd shot"></figure>
-    <figure><figcaption>Scan luma + model chroma</figcaption><img class="chroma" src="assets/counter-result-112.jpg" alt="Same later frame with inferred chroma from T182"></figure>
+:root {
+  --paper: #f6f3eb;
+  --surface: #eceae0;
+  --sage: #e4ebe5;
+  --ink: #16282e;
+  --muted: #3f5257;
+  --teal: #145c5b;
+  --dark: #15282e;
+  --accent: #b84a27;
+  --line: #c7cfc7;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Sans", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.poster {
+  width: 36in;
+  height: 36in;
+  padding: 0.70in 0.85in 0.62in;
+  display: flex;
+  flex-direction: column;
+  gap: 0.24in;
+}
+p, h1, h2, h3, figure { margin: 0; }
+p { font-size: 25pt; line-height: 1.32; }
+
+/* Header */
+.kicker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--teal);
+  border-bottom: 2.5pt solid var(--ink);
+  padding-bottom: 0.11in;
+}
+.kicker-right {
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+h1 {
+  font-size: 88pt;
+  line-height: 1.05;
+  letter-spacing: -0.036em;
+  font-weight: 700;
+  margin: 0.17in 0 0.12in;
+  color: var(--ink);
+}
+.byline {
+  font-size: 28pt;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* Guiding rule banner */
+.rule {
+  background: var(--teal);
+  color: #ffffff;
+  border-left: 0.20in solid var(--accent);
+  padding: 0.22in 0.38in;
+}
+.rule strong {
+  display: block;
+  font-size: 40pt;
+  line-height: 1.18;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.rule p {
+  font-size: 25pt;
+  line-height: 1.30;
+  color: #e6f0ee;
+  margin-top: 0.09in;
+}
+
+/* Two-case visual core: 40.5% (2-up) / 59.5% (3-up) so image rows align cleanly */
+.cases {
+  display: grid;
+  grid-template-columns: 13.7in 1fr;
+  gap: 0.58in;
+  align-items: stretch;
+}
+.case {
+  border-top: 3.5pt solid var(--teal);
+  padding-top: 0.15in;
+  display: flex;
+  flex-direction: column;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.15in;
+  margin-bottom: 0.08in;
+}
+.pill {
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 24pt;
+  font-weight: 700;
+  padding: 0.025in 0.13in;
+  letter-spacing: 0.03em;
+}
+.eyebrow-label {
+  color: var(--teal);
+  font-size: 24pt;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+h2 {
+  font-size: 41pt;
+  line-height: 1.13;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.case-intro {
+  margin: 0.09in 0 0.14in;
+  min-height: 0.88in;
+  color: var(--ink);
+}
+.film-title {
+  font-size: 26pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.11in;
+}
+.film-sub {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* Counter Attack 2x2 grid */
+.frames-2up {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0.20in;
+  row-gap: 0.20in;
+}
+/* Fatty's Day Off 3-up strips */
+.strip-group + .strip-group {
+  margin-top: 0.20in;
+}
+.strip-label {
+  font-size: 24pt;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 0.06in;
+}
+.frames-3up {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.16in;
+}
+figure { min-width: 0; }
+figcaption {
+  font-size: 24pt;
+  line-height: 1.16;
+  padding: 0 0 0.07in;
+  color: var(--ink);
+  font-weight: 500;
+}
+figcaption.mark-accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #111;
+}
+.bar-color { box-shadow: 0 5pt 0 0 var(--accent); }
+.bar-heal { box-shadow: 0 5pt 0 0 var(--teal); }
+.bar-mask { box-shadow: 0 0 0 4pt var(--accent); }
+
+.case-foot {
+  margin-top: auto;
+  padding-top: 0.18in;
+}
+.provenance {
+  border-left: 5pt solid var(--accent);
+  background: var(--surface);
+  padding: 0.14in 0.20in;
+}
+.provenance p {
+  font-size: 24pt;
+  line-height: 1.28;
+}
+.provenance p + p {
+  margin-top: 0.08in;
+}
+.tag {
+  color: var(--accent);
+  font-weight: 700;
+}
+.tag-teal {
+  color: var(--teal);
+  font-weight: 700;
+}
+
+/* Section 03: Pipeline */
+.pipeline {
+  border-top: 3pt solid var(--ink);
+  padding-top: 0.16in;
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4in;
+  margin-bottom: 0.14in;
+}
+.section-head-left {
+  display: flex;
+  align-items: center;
+  gap: 0.15in;
+}
+.section-head h2 {
+  font-size: 37pt;
+}
+.section-note {
+  font-size: 24pt;
+  color: var(--muted);
+  font-weight: 500;
+}
+.flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.28in;
+}
+.step {
+  position: relative;
+  background: var(--sage);
+  border-top: 4pt solid var(--teal);
+  padding: 0.15in 0.20in 0.16in;
+}
+.step:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  right: -0.24in;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28pt;
+  font-weight: 700;
+  color: var(--teal);
+}
+.step h3 {
+  font-size: 26pt;
+  font-weight: 700;
+  margin-bottom: 0.07in;
+  color: var(--ink);
+}
+.step p {
+  font-size: 24pt;
+  line-height: 1.26;
+}
+
+/* Context 3-column strip */
+.context-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.42in;
+  border-top: 1.5pt solid var(--line);
+  padding-top: 0.16in;
+}
+.context-col {
+  border-left: 3pt solid var(--line);
+  padding-left: 0.20in;
+}
+.context-col:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+.context-col h3 {
+  font-size: 27pt;
+  font-weight: 700;
+  color: var(--teal);
+  margin-bottom: 0.06in;
+}
+.context-col p {
+  font-size: 24pt;
+  line-height: 1.28;
+}
+
+/* Grounded dark closing band (inspired by FIAT/IFTA São Paulo poster) */
+.closing {
+  margin-top: auto;
+  background: var(--dark);
+  color: #ffffff;
+  border-top: 5pt solid var(--accent);
+  padding: 0.22in 0.34in;
+  display: grid;
+  grid-template-columns: 1fr 2.95in;
+  gap: 0.42in;
+  align-items: center;
+}
+.closing-eyebrow {
+  color: #e47d58;
+  font-size: 24pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.06in;
+}
+.closing-lead {
+  font-size: 29pt;
+  line-height: 1.20;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.11in;
+}
+.closing-meta {
+  font-size: 24pt;
+  line-height: 1.28;
+  color: #cddad8;
+}
+.closing-meta a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.qr-card {
+  background: #ffffff;
+  color: var(--ink);
+  padding: 0.12in 0.12in 0.10in;
+  text-align: center;
+}
+.qr-card img {
+  width: 2.20in;
+  height: 2.20in;
+  display: block;
+  margin: 0 auto 0.07in;
+}
+.qr-card p {
+  font-size: 24pt;
+  line-height: 1.10;
+  font-weight: 700;
+  color: var(--ink);
+}
+</style>
+</head>
+<body>
+<main class="poster" data-page>
+
+  <header>
+    <div class="kicker">
+      <span>AMIA 2026 Annual Conference · Pittsburgh</span>
+      <span class="kicker-right">Poster Session II · Fri 4 Dec · 12:00–2:00 PM · Omni William Penn</span>
+    </div>
+    <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
+    <p class="byline">Fabio P. Bedoya Huerta · Independent research in film restoration</p>
+  </header>
+
+  <section class="rule">
+    <strong>Whatever survives in the film is evidence. The models only fill what is lost.</strong>
+    <p>Built on open-weight models running on a local workstation. Keep the original scan, review every shot in motion, and record which pixels came from the film and which were generated.</p>
+  </section>
+
+  <div class="cases">
+
+    <!-- CASE 01: FADED COLOR -->
+    <section class="case">
+      <div class="eyebrow">
+        <span class="pill">01</span>
+        <span class="eyebrow-label">Faded Color Recovery</span>
+      </div>
+      <h2>Keep the picture. Rebuild the color.</h2>
+      <p class="case-intro">Color references are built from the scan, carried across the shot with edge outlines, and merged onto the scan’s original brightness and grain.</p>
+      <div class="film-title"><em>Counter Attack</em> (1976) <span class="film-sub">· 35mm faded print, crowd pan</span></div>
+      <div class="frames-2up">
+        <figure>
+          <figcaption>Faded scan · frame 74</figcaption>
+          <img src="assets/counter-source-074.jpg" alt="Faded magenta scan of crowd in Counter Attack, frame 74">
+        </figure>
+        <figure>
+          <figcaption class="mark-accent">Original brightness + inferred color</figcaption>
+          <img class="bar-color" src="assets/counter-result-074.jpg" alt="Restored color merged onto original scan brightness, frame 74">
+        </figure>
+        <figure>
+          <figcaption>Faded scan · frame 112</figcaption>
+          <img src="assets/counter-source-112.jpg" alt="Faded magenta scan of crowd in Counter Attack, frame 112">
+        </figure>
+        <figure>
+          <figcaption class="mark-accent">Original brightness + inferred color</figcaption>
+          <img class="bar-color" src="assets/counter-result-112.jpg" alt="Restored color merged onto original scan brightness, frame 112">
+        </figure>
+      </div>
+      <div class="case-foot">
+        <div class="provenance">
+          <p><span class="tag">Generated:</span> Color across the frame. It is an interpretation, not proof of the film’s original color when no reference survives.</p>
+          <p><span class="tag-teal">Kept from film:</span> Original brightness, grain, and fine detail at full scan resolution. A lightweight per-shot color-matching model carries approved frames across the shot; slight shadow tint remains in early frames.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE 02: DAMAGE & MISSING FRAMES -->
+    <section class="case">
+      <div class="eyebrow">
+        <span class="pill">02</span>
+        <span class="eyebrow-label">Damage &amp; Missing-Frame Repair</span>
+      </div>
+      <h2>Repair the loss. Record every pixel.</h2>
+      <p class="case-intro">Nitrate blooms, decayed edges, and missing exposures are rebuilt locally from surrounding frames. Every untouched pixel stays bit-for-bit identical to the scan, with the repair mask archived.</p>
+      <div class="film-title"><em>Fatty’s Day Off</em> (1913) <span class="film-sub">· Nitrate scan, Library and Archives Canada / Dawson City collection</span></div>
+
+      <div class="strip-group">
+        <div class="strip-label">A. Partial-frame nitrate bloom and pixel record · exposure 1962</div>
+        <div class="frames-3up">
+          <figure>
+            <figcaption>Damaged scan</figcaption>
+            <img src="assets/fdo-source-1962.jpg" alt="Nitrate bloom wiping out both heads and frame edges, exposure 1962">
+          </figure>
+          <figure>
+            <figcaption class="mark-accent">Healed · 60.5% scan untouched</figcaption>
+            <img class="bar-heal" src="assets/fdo-healed-1962.jpg" alt="Selectively healed exposure 1962 at native resolution">
+          </figure>
+          <figure>
+            <figcaption class="mark-accent">Record · generated pixels in rust</figcaption>
+            <img class="bar-mask" src="assets/fdo-mask-1962.jpg" alt="Provenance overlay marking the exact 39.5 percent generated repair mask">
+          </figure>
+        </div>
+      </div>
+
+      <div class="strip-group">
+        <div class="strip-label">B. Missing exposure rebuilt from surrounding frames · 1944 → 1946</div>
+        <div class="frames-3up">
+          <figure>
+            <figcaption>Neighbor frame · 1944</figcaption>
+            <img src="assets/fdo-neighbor-1944.jpg" alt="Intact surrounding exposure 1944 immediately before the two-frame gap">
+          </figure>
+          <figure>
+            <figcaption>Lost frame · 1946 scan (99.9%)</figcaption>
+            <img src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on exposure 1946 during arm motion">
+          </figure>
+          <figure>
+            <figcaption class="mark-accent">Rebuilt from neighbors</figcaption>
+            <img class="bar-color" src="assets/fdo-rebuilt-1946.jpg" alt="Exposure 1946 rebuilt locally from surrounding frames 1944 and 1949">
+          </figure>
+        </div>
+      </div>
+
+      <div class="case-foot">
+        <div class="provenance">
+          <p><span class="tag">Generated:</span> Only the masked decay zones and lost exposures (39.5% of exposure 1962; 99.9% of whiteout exposure 1946), guided locally by neighboring frames and open-weight models.</p>
+          <p><span class="tag-teal">Kept from film:</span> Every pixel outside the repair mask is bit-for-bit identical to the scan across all 41 exposures. Rebuilt motion and edge fills remain labeled as inferred, not photographed.</p>
+        </div>
+      </div>
+    </section>
+
   </div>
-  <div class="case-foot">
-    <p><span class="tag">Model chroma across the whole frame.</span> It is an interpretation, not proof of the film’s original colour.</p>
-    <p>H3 + Fun ControlNet supplied aligned teachers for the Temporal CbCr adapter. Some shadow tint remains.</p>
+
+  <!-- SECTION 03: PIPELINE -->
+  <section class="pipeline">
+    <div class="section-head">
+      <div class="section-head-left">
+        <span class="pill">03</span>
+        <h2>One local pipeline, four disciplined steps</h2>
+      </div>
+      <p class="section-note">Workflow demonstrations, not finished restorations.</p>
+    </div>
+    <div class="flow">
+      <div class="step">
+        <h3>1. Start from the scan</h3>
+        <p>Keep all surviving picture and compare other film elements before generating anything.</p>
+      </div>
+      <div class="step">
+        <h3>2. Lock to film geometry</h3>
+        <p>Guide local open-weight models with crisp edge outlines from the scan and reviewed keyframes.</p>
+      </div>
+      <div class="step">
+        <h3>3. Limit the repair</h3>
+        <p>Merge inferred color onto original brightness, or restrict repair strictly to declared masks and gaps.</p>
+      </div>
+      <div class="step">
+        <h3>4. Review &amp; document</h3>
+        <p>Inspect full shots in motion. Keep the scan, repair masks, model settings, and generated regions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEXT ROW -->
+  <div class="context-row">
+    <section class="context-col">
+      <h3>Masking vs. recovery</h3>
+      <p>Hiding damage does not recover lost photography. Conventional tools copy nearby pixels; AI models infer larger losses. When an entire frame is unreadable, full reconstruction is a separate editorial choice and must be declared as one.</p>
+    </section>
+    <section class="context-col">
+      <h3>Why run locally</h3>
+      <p>Archival scans remain in-house. Restorers can iterate across a shot without per-run cloud fees, using fixed open-weight models and repeatable graphs. Local hardware, operator time, and electricity still carry real costs.</p>
+    </section>
+    <section class="context-col">
+      <h3>Limits &amp; what comes next</h3>
+      <p>Current bottlenecks are working resolution, short video windows, slow runs, drift, and flicker. Open models improve every few months; the next steps are full-resolution shots, longer windows, and fewer manual passes—with the restorer deciding.</p>
+    </section>
   </div>
-</section>
-<section class="case tinterillo">
-  <div class="eyebrow">02 / FULL RECONSTRUCTION</div>
-  <h2>When the picture cannot be kept.</h2>
-  <p class="case-intro">A damaged 16mm print and a soft telecine guide the reconstruction. The model rebuilds the picture; fine detail is inferred.</p>
-  <div class="film-title">El Tinterillo · Stairs Q47</div>
-  <div class="frames">
-    <figure><figcaption>16mm scan</figcaption><img src="assets/tinterillo-source-080.jpg" alt="Damaged 16mm scan, stairs shot frame 80"></figure>
-    <figure><figcaption>Generated picture · Q47</figcaption><img class="synthetic" src="assets/tinterillo-result-080.jpg" alt="Approved Q47 generated picture for stairs frame 80"></figure>
-    <figure><figcaption>16mm scan</figcaption><img src="assets/tinterillo-source-480.jpg" alt="Later damaged 16mm stairs frame"></figure>
-    <figure><figcaption>Generated picture · Q47</figcaption><img class="synthetic" src="assets/tinterillo-result-480.jpg" alt="Approved Q47 generated picture for the later stairs frame"></figure>
-  </div>
-  <div class="case-foot">
-    <p><span class="tag">Generated picture across the whole frame.</span> Q47 includes tone blending and dissolves at section joins.</p>
-    <p>The approved output is 768 × 432. Its reference stills were made with ChatGPT Images, so this example is not local from end to end.</p>
-  </div>
-</section>
-</div>
-<section class="local-aim">
-  <div class="section-head"><h2>03 / One local pipeline is the aim.</h2><p>These are workflow demonstrations, not finished restorations.</p></div>
-  <div class="flow">
-    <div class="step"><h3>1. Start from the scan</h3><p>Keep surviving picture and compare other elements.</p></div>
-    <div class="step"><h3>2. Constrain the model</h3><p>Hard Canny is the default geometry control. Check references.</p></div>
-    <div class="step"><h3>3. Limit the repair</h3><p>Use masks for damaged areas and surrounding frames for gaps.</p></div>
-    <div class="step"><h3>4. Review + document</h3><p>Keep source, masks, settings and generated regions separate.</p></div>
-  </div>
-</section>
-<div class="bottom">
-  <section><h3>Masking versus recovery</h3><p>Concealing damage does not bring back lost evidence. Selective healing keeps usable picture outside the repair mask. Full reconstruction is a different choice.</p></section>
-  <section><h3>What still needs work</h3><p>Flicker, geometry drift, invented detail, reduced resolution and slow runs. Next: higher resolution, longer shots and fewer manual steps, with the restorer deciding.</p></section>
-  <div class="qr"><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/"><img src="assets/qr-talk.svg" alt="QR code to the FIAT/IFTA 2026 talk companion"></a><p>Talk + examples</p></div>
-</div>
-<footer class="footer"><span>Why local: keep scans under archive control and make repeated tests practical.<br>Open workflows for small archives and nonprofits. Hardware, time and electricity still cost.</span><span>Fri 4 Dec · 12:00–2:00pm<br><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/">fabiocolor.github.io/experimental-film-restoration-ml</a></span></footer>
-</main></body></html>
+
+  <!-- DARK CLOSING BAND -->
+  <footer class="closing">
+    <div>
+      <div class="closing-eyebrow">Open Workflows, Records &amp; Full-Motion Examples</div>
+      <p class="closing-lead">Downloadable ComfyUI workflows, shot records, and side-by-side comparisons are published openly for small archives and nonprofits.</p>
+      <p class="closing-meta">
+        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/">fabiocolor.github.io/experimental-film-restoration-ml</a> · Contact: info@fabiocolor.com<br>
+        Film frames belong to their rights holders (<em>Counter Attack</em>, 1976; <em>Fatty’s Day Off</em>, 1913, Library and Archives Canada / Dawson City). All visuals ran locally on open-weight models.
+      </p>
+    </div>
+    <div class="qr-card">
+      <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to open workflows, records, and examples"></a>
+      <p>Workflows &amp; examples</p>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
