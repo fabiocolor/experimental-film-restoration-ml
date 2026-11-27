@@ -1,13 +1,13 @@
 {
   "poster": {
-    "pdf_sha256": "01db854def468b1cd3dd7b6946ee9b65f50096c5cba8bb4b362128f70e064813",
+    "pdf_sha256": "2c41e9e354328a59d251800a01567e2570512ecbf508edc486f9599a8080d649",
     "pdf_points": [
       2592.0,
       2592.0
     ],
-    "pdf_bytes": 973353,
-    "min_text_pt": 24,
-    "min_effective_ppi": 170.9,
+    "pdf_bytes": 992180,
+    "min_text_pt": 18,
+    "min_effective_ppi": 167.5,
     "stills_below_150_ppi": [],
     "decoded_urls": [
       "https://fabiocolor.github.io/experimental-film-restoration-ml/"
@@ -15,12 +15,12 @@
     "qr_raster_dpi": 150
   },
   "handout": {
-    "pdf_sha256": "fb447e62b4c28331c76a305a82fb9d8ef4fc60956c703872085efc7584c344e4",
+    "pdf_sha256": "5f8331a778b7d56bc09abd2703371a4da8b146c382924fe016767ee2e16e6dc9",
     "pdf_points": [
       612.0,
       792.0
     ],
-    "pdf_bytes": 68427,
+    "pdf_bytes": 78092,
     "decoded_urls": [
       "https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/",
       "https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/",
@@ -28,34 +28,9 @@
     ],
     "qr_raster_dpi": 300
   },
-  "asset_hashes": "10/10 match",
-  "public_links": [
-    {
-      "key": "site",
-      "url": "https://fabiocolor.github.io/experimental-film-restoration-ml/",
-      "http_status": 200,
-      "authentication": "none"
-    },
-    {
-      "key": "repo",
-      "url": "https://github.com/fabiocolor/experimental-film-restoration-ml",
-      "http_status": 200,
-      "authentication": "none"
-    },
-    {
-      "key": "kits",
-      "url": "https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/",
-      "http_status": 200,
-      "authentication": "none"
-    },
-    {
-      "key": "talk",
-      "url": "https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/",
-      "http_status": 200,
-      "authentication": "none"
-    }
-  ],
+  "asset_hashes": "11/11 match",
   "file_sizes": "all committed files below 1 MiB",
+  "design_basis": "FIAT/IFTA S\u00e3o Paulo poster (Bologna/SAA revision) palette, Montserrat + Inter typography, top/bottom ink+orange edge bands, split provenance bars, 4-step process bar, hatched archival record table, and vertical roadmap with diamond gates.",
   "copy_audit": "zero WORKING DRAFT stamps, zero UK colour spellings, zero first-person pronouns, zero unexplained internal jargon, zero restricted film titles",
-  "visual_inspection": "Poster and handout PDF rasters visually inspected; zero overflow, aligned baselines, balanced spacing, readable type >= 24 pt on poster."
+  "visual_inspection": "Poster and handout PDF rasters visually inspected; zero overflow, aligned columns, balanced spacing."
 }

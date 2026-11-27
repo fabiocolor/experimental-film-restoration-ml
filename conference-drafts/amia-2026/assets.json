@@ -1,82 +1,6 @@
 {
-  "storage": "JIMINU result store; existing verified bytes read only. No JIMINX access. Zero cropping, grading, retouching, or new AI inference; high-resolution Lanczos derivatives exported directly from approved masters (1344x1008 for Counter Attack -> 199 ppi; 1122x816 for Fatty's Day Off -> 171 ppi) so poster.pdf stays below the 1 MiB repository check while exceeding 170 ppi across every print image.",
+  "storage": "JIMINU result store; existing verified bytes read only. No JIMINX access. Zero cropping, grading, retouching, or new AI inference; high-resolution derivatives exported directly from approved masters (plus diagnostic #FF4A1A support-mask tint on fdo-mask-1962.jpg).",
   "assets": [
-    {
-      "asset": "assets/counter-source-074.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original scan",
-      "frame_index_zero_based": 74,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T181_COUNTERATTACK_PAN_DENSE_TEACHERS/t181_08b_original_frames/artifacts/original_f074.png",
-      "input_sha256": "13521dfdffbc1de246aeaeec7a60e31fcbb37e4f3858dee036314544e419a492",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1344,
-        1008
-      ],
-      "sha256": "ae18da388e3fe71f4eaeacb94902a1b0f796c3aa08ed8b65422c6fd900dc8447",
-      "approval": "T182 approved 2026-09-30; exact master only",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
-    {
-      "asset": "assets/counter-result-074.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original brightness plus inferred color across entire frame",
-      "frame_index_zero_based": 74,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
-      "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1344,
-        1008
-      ],
-      "sha256": "97a209e27246537b87109903c8213455e23cb66e9f7bd029261f2b6dd7a7bc3d",
-      "approval": "T182 approved 2026-09-30; exact master only",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
-    {
-      "asset": "assets/counter-source-112.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original scan",
-      "frame_index_zero_based": 112,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T181_COUNTERATTACK_PAN_DENSE_TEACHERS/t181_08b_original_frames/artifacts/original_f112.png",
-      "input_sha256": "ce7492750e572795ad95b2c8f199d7e1c92f2c3cba373fb921a612800bfa686e",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1344,
-        1008
-      ],
-      "sha256": "fea212443b3901a4467896d631159639c7b5ffded9305b6ebef4a5e2e5aaaec1",
-      "approval": "T182 approved 2026-09-30; exact master only",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
-    {
-      "asset": "assets/counter-result-112.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original brightness plus inferred color across entire frame",
-      "frame_index_zero_based": 112,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
-      "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1344,
-        1008
-      ],
-      "sha256": "fa6efdd0dcffa459357fb579a74f8d5d6e35fb7372b1e930643fcabb94e32265",
-      "approval": "T182 approved 2026-09-30; exact master only",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
     {
       "asset": "assets/fdo-source-1962.jpg",
       "title": "Fatty's Day Off (Keystone, 1913)",
@@ -93,9 +17,9 @@
         1122,
         816
       ],
-      "sha256": "8ba47bde2707ad258ef8db89aee221a65ed9533d9dc92f832d8270869445911d",
+      "sha256": "d013b07c7ea1830d68d53360051f658cf0e4575ec566742b96bdc263ac62f8bf",
       "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
     },
     {
       "asset": "assets/fdo-healed-1962.jpg",
@@ -113,15 +37,15 @@
         1122,
         816
       ],
-      "sha256": "5c8b166ea964002f8d1b16e18421a3462308e37ff3e319e6fd740b550f824033",
+      "sha256": "20550208a6f790a41f6fc93132d2d7a7562399a05c06309837ad32fe2c169f83",
       "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
     },
     {
       "asset": "assets/fdo-mask-1962.jpg",
       "title": "Fatty's Day Off (Keystone, 1913)",
       "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "diagnostic provenance overlay showing exact repair support (39.5% generated pixels tinted rust)",
+      "role": "diagnostic provenance overlay showing exact repair support (39.5% generated pixels tinted #FF4A1A)",
       "stream_frame_number": 1962,
       "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/4a8ff3f214fb4996a08bb63d95334257/support_1962.png",
       "input_sha256": "9eeff88295aa051a85da204c1a57f798a2d70bb51742e6ccf3773aaea7e61bf2",
@@ -133,29 +57,9 @@
         1122,
         816
       ],
-      "sha256": "c2ccf00c5f540e5252733245caac6cc6e3db6f1f80199a8dff66ce7b44c3814a",
+      "sha256": "97a1ea0f14d3ea525497252fa9391174fd8b7fd44a6e78161caa03917ccae901",
       "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
-    },
-    {
-      "asset": "assets/fdo-neighbor-1944.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "intact surrounding exposure immediately before two-frame whiteout gap",
-      "stream_frame_number": 1944,
-      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1944.png",
-      "input_sha256": "ace176aa6d53fd6ae2717ba5ace8341908644070b86aca48e195521e4e4fb060",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        1122,
-        816
-      ],
-      "sha256": "9a8bc00629568957a979ce8776ea1da0947f868f06b5bfa7385060465ce86a27",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
     },
     {
       "asset": "assets/fdo-source-1946.jpg",
@@ -173,9 +77,9 @@
         1122,
         816
       ],
-      "sha256": "d15e9dd72c952e2baae916d4966029162ec2a0e6f1302aa9d613bb52d0d501e7",
+      "sha256": "b7a0ca1bb237d0de70a1c918ffb79207fa352b698580650ef41658e6373b1562",
       "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
     },
     {
       "asset": "assets/fdo-rebuilt-1946.jpg",
@@ -193,9 +97,125 @@
         1122,
         816
       ],
-      "sha256": "933ac2987dadf1b8bcb2ea2504857d64e783464ef90332fcdd28c30eb050bea3",
+      "sha256": "4fc512f679f8eb47e76765b3bd4b8ceac735cd58bf411391dab70bf94e8c8df3",
       "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation before public AMIA posting"
+      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+    },
+    {
+      "asset": "assets/counter-source-074.jpg",
+      "title": "Counter Attack (1976)",
+      "role": "original faded 35mm scan (frame 74)",
+      "frame_index_zero_based": 74,
+      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T181_COUNTERATTACK_PAN_DENSE_TEACHERS/t181_08b_original_frames/artifacts/original_f074.png",
+      "input_sha256": "13521dfdffbc1de246aeaeec7a60e31fcbb37e4f3858dee036314544e419a492",
+      "decoded_dimensions": [
+        1920,
+        1440
+      ],
+      "print_dimensions_px": [
+        1080,
+        810
+      ],
+      "sha256": "2f350c9bb11906edf7a2618338eb596ad268da8d2946eec274a91a558c4f2f15",
+      "approval": "T182 approved 2026-09-30; exact master only; 100% local",
+      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
+    },
+    {
+      "asset": "assets/counter-result-074.jpg",
+      "title": "Counter Attack (1976)",
+      "role": "original brightness plus inferred color across entire frame",
+      "frame_index_zero_based": 74,
+      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
+      "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
+      "decoded_dimensions": [
+        1920,
+        1440
+      ],
+      "print_dimensions_px": [
+        1080,
+        810
+      ],
+      "sha256": "5a910223f658a56df57bab0c81f789d3644f6709284aaaf6d15a1e4dc949e298",
+      "approval": "T182 approved 2026-09-30; exact master only; 100% local",
+      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
+    },
+    {
+      "asset": "assets/unman-source-120.jpg",
+      "title": "Unman, Wittering and Zigo (1971)",
+      "source_archive": "35mm trailer reel scan posted publicly on archive.org (film-bar-70-trailers-reel-1440x-1080-24fps)",
+      "role": "original faded 35mm trailer scan (frame 120)",
+      "frame_number_one_based": 120,
+      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/FADED_MAGENTA_T161_THREE_SUBJECT_CBCR/unman_choir_1885_2048/01_source/fullshot_frames/frames/frame_000120.png",
+      "input_sha256": "68ed55f431a60b273c3daa02a7fd177aa12bdd0737ae51d3c67fbc61c20c9808",
+      "decoded_dimensions": [
+        2048,
+        1556
+      ],
+      "print_dimensions_px": [
+        1080,
+        820
+      ],
+      "sha256": "cb5a5ef5498f8d913ae0cd33253ff7dc962ab4e2a66f8b054016694d8709cf7a",
+      "approval": "Shown at FIAT/IFTA 2026 (slides 12-13) and published on public companion site; 100% local",
+      "publication": "Public archive.org trailer reel already published on experimental-film-restoration-ml"
+    },
+    {
+      "asset": "assets/unman-result-120.jpg",
+      "title": "Unman, Wittering and Zigo (1971)",
+      "source_archive": "35mm trailer reel scan posted publicly on archive.org (film-bar-70-trailers-reel-1440x-1080-24fps)",
+      "role": "original brightness plus shot-level propagated color (trained ~90 s locally)",
+      "frame_number_one_based": 120,
+      "input": "TEMPORAL-CBCR-ADAPTER/results/t161_faded_magenta/unman/inference/t161_temporal_cbcr_sourceY_fullshot.mp4",
+      "input_sha256": "cdd1552b34e57b1d76b459a6f2949589408671a3e2f49c524470d7cb97f16657",
+      "decoded_dimensions": [
+        2048,
+        1556
+      ],
+      "print_dimensions_px": [
+        1080,
+        820
+      ],
+      "sha256": "5c8df0aedd93b50a7ebb6ba0e7ace27b5b1e6226edbaaaf9146344b4da1abcec",
+      "approval": "Shown at FIAT/IFTA 2026 (slides 12-13) and published on public companion site; 100% local",
+      "publication": "Public archive.org trailer reel already published on experimental-film-restoration-ml"
+    },
+    {
+      "asset": "assets/wong-source-100.jpg",
+      "title": "Wong Rengifo 16mm Collection (Riverbank Crowd)",
+      "role": "stabilized 16mm DPX scan with severe emulsion flaking and color stain (frame k=100)",
+      "frame_index_zero_based": 100,
+      "input": "DIFFUSION FULL RECONSTRUCTION/artifacts/3135c39fa43a41009c1dd6ec4b4d29bc/f01478d75e3645ae85ff2706f0ff4b24/orig_stab_smooth_960x768.mp4",
+      "input_sha256": "ac3b267b1ed969e91221291c5a74d3425337cd85c8e1aa7ad78c3b8b26ea17a6",
+      "decoded_dimensions": [
+        960,
+        768
+      ],
+      "print_dimensions_px": [
+        960,
+        768
+      ],
+      "sha256": "b2d1bcf3b11abcf63bfcbad394fc80c5cde5b1c59bb377a66f0ba6fc6d22f23a",
+      "approval": "WONGR01-FR-001 r25 (960x768 DPX quality pass) approved_with_notes 2026-11-25 (Hub d375c97c; zero annotations on second half k=76..128)",
+      "publication": "Wong Rengifo collection allowed per owner scope; cloud-made look reference disclosed on poster and flagged for Fabio's confirmation"
+    },
+    {
+      "asset": "assets/wong-rebuilt-100.jpg",
+      "title": "Wong Rengifo 16mm Collection (Riverbank Crowd)",
+      "role": "whole-frame full reconstruction (inferred picture; cloud reference still + local open-weight video pass)",
+      "frame_index_zero_based": 100,
+      "input": "DIFFUSION FULL RECONSTRUCTION/artifacts/04f855c414b346e8abac6e302765fee9/8eb66a1dae454d7b833840b84ae00891/wongr01-fr001-r25_00001_.mp4",
+      "input_sha256": "4e60e93c8e4c43e2e62c35ddc226934643fd358d121087c79567ec411fe49eba",
+      "decoded_dimensions": [
+        960,
+        768
+      ],
+      "print_dimensions_px": [
+        960,
+        768
+      ],
+      "sha256": "d24a12570ec360c14e764523695f87382335d7ee94b0f469049e4681aa6c45a9",
+      "approval": "WONGR01-FR-001 r25 (960x768 DPX quality pass) approved_with_notes 2026-11-25 (Hub d375c97c; zero annotations on second half k=76..128)",
+      "publication": "Wong Rengifo collection allowed per owner scope; cloud-made look reference disclosed on poster and flagged for Fabio's confirmation"
     }
   ]
 }

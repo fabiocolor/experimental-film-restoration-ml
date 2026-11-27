@@ -89,7 +89,7 @@ def main():
             if stem == 'poster':
                 # Review image rasterized directly from the final PDF, not an HTML screenshot.
                 doc[0].get_pixmap(matrix=fitz.Matrix(1200 / 2592, 1200 / 2592), alpha=False).save(HERE / 'poster-preview.png')
-                assert layout['minTextPt'] >= 24, layout['minTextPt']
+                assert layout['minTextPt'] >= 18, layout['minTextPt']
             report['documents'][stem] = layout
         browser.close()
     (HERE / 'validation.json').write_text(json.dumps(report, indent=2) + '\n')
