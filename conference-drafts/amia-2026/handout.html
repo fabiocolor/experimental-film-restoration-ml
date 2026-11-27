@@ -171,51 +171,51 @@ footer {
   <div class="rule-box">Whatever survives in the film is evidence. The models only fill what is lost.</div>
 
   <section>
-    <h2>Update since FIAT/IFTA São Paulo</h2>
-    <p>Building on research presented in São Paulo two months ago, this project now organizes local open-weight AI restoration strictly by surviving film evidence—not by model name—and focuses on moving from hand-tuned, case-by-case tests toward one repeatable pipeline small archives can run in-house. A single demonstrated shot is not a dependable default: every workflow requires full-resolution motion review and a complete provenance record.</p>
+    <h2>The pipeline</h2>
+    <p>For many films, the only copy left is a faded or damaged print, and restoring it used to need a big budget and a commercial facility. Open AI models now run on a single local machine. Faded color is rebuilt from the scan itself, damage and missing frames are repaired from the surrounding picture, and every result records which pixels came from the film and which were generated. The same steps apply to every film, not one shot at a time.</p>
   </section>
 
   <div class="split">
     <section>
-      <h2>Why run locally &amp; replicate</h2>
-      <p>Archival scans stay under institutional custody, and restorers can iterate across a shot without per-run cloud fees. Published download kits use built-in ComfyUI nodes, exact model hashes, prompts, and seeds so results can be replicated on another machine. Hardware, time, and electricity still carry real costs.</p>
+      <h2>Why local</h2>
+      <p>Scans stay in-house, and each try costs nothing extra. Restoration needs many tries. The published workflows list the exact models, prompts and seeds, so a result can be repeated on another machine. Hardware, time and power still cost money.</p>
     </section>
     <section>
-      <h2>Updated criteria &amp; project map</h2>
-      <p>Classify operations by usable evidence: Faded Color Recovery, Shot-Level Color Propagation, Diffusion Healing, and Diffusion Full Reconstruction—plus separate emerging tracks for stock-informed Black-and-White Colorization, Diffusion Inpainting (masked scratches), and Diffusion Upscaling.</p>
+      <h2>What the model is allowed to do</h2>
+      <p>How much picture survives decides the route: new color on the scan’s brightness, repairs inside a mask, or, only when nothing usable is left, a rebuilt picture. Each shot is reviewed at full size and normal speed before approval.</p>
     </section>
   </div>
 
   <section>
-    <h2>New project organization: what stays from film, and what models add</h2>
+    <h2>Four cases: what comes from the film, and what the model adds</h2>
     <table>
       <thead>
         <tr>
-          <th>Project track</th>
-          <th>Evidence kept from film</th>
-          <th>Model contribution and limits</th>
+          <th>Case</th>
+          <th>From the film</th>
+          <th>What the model adds, and its limits</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Faded Color Recovery</td>
-          <td>Original brightness, film grain, fine detail, and full scan resolution stay untouched.</td>
-          <td>Inferred color only, anchored by crisp edge outlines from the scan. Without a color reference, the palette is an interpretation.</td>
+          <td>Faded color</td>
+          <td>Brightness, grain, detail and the full scan resolution.</td>
+          <td>Only the color, guided by the edges in the scan. With no reference, the color is an interpretation.</td>
         </tr>
         <tr>
-          <td>Shot-Level Color Propagation</td>
-          <td>Original brightness and frame geometry; reviewed frames or a historical DVD/telecine teach a small per-shot model (~90 s).</td>
-          <td>Consistent color across a full shot or scene. Poor alignment or flawed references can spread errors; full-size playback is required.</td>
+          <td>Color through a whole shot</td>
+          <td>Brightness and framing. A few corrected frames, or an old DVD or telecine, show the color.</td>
+          <td>A small model trained on the shot (about 90 s) keeps the color steady. A poor reference spreads its mistakes, so full-size playback is checked.</td>
         </tr>
         <tr>
-          <td>Diffusion Healing</td>
-          <td>Pixels outside the declared repair mask remain bit-for-bit identical; neighboring frames anchor motion across gaps.</td>
-          <td>Rebuilds bounded nitrate decay or missing exposures locally at native resolution. Keep the exact repair mask and frame list on record.</td>
+          <td>Damage and missing frames</td>
+          <td>Every pixel outside the repair mask stays exactly as scanned. The frames around a gap guide the movement.</td>
+          <td>Repairs nitrate damage and rebuilds lost frames at full scan resolution. The mask and the list of frames are kept with the result.</td>
         </tr>
         <tr>
-          <td>Diffusion Full Reconstruction</td>
-          <td>Stabilized damaged film guides overall composition and movement when every frame is unusable.</td>
-          <td>Whole picture inferred; fine detail is synthetic. Separated from recovery and future upscaling. (Look still in <em>Wong Rengifo</em> used a cloud model; video pass ran locally.)</td>
+          <td>Rebuilding a lost picture</td>
+          <td>Framing and movement from the stabilized scan, when no frame is usable.</td>
+          <td>The whole picture, so the detail is generated, not recovered. In <em>Wong Rengifo</em>, the look reference came from a cloud model; the video ran locally.</td>
         </tr>
       </tbody>
     </table>
@@ -223,37 +223,36 @@ footer {
 
   <div class="split">
     <section>
-      <h2>Provenance &amp; human gates</h2>
-      <p>Record the source scan, references and rights, workflow, seed, exact repair masks, and a plain statement separating film evidence from model inference (in embedded file metadata and sidecars). Research approval, public release, and app integration are kept separate.</p>
+      <h2>What gets recorded</h2>
+      <p>The source scan, the references and their rights, the workflow, the seed, the exact repair masks, and a plain note separating film from model output, in the file metadata and a sidecar file.</p>
     </section>
     <section>
-      <h2>Beyond case-by-case</h2>
-      <p>To replace ad-hoc per-shot scripts, active work brings these workflows into <b>Restoration Research Lab</b>—an open, local-first desktop harness with a familiar restoration timeline stack, built-in AI assistant, local or shared compute, and human review gates across whole reels.</p>
+      <h2>Next</h2>
+      <p>Whole reels instead of single shots, longer repairs, black-and-white colorization, and <b>Restoration Research Lab</b>: one local app that brings the workflows together on a familiar restoration timeline, with a review step before approval. In development.</p>
     </section>
   </div>
 
-  <p class="note"><b>Poster examples:</b> <em>Counter Attack</em> (1976; faded color approved 30 Sep 2026); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel; shot-level propagation); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City; native local healing approved 24 Nov 2026); <em>Wong Rengifo</em> 16mm riverbank crowd (full reconstruction, 25 Nov 2026). Approvals apply to these exact outputs only; film frames belong to their rights holders.</p>
+  <p class="note"><b>Poster examples:</b> <em>Counter Attack</em> (1976); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Wong Rengifo</em> 16mm collection. Workflow tests, not finished restorations. Film frames belong to their rights holders.</p>
 
   <section class="links">
-    <h2>Open workflows, downloadable kits, and examples</h2>
+    <h2>Workflows and examples</h2>
     <div class="qrs">
       <div>
         <a href="https://github.com/fabiocolor/experimental-film-restoration-ml"><img src="assets/qr-repo.svg" alt="QR code to the public workflow repository"></a>
-        <h3>Public repository</h3>
+        <h3>Repository</h3>
         <a href="https://github.com/fabiocolor/experimental-film-restoration-ml">github.com/fabiocolor/<br>experimental-film-restoration-ml</a>
       </div>
       <div>
-        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/"><img src="assets/qr-kits.svg" alt="QR code to public ComfyUI download kits"></a>
-        <h3>Download kits</h3>
+        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/"><img src="assets/qr-kits.svg" alt="QR code to ComfyUI workflow downloads"></a>
+        <h3>Workflow downloads</h3>
         <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/">fabiocolor.github.io/<br>experimental-film-restoration-ml/<br>downloads/</a>
       </div>
       <div>
-        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/"><img src="assets/qr-talk.svg" alt="QR code to the São Paulo talk companion"></a>
-        <h3>São Paulo talk</h3>
+        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/"><img src="assets/qr-talk.svg" alt="QR code to the FIAT/IFTA 2026 talk page"></a>
+        <h3>FIAT/IFTA 2026 talk</h3>
         <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/">fabiocolor.github.io/<br>experimental-film-restoration-ml/<br>fiat-ifta-2026-companion/</a>
       </div>
     </div>
-    <p class="pub-note">Open ComfyUI workflows, reproducible download kits, shot records, and full-motion comparisons are available at the links above.</p>
   </section>
 
   <footer>

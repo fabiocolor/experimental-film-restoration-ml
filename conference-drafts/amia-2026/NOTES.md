@@ -1,13 +1,13 @@
-# AMIA 2026 — final review draft (post-São Paulo update, original 2×2 layout)
+# AMIA 2026 — final review draft (original 2×2 layout)
 
-**Updated 27 Nov 2026.** Framed explicitly as a two-month update and more advanced follow-up to the FIAT/IFTA São Paulo presentation (8 Oct 2026), presenting the project's **new organization** (classified by surviving film evidence, not model name), **updated criteria** (a demonstrated shot ≠ a repeatable default; full-size motion review + provenance), and the shift from case-by-case experiments toward **one complete, repeatable pipeline** (reproducible ComfyUI kits today → **Restoration Research Lab** open desktop harness). Uses an original 36 × 36 in square-native layout that keeps the FIAT/IFTA poster's design *principles* without copying its template. Nothing printed, sent, published, or merged. No GitHub Actions.
+**Updated 27 Nov 2026.** Copy rewritten in the plain, impersonal voice of the FIAT/IFTA and SEAPAVAA material. The positioning (a more advanced follow-up to São Paulo, one repeatable pipeline instead of case-by-case work) shapes the content but is not stated on the poster or handout: no references to São Paulo, "updates", "new organization" or "updated criteria". Case names are plain: Faded Color, Color Through a Whole Shot, Damage and Missing Frames, Rebuilding a Lost Picture. Nothing printed, sent, published, or merged. No GitHub Actions.
 
 **Repo & branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
 ## Design system & layout
 
 - **Palette (warm matte paper, semantic two-accent restraint):** warm paper ground `#F8F6F1`, deep darkroom charcoal `#14191F`, archival slate-blue `#234B6E` for surviving film evidence, and film-splice crimson `#C93B2B` strictly for model-inferred / generated regions.
-- **Structure:** Asymmetric editorial masthead (title, byline, São Paulo follow-up lede + dark updated-criteria card) → semantic legend bar (`New Project Organization · Classified by Surviving Film Evidence`) → **2×2 Exhibition Gallery** of four real approved research cases → **3-column Lower Architecture** (4-step structured local pipeline + replicable ComfyUI kits | **Beyond Case-by-Case**: Restoration Research Lab, repeatable whole-reel color, native healing & separate Diffusion Inpainting, Monochrome Colorization & separate Diffusion Upscaling | dark archival distinction card + 2.5 in QR block) → quiet archival footer.
+- **Structure:** Asymmetric editorial masthead (title, byline, lede from the abstract + dark rule card) → legend bar (`Four cases, from faded color to lost picture`) → **2×2 Exhibition Gallery** of four real approved research cases → **3-column Lower Architecture** (4-step structured local pipeline + replicable ComfyUI kits | **Next — From single shots to whole reels**: Restoration Research Lab, repeatable whole-reel color, native healing & separate Diffusion Inpainting, Monochrome Colorization & separate Diffusion Upscaling | dark archival distinction card + 2.5 in QR block) → quiet archival footer.
 
 ## Files
 
