@@ -171,51 +171,51 @@ footer {
   <div class="rule-box">Whatever survives in the film is evidence. The models only fill what is lost.</div>
 
   <section>
-    <h2>Scope and goal</h2>
-    <p>This research brings faded color recovery, shot-level color propagation, selective damage healing, and declared full reconstruction into one local open-weight pipeline aimed at small archives and nonprofits. Every workflow starts from the original scan, requires human review in motion, and records which pixels came from the film and which were generated. All examples are workflow demonstrations, not finished restorations.</p>
+    <h2>Update since FIAT/IFTA São Paulo</h2>
+    <p>Building on research presented in São Paulo two months ago, this project now organizes local open-weight AI restoration strictly by surviving film evidence—not by model name—and focuses on moving from hand-tuned, case-by-case tests toward one repeatable pipeline small archives can run in-house. A single demonstrated shot is not a dependable default: every workflow requires full-resolution motion review and a complete provenance record.</p>
   </section>
 
   <div class="split">
     <section>
-      <h2>Why run locally</h2>
-      <p>Archival scans stay under institutional custody. Restorers can iterate repeatedly across a shot without per-run cloud fees, using fixed open-weight models and repeatable ComfyUI graphs. Local GPUs, operator time, and electricity still carry real costs.</p>
+      <h2>Why run locally &amp; replicate</h2>
+      <p>Archival scans stay under institutional custody, and restorers can iterate across a shot without per-run cloud fees. Published download kits use built-in ComfyUI nodes, exact model hashes, prompts, and seeds so results can be replicated on another machine. Hardware, time, and electricity still carry real costs.</p>
     </section>
     <section>
-      <h2>Masking versus recovery</h2>
-      <p>Hiding a scratch or bloom does not recover lost photography. Another surviving frame or element supplies real evidence; a model’s fill is an inference. Recording the difference keeps the archival record honest.</p>
+      <h2>Updated criteria &amp; project map</h2>
+      <p>Classify operations by usable evidence: Faded Color Recovery, Shot-Level Color Propagation, Diffusion Healing, and Diffusion Full Reconstruction—plus separate emerging tracks for stock-informed Black-and-White Colorization, Diffusion Inpainting (masked scratches), and Diffusion Upscaling.</p>
     </section>
   </div>
 
   <section>
-    <h2>What stays from the film, and what the model adds</h2>
+    <h2>New project organization: what stays from film, and what models add</h2>
     <table>
       <thead>
         <tr>
-          <th>Restoration mode</th>
+          <th>Project track</th>
           <th>Evidence kept from film</th>
           <th>Model contribution and limits</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Faded color (no ref.)</td>
-          <td>Original brightness, film grain, fine detail, and full scan resolution.</td>
-          <td>Inferred color only, guided by crisp edge outlines from the scan. Without a color reference, the palette is an interpretation.</td>
+          <td>Faded Color Recovery</td>
+          <td>Original brightness, film grain, fine detail, and full scan resolution stay untouched.</td>
+          <td>Inferred color only, anchored by crisp edge outlines from the scan. Without a color reference, the palette is an interpretation.</td>
         </tr>
         <tr>
-          <td>Shot-level color propagation</td>
-          <td>Original brightness and frame geometry; reviewed or historical references teach a small per-shot model (~90 s).</td>
-          <td>Consistent color across a full shot (from reviewed frames, DVD, or telecine). Poor alignment or flawed references can spread errors.</td>
+          <td>Shot-Level Color Propagation</td>
+          <td>Original brightness and frame geometry; reviewed frames or a historical DVD/telecine teach a small per-shot model (~90 s).</td>
+          <td>Consistent color across a full shot or scene. Poor alignment or flawed references can spread errors; full-size playback is required.</td>
         </tr>
         <tr>
-          <td>Selective damage &amp; gap healing</td>
-          <td>Pixels outside the declared repair mask remain bit-for-bit identical; neighboring frames anchor motion.</td>
-          <td>Rebuilds masked nitrate decay or missing exposures locally. Keep the exact repair mask and frame list on record.</td>
+          <td>Diffusion Healing</td>
+          <td>Pixels outside the declared repair mask remain bit-for-bit identical; neighboring frames anchor motion across gaps.</td>
+          <td>Rebuilds bounded nitrate decay or missing exposures locally at native resolution. Keep the exact repair mask and frame list on record.</td>
         </tr>
         <tr>
-          <td>Full reconstruction</td>
-          <td>Stabilized damaged film guides overall composition and movement when the picture cannot be kept.</td>
-          <td>Whole picture inferred; fine detail is synthetic. Must be labeled separately from recovery. (Look still in the <em>Wong Rengifo</em> crowd example used a cloud model; video pass ran locally.)</td>
+          <td>Diffusion Full Reconstruction</td>
+          <td>Stabilized damaged film guides overall composition and movement when every frame is unusable.</td>
+          <td>Whole picture inferred; fine detail is synthetic. Separated from recovery and future upscaling. (Look still in <em>Wong Rengifo</em> used a cloud model; video pass ran locally.)</td>
         </tr>
       </tbody>
     </table>
@@ -223,12 +223,12 @@ footer {
 
   <div class="split">
     <section>
-      <h2>Control and documentation</h2>
-      <p>Crisp edge outlines from the scan constrain geometry separately from color inference and final compositing. Archive the original scan, reference frames, repair masks, model settings, and generated regions together, and review every shot in motion.</p>
+      <h2>Provenance &amp; human gates</h2>
+      <p>Record the source scan, references and rights, workflow, seed, exact repair masks, and a plain statement separating film evidence from model inference (in embedded file metadata and sidecars). Research approval, public release, and app integration are kept separate.</p>
     </section>
     <section>
-      <h2>Where this is going next</h2>
-      <p>Current bottlenecks are working resolution on video models, ~10-second windows, slow runs, flicker, and drift. Active work targets full-reel color generalization, native-resolution healing, stock-informed monochrome colorization, and <b>Restoration Research Lab</b>—one local desktop workstation harness where the restorer makes every decision.</p>
+      <h2>Beyond case-by-case</h2>
+      <p>To replace ad-hoc per-shot scripts, active work brings these workflows into <b>Restoration Research Lab</b>—an open, local-first desktop harness with a familiar restoration timeline stack, built-in AI assistant, local or shared compute, and human review gates across whole reels.</p>
     </section>
   </div>
 

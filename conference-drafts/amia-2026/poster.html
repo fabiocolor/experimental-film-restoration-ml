@@ -552,18 +552,18 @@ figcaption.film-cap { color: var(--slate); }
     <div>
       <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
-      <p class="lede">Open-weight AI models now make archival color recovery and damage repair practical on a single local workstation—keeping scans under archive control, bounding models to missing information, and putting every generated pixel on record.</p>
+      <p class="lede">An update on research first presented at FIAT/IFTA São Paulo: organizing local open-weight AI restoration by surviving film evidence and moving from case-by-case experiments toward one repeatable, open pipeline.</p>
     </div>
     <div class="manifesto">
-      <div class="manifesto-kicker">The Guiding Rule</div>
-      <div class="manifesto-quote">Whatever survives in the film is evidence. The models only fill what is lost.</div>
-      <div class="manifesto-sub">Keep the original scan. Review full shots in motion. Separate film evidence from model inference.</div>
+      <div class="manifesto-kicker">Updated Archival Criteria</div>
+      <div class="manifesto-quote">Whatever survives in the film is evidence. Models only fill what is lost.</div>
+      <div class="manifesto-sub">Classify by surviving picture, not model name. A demonstrated shot is not a repeatable default. Review full shots in motion and record every mask.</div>
     </div>
   </header>
 
   <!-- SEMANTIC LEGEND -->
   <div class="key-strip">
-    <span class="key-strip-title">Four Real Restoration Cases Across the Research Spectrum</span>
+    <span class="key-strip-title">New Project Organization · Classified by Surviving Film Evidence</span>
     <div class="legend">
       <span class="legend-item"><span class="swatch film"></span>Original film evidence kept</span>
       <span class="legend-item"><span class="swatch ai"></span>Model-inferred / generated region</span>
@@ -635,12 +635,12 @@ figcaption.film-cap { color: var(--slate); }
       </div>
     </article>
 
-    <!-- QUADRANT 03: SELECTIVE DAMAGE & MISSING-FRAME HEALING -->
+    <!-- QUADRANT 03: DIFFUSION HEALING -->
     <article class="card">
       <div class="card-head">
         <div class="card-title-group">
           <span class="num">03</span>
-          <h2>Damage &amp; Missing-Frame Healing</h2>
+          <h2>Diffusion Healing</h2>
         </div>
         <span class="film-tag"><em>Fatty’s Day Off</em> (1913) · Nitrate scan, native res</span>
       </div>
@@ -676,12 +676,12 @@ figcaption.film-cap { color: var(--slate); }
       </div>
     </article>
 
-    <!-- QUADRANT 04: FULL RECONSTRUCTION -->
+    <!-- QUADRANT 04: DIFFUSION FULL RECONSTRUCTION -->
     <article class="card rebuild">
       <div class="card-head">
         <div class="card-title-group">
           <span class="num">04</span>
-          <h2>Full Reconstruction</h2>
+          <h2>Diffusion Full Reconstruction</h2>
         </div>
         <span class="film-tag"><em>Wong Rengifo</em> 16mm · Total-loss emulsion</span>
       </div>
@@ -714,7 +714,7 @@ figcaption.film-cap { color: var(--slate); }
           </div>
         </div>
         <div class="wong-note">
-          <b>Why the boundary matters:</b> Cases 01–03 preserve surviving film pixels as ground truth. Case 04 replaces unusable frames—kept separate so audiences and archivists never mistake reconstruction for photography.
+          <b>Reorganized since São Paulo:</b> Healing (Case 03) repairs bounded losses on surviving picture; Full Reconstruction (Case 04) replaces unusable frames—kept strictly separate from recovery and from future upscaling.
         </div>
       </div>
     </article>
@@ -724,65 +724,65 @@ figcaption.film-cap { color: var(--slate); }
   <!-- LOWER 3-COLUMN ARCHITECTURE -->
   <section class="lower-grid">
 
-    <!-- COL 1: PIPELINE -->
+    <!-- COL 1: PIPELINE & CRITERIA -->
     <div class="lower-col">
-      <div class="col-kicker">Method</div>
-      <h2>How one local pipeline works</h2>
+      <div class="col-kicker">Method &amp; Criteria</div>
+      <h2>One structured local pipeline</h2>
       <div class="steps">
         <div class="step-row">
           <span class="step-num">01</span>
           <div>
-            <h3>Start from the scan</h3>
-            <p>Keep every usable pixel and compare surviving film elements first.</p>
+            <h3>Start from the scan &amp; classify</h3>
+            <p>Keep usable pixels first; pick the route by surviving evidence, not model name.</p>
           </div>
         </div>
         <div class="step-row">
           <span class="step-num">02</span>
           <div>
-            <h3>Lock to film geometry</h3>
-            <p>Guide local open-weight models with crisp edge outlines and reviewed frames.</p>
+            <h3>Constrain geometry locally</h3>
+            <p>Anchor open-weight models with crisp edge outlines, tracked motion, or reviewed frames.</p>
           </div>
         </div>
         <div class="step-row focus">
           <span class="step-num">03</span>
           <div>
             <h3>Fill only what is lost</h3>
-            <p>Merge color onto scan brightness, or limit picture repair to declared masks.</p>
+            <p>Merge color onto scan brightness, or limit picture repair inside declared masks.</p>
           </div>
         </div>
         <div class="step-row">
           <span class="step-num">04</span>
           <div>
-            <h3>Review &amp; document</h3>
-            <p>Inspect full shots in motion; archive scans, masks, settings, and outputs.</p>
+            <h3>Review in motion &amp; document</h3>
+            <p>Approve shots at full size and speed; archive scans, masks, seeds, and records.</p>
           </div>
         </div>
       </div>
       <div class="spec-pill">
-        <b>Local workstation:</b> 16–32 GB NVIDIA GPU (8 GB+ for stills), built-in ComfyUI nodes, Python &amp; FFmpeg. Scans stay in-house; hardware, time, and electricity still cost.
+        <b>Replicable today:</b> Built-in ComfyUI download kits (exact hashes, prompts, seeds) on 16–32 GB NVIDIA GPUs (8 GB+ or Comfy Cloud for stills). Scans stay in-house; hardware, time, and power still cost.
       </div>
     </div>
 
-    <!-- COL 2: WHERE THIS IS GOING NEXT -->
+    <!-- COL 2: BEYOND CASE-BY-CASE -->
     <div class="lower-col mid">
-      <div class="col-kicker">Roadmap</div>
-      <h2>Where this is going next</h2>
+      <div class="col-kicker">Beyond Case-by-Case</div>
+      <h2>Toward a repeatable pipeline</h2>
       <div class="roadmap">
-        <div class="road-item">
-          <h3>Full-reel color generalization <span>Scenes &amp; reels</span></h3>
-          <p>Moving beyond shot-by-shot tuning toward automatic recovery across complete reels—handling raw faded scans and pre-balanced copies while keeping original brightness authoritative.</p>
-        </div>
-        <div class="road-item">
-          <h3>Native-resolution healing <span>Longer windows</span></h3>
-          <p>Scaling masked nitrate healing and two-stage tear repair past current ~10-second windows toward full scan resolution and film-true cadence, using AI only where conventional tools fail.</p>
-        </div>
-        <div class="road-item">
-          <h3>Stock-informed monochrome color <span>1920s films</span></h3>
-          <p>Expanding local open-weight colorization guided by panchromatic and orthochromatic stock response (15 public-domain shots tested, including <em>The General</em>), with interpretation disclosed.</p>
-        </div>
         <div class="road-item app">
-          <h3>Restoration Research Lab <span>Local desktop app</span></h3>
-          <p>Bringing every workflow into one open, local-first workstation harness (in active development): timeline layer stack, AI assistant, ComfyUI execution, and human review gates.</p>
+          <h3>Restoration Research Lab <span>Open desktop harness</span></h3>
+          <p>Moving out of hand-tuned per-shot scripts into one local-first workstation app (in active development): familiar restoration timeline stack, AI assistant, local or shared compute, and human review gates across whole reels.</p>
+        </div>
+        <div class="road-item">
+          <h3>Repeatable whole-reel color <span>Scenes &amp; reels</span></h3>
+          <p>Turning per-shot color recovery (raw faded and pre-balanced scans) into dependable defaults across unseen footage—measuring honest first-pass reliability instead of hand-picked retries.</p>
+        </div>
+        <div class="road-item">
+          <h3>Native healing &amp; selective inpainting <span>Longer windows</span></h3>
+          <p>Scaling native-resolution nitrate healing and a separate Diffusion Inpainting line (masked scratch repair) past ~10-second windows with film-true cadence.</p>
+        </div>
+        <div class="road-item">
+          <h3>Monochrome color &amp; upscaling <span>Separate tracks</span></h3>
+          <p>Expanding stock-informed 1920s Black-and-White Colorization (15 public-domain shots tested, including <em>The General</em>) alongside a distinct Diffusion Upscaling track for reference-based detail enhancement.</p>
         </div>
       </div>
     </div>
@@ -790,9 +790,9 @@ figcaption.film-cap { color: var(--slate); }
     <!-- COL 3: DISTINCTION + OPEN ACCESS + QR -->
     <div class="lower-col">
       <div class="distinction">
-        <h3>Masking hides damage. Documentation preserves history.</h3>
-        <p>Conventional tools copy nearby pixels; AI models infer larger losses. Open models improve every few months, but the archival rule stays fixed: keep the scan, bound the model, and put every generated pixel on record.</p>
-        <p>Open ComfyUI workflows, reproducible kits, and shot records are published openly for small archives and nonprofits.</p>
+        <h3>Masking hides damage. Replicable records preserve history.</h3>
+        <p>Conventional tools copy nearby pixels; AI models infer larger losses. Models improve every few months, so the project stays anchored to fixed criteria: classify by surviving evidence, test repeatability on unseen reels, and keep research approval separate from public release.</p>
+        <p>Open ComfyUI kits, shot records, and provenance templates let small archives reproduce results without starting from scratch.</p>
       </div>
 
       <div class="qr-block">
@@ -800,7 +800,7 @@ figcaption.film-cap { color: var(--slate); }
           <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to open workflows, download kits, and examples"></a>
         </div>
         <div class="qr-copy">
-          <b>Workflows &amp; full-motion examples</b>
+          <b>Workflows, kits &amp; motion tests</b>
           <span class="url">fabiocolor.github.io/experimental-film-restoration-ml</span>
           <span class="contact"><strong>Contact:</strong> info@fabiocolor.com</span>
         </div>

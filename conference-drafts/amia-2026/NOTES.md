@@ -1,19 +1,19 @@
-# AMIA 2026 — final review draft (original cinema-archive editorial layout)
+# AMIA 2026 — final review draft (post-São Paulo update, original 2×2 layout)
 
-**Updated 27 Nov 2026.** Designed from scratch as an original 36 × 36 in square-native layout that preserves the FIAT/IFTA São Paulo poster's design *principles* (high restraint, clean editorial hierarchy, generous matte-paper breathing room, `Montserrat 800/700` + `Inter 600/400` typography, and strict color semantics separating surviving film evidence from model-inferred pixels) without copying its visual template or layout. Nothing printed, sent, published, or merged. No GitHub Actions.
+**Updated 27 Nov 2026.** Framed explicitly as a two-month update and more advanced follow-up to the FIAT/IFTA São Paulo presentation (8 Oct 2026), presenting the project's **new organization** (classified by surviving film evidence, not model name), **updated criteria** (a demonstrated shot ≠ a repeatable default; full-size motion review + provenance), and the shift from case-by-case experiments toward **one complete, repeatable pipeline** (reproducible ComfyUI kits today → **Restoration Research Lab** open desktop harness). Uses an original 36 × 36 in square-native layout that keeps the FIAT/IFTA poster's design *principles* without copying its template. Nothing printed, sent, published, or merged. No GitHub Actions.
 
 **Repo & branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
 ## Design system & layout
 
 - **Palette (warm matte paper, semantic two-accent restraint):** warm paper ground `#F8F6F1`, deep darkroom charcoal `#14191F`, archival slate-blue `#234B6E` for surviving film evidence, and film-splice crimson `#C93B2B` strictly for model-inferred / generated regions.
-- **Structure:** Asymmetric editorial masthead (title, byline, deck + dark guiding-rule card) → semantic legend bar → **2×2 Exhibition Gallery** of four real approved research cases → **3-column Lower Architecture** (4-step local pipeline + workstation specs | 4-part roadmap including Restoration Research Lab | dark distinction card + 2.5 in QR block) → quiet archival footer.
+- **Structure:** Asymmetric editorial masthead (title, byline, São Paulo follow-up lede + dark updated-criteria card) → semantic legend bar (`New Project Organization · Classified by Surviving Film Evidence`) → **2×2 Exhibition Gallery** of four real approved research cases → **3-column Lower Architecture** (4-step structured local pipeline + replicable ComfyUI kits | **Beyond Case-by-Case**: Restoration Research Lab, repeatable whole-reel color, native healing & separate Diffusion Inpainting, Monochrome Colorization & separate Diffusion Upscaling | dark archival distinction card + 2.5 in QR block) → quiet archival footer.
 
 ## Files
 
-- `poster.html` → `poster.pdf`: one page, **36 × 36 in / 2592 × 2592 pt**, `1,009,323` bytes (< 1 MiB). Print-ready actual size for FedEx Office matte paper.
-- `poster-preview.png`: `1100 × 1100` PNG rasterized directly from `poster.pdf` (`931,530` bytes).
-- `handout.html` → `handout.pdf`: one page, **US Letter / 612 × 792 pt**, `72,392` bytes, styled as a matched companion to the poster.
+- `poster.html` → `poster.pdf`: one page, **36 × 36 in / 2592 × 2592 pt**, `1,011,107` bytes (< 1 MiB). Print-ready actual size for FedEx Office matte paper.
+- `poster-preview.png`: `1100 × 1100` PNG rasterized directly from `poster.pdf` (`942,258` bytes).
+- `handout.html` → `handout.pdf`: one page, **US Letter / 612 × 792 pt**, `73,626` bytes, styled as a matched companion to the poster.
 - `assets/fonts/`: OFL-licensed `Montserrat-700.ttf`, `Montserrat-800.ttf`, `Inter-400.ttf`, `Inter-600.ttf` (with `OFL-Montserrat.txt` and `OFL-Inter.txt`).
 - Build command: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium`.
 - `assets.json`: exact JIMINU master paths, SHA-256 hashes, native decoded dimensions, exported print dimensions, and approval records for all 11 JPEGs. Zero cropping, grading, retouching, or new AI inference (only Lanczos sizing from verified masters, plus the diagnostic `#C93B2B` repair-support tint on `fdo-mask-1962.jpg`).

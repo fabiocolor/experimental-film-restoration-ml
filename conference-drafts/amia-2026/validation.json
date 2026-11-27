@@ -159,8 +159,8 @@
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 1009323,
-      "pdf_sha256": "76375aff0f31a10fce109277303b6f63a11e1db0ad9f533cb790f0dce3e23c2a"
+      "pdf_bytes": 1011143,
+      "pdf_sha256": "870d6f3abe7c59d13414ddb869771f31ef101441be23f8544f2c424f1c5c3a2d"
     },
     "handout": {
       "width": 816,
@@ -212,8 +212,8 @@
         792.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 72392,
-      "pdf_sha256": "8387983818daac35f02893bf56aa0b2662fb4320b8e29e213e0fe0a3b38268e2"
+      "pdf_bytes": 73528,
+      "pdf_sha256": "b825e73ba7bfc80ecaf134340295b0b0942176269a915fec5a00ee4d12cf57ed"
     }
   },
   "chromium_version": "155.0.8059.84"
