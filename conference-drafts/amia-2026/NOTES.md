@@ -18,41 +18,40 @@
 - Build command: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium`.
 - `assets.json`: exact JIMINU master paths, SHA-256 hashes, native decoded dimensions, exported print dimensions, and approval records for all 11 JPEGs. Zero cropping, grading, retouching, or new AI inference (only Lanczos sizing from verified masters, plus the diagnostic `#C93B2B` repair-support tint on `fdo-mask-1962.jpg`).
 
-## Four real showcase cases (current state of research, 27 Nov 2026)
+## Four cases (27 Nov 2026, second revision)
 
-1. **01 Faded Color Recovery (100% local):** *Counter Attack* (1976), 35mm crowd pan frame 74 — **`T182`** approved 30 Sep 2026 (`1920 × 1440` master). Rebuilt locally on original scan brightness, grain, and detail without a color reference.
-2. **02 Shot-Level Color Propagation (100% local):** *Unman, Wittering and Zigo* (1971), choir pan frame 120 (archive.org 35mm trailer reel, `2048 × 1556` master, shown at FIAT/IFTA 2026). Lightweight per-shot model trained locally in ~90 seconds carries stained glass and skin tones across the pan on original brightness.
-3. **03 Damage & Missing-Frame Healing (100% local):** *Fatty's Day Off* (Keystone, 1913; Library and Archives Canada / Dawson City collection, IDC 43802) — **`FDO-HEAL-002 q1 r6`** approved 24 Nov 2026 (Hub `c6228d37`, native `1408 × 1024`, Qwen Image Edit 2511 + 3-pass Wan 2.1 VACE 14B). Shows both partial-frame nitrate bloom + exact crimson pixel-record mask (exposure `1962`: `60.5%` bit-identical original pixels kept, `39.5%` generated) and missing-frame whiteout rebuilt from surrounding exposures (`1946`: `99.9%` lost, bridged from `1944` & `1949`).
-4. **04 Full Reconstruction (total-loss footage, declared separately):** *Wong Rengifo* 16mm riverbank crowd, frame `k=100` — **`WONGR01-FR-001 r25`** (`960 × 768` DPX quality pass, `approved_with_notes` 25 Nov 2026, Hub `d375c97c`, zero annotations on `k=76..128`). Explicitly separated from recovery; transparently notes that the look reference still used a cloud image model while the video pass ran locally.
+Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour cases. He confirmed that everything cleared for FIAT/IFTA is cleared for AMIA, including the StudioCanal clips (permission email 28 Sep 2026; credit "Footage courtesy of STUDIOCANAL" required).
 
-**Where this is going next (4-part roadmap):**
-1. Full-reel color generalization across scenes and reels (raw faded and pre-balanced sources).
-2. Native-resolution healing and two-stage tear reconstruction with film-true cadence beyond ~10-second windows.
-3. Stock-informed monochrome colorization (15 public-domain 1920s shots tested, including *The General*).
-4. **Restoration Research Lab** — one open, local-first desktop workstation harness (in active development) combining timeline layer stacks, an AI assistant, ComfyUI execution, and human review gates.
+1. **01 Faded Color:** *Counter Attack* (1976), frame 74 — T182, approved 30 Sep 2026.
+2. **02 Missing Frames:** *Poison Pen* (1939, StudioCanal) — PP013B gap-only diffusion fill, approved 22 Sep 2026. The delivered master covers frames 24–39 with holds of frames 23 and 32; frame 32 survives, so 15 frames are missing. Shown: master frame 28 (hold) vs rebuilt frame 28. Source: FIAT talk handoff `talk/media/04_reconstruction_poison_pen/`. Research test, not the StudioCanal master.
+3. **03 Nitrate Damage:** *Fatty's Day Off* (1913, LAC / Dawson City) — FDO-HEAL-002 q1 r6, approved 24 Nov 2026: frame 1962 bloom + mask, frame 1946 rebuilt from 1944 and 1949.
+4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frames 80 and 280. Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved result from the FIAT evidence stream `s15-11` (H.264 stream copy, not the master export). Look references from ChatGPT Images, disclosed on the poster and handout.
 
-## Still provenance and effective print resolution
+*Unman, Wittering and Zigo* and *Wong Rengifo* were removed. Their JPEGs stay in `assets/` until Fabio approves the final poster.
 
-| Asset | Work & frame | Master source | Exported px | Print size (in) | Effective PPI |
-| --- | --- | --- | --- | --- | --- |
-| `counter-source-074.jpg` | *Counter Attack* (1976), f74 scan | `1920 × 1440` PNG | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
-| `counter-result-074.jpg` | *Counter Attack* (1976), f74 color | `1920 × 1440` MKV | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
-| `unman-source-120.jpg` | *Unman, Wittering and Zigo* (1971), f120 scan | `2048 × 1556` PNG | `1360 × 1033` | `8.31 × 6.32` | **163.6 ppi** |
-| `unman-result-120.jpg` | *Unman, Wittering and Zigo* (1971), f120 color | `2048 × 1556` MP4 | `1360 × 1033` | `8.31 × 6.32` | **163.6 ppi** |
-| `fdo-source-1962.jpg` | *Fatty's Day Off* (1913), exp 1962 scan | `1408 × 1024` PNG | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-healed-1962.jpg` | *Fatty's Day Off* (1913), exp 1962 healed | `1408 × 1024` PNG | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-mask-1962.jpg` | *Fatty's Day Off* (1913), exp 1962 mask overlay | `1408 × 1024` PNG | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-source-1946.jpg` | *Fatty's Day Off* (1913), exp 1946 whiteout | `1408 × 1024` PNG | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
-| `fdo-rebuilt-1946.jpg` | *Fatty's Day Off* (1913), exp 1946 rebuilt | `1408 × 1024` PNG | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
-| `wong-source-100.jpg` | *Wong Rengifo* 16mm crowd, f100 scan | `960 × 768` MP4 | `960 × 768` | `6.00 × 4.80` | **160.1 ppi** |
-| `wong-rebuilt-100.jpg` | *Wong Rengifo* 16mm crowd, f100 rebuilt | `960 × 768` MP4 | `960 × 768` | `6.00 × 4.80` | **160.1 ppi** |
+## Effective print resolution (from validation.json)
 
-- **Stills below 150 ppi:** None (`0`).
-- **Omitted by policy:** StudioCanal / client footage (*Poison Pen*, *For Better, For Worse*, *Knockabout*), *Knights of the Trail* (view-only permission), *Mission Kill*, Prelinger B&W colorizations.
+| Asset | Exported px | Print size (in) | Effective PPI |
+| --- | --- | --- | --- |
+| `counter-source-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
+| `counter-result-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
+| `pp-held-028.jpg` | `1480 × 1080` | `8.31 × 6.07` | **178 ppi** |
+| `pp-rebuilt-028.jpg` | `1480 × 1080` | `8.31 × 6.07` | **178 ppi** |
+| `fdo-source-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
+| `fdo-healed-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
+| `fdo-mask-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
+| `fdo-source-1946.jpg` | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
+| `fdo-rebuilt-1946.jpg` | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
+| `tint-source-080.jpg` | `598 × 432` | `3.92 × 2.83` | **152.6 ppi** |
+| `tint-rebuilt-080.jpg` | `598 × 432` | `3.92 × 2.83` | **152.5 ppi** |
+| `tint-source-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.6 ppi** |
+| `tint-rebuilt-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.5 ppi** |
+
+- **Stills below 150 ppi:** none. The lowest are the *El Tinterillo* frames at about 152 ppi. They are capped by the 768 × 432 output and the stream copy, so a master export from restore3 (`runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/`) would print cleaner at the same size. New stills were compressed (JPEG q74–84) to keep poster.pdf under the 1 MiB repo limit.
 
 ## Open questions for Fabio before printing
 
-1. **LAC exhibition clearance for *Fatty's Day Off* (1913):** Confirm the Library and Archives Canada / Dawson City copy (1913 US public domain by date) is cleared for the printed poster and AMIA's public online PNG posting.
-2. **Keep *Wong Rengifo* riverbank crowd (`r25`) as Case 04?** Confirm keeping `WONGR01-FR-001 r25` frame `k=100` (with its disclosed cloud look-reference note) to showcase Full Reconstruction at `160.1 ppi`, or say if you prefer swapping Case 04 to *The General* (1926, 100% local monochrome colorization) so all four visual cases are 100% local end-to-end.
-3. **Handout public code links:** The four pillar research repositories remain private on GitHub; confirm the three current public QR links (`experimental-film-restoration-ml`, `/downloads/`, `/fiat-ifta-2026-companion/`) are final.
-4. **Contact email & optional native-res local PDF:** Confirm keeping `info@fabiocolor.com` in the bottom QR block (with exact byline `Fabio P. Bedoya Huerta · Independent research in film restoration` at top), and whether you want an uncompressed local-only FedEx PDF exported outside Git using full unresized masters.
+1. *El Tinterillo*: year, director or credit line for the footer.
+2. StudioCanal's permission was for the FIAT/IFTA presentation. AMIA posts poster PNGs online; confirm that is fine for *Poison Pen*, or ask AMIA not to post it.
+3. LAC clearance for *Fatty's Day Off* on the printed poster and online PNG.
+4. Final handout QR links (repository, downloads, FIAT/IFTA talk page).

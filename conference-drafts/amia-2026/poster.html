@@ -173,7 +173,7 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 0.62in;
-  row-gap: 0.56in;
+  row-gap: 0.44in;
 }
 .card {
   display: flex;
@@ -274,7 +274,7 @@ figcaption.film-cap { color: var(--slate); }
   gap: 0.15in;
 }
 .fdo-bottom {
-  margin-top: 0.24in;
+  margin-top: 0.16in;
   display: grid;
   grid-template-columns: 8.20in 1fr;
   gap: 0.24in;
@@ -295,6 +295,7 @@ figcaption.film-cap { color: var(--slate); }
   flex-direction: column;
   justify-content: center;
 }
+.fdo-note p { margin: 0; }
 .fdo-note b {
   display: block;
   font-family: "Montserrat", sans-serif;
@@ -306,9 +307,10 @@ figcaption.film-cap { color: var(--slate); }
 .fdo-note .ai-text { color: var(--crimson); font-weight: 600; }
 
 /* Quadrant 04: Full reconstruction 2-up (kept <= 6 in wide for >160 ppi) + editorial callout */
+.card .ledger + .ledger { margin-top: 0; }
 .wong-layout {
   display: grid;
-  grid-template-columns: 12.15in 1fr;
+  grid-template-columns: 8.0in 1fr;
   gap: 0.24in;
   align-items: stretch;
 }
@@ -316,6 +318,7 @@ figcaption.film-cap { color: var(--slate); }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.16in;
+  row-gap: 0.22in;
 }
 .wong-side {
   background: var(--crimson-tint);
@@ -604,28 +607,28 @@ figcaption.film-cap { color: var(--slate); }
       <div class="card-head">
         <div class="card-title-group">
           <span class="num">02</span>
-          <h2>Color Through a Whole Shot</h2>
+          <h2>Missing Frames</h2>
         </div>
-        <span class="film-tag"><em>Unman, Wittering and Zigo</em> (1971) · 35mm</span>
+        <span class="film-tag"><em>Poison Pen</em> (1939) · Camera negative</span>
       </div>
       <div class="pair-big">
         <figure>
-          <figcaption class="film-cap">Faded scan · frame 120</figcaption>
-          <img class="img-film" src="assets/unman-source-120.jpg" alt="Faded magenta 35mm trailer scan of choir pan, frame 120">
+          <figcaption class="film-cap">Restored master · gap covered by frozen frames</figcaption>
+          <img class="img-film" src="assets/pp-held-028.jpg" alt="Poison Pen restored master inside the gap: frame 23 repeated over the missing frames">
         </figure>
         <figure>
-          <figcaption class="ai-cap">Model trained on this shot · about 90 s</figcaption>
-          <img class="img-ai" src="assets/unman-result-120.jpg" alt="Shot-level propagated color merged onto original scan brightness, frame 120">
+          <figcaption class="ai-cap">Rebuilt · frame 28 of the gap</figcaption>
+          <img class="img-ai" src="assets/pp-rebuilt-028.jpg" alt="Poison Pen frame 28 rebuilt inside the gap, following the actors' movement">
         </figure>
       </div>
       <div class="ledger">
         <div class="ledger-col">
           <b>From the film</b>
-          Brightness, dirt and texture. A few corrected frames, or an old DVD, show what the color should be.
+          Every frame before and after the gap, and the sound, which kept running.
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          A small model trained on the shot carries that color, frame by frame, through the whole pan.
+          Only the 15 missing frames, following the actors’ movement tracked across the gap.
         </div>
       </div>
     </article>
@@ -634,7 +637,7 @@ figcaption.film-cap { color: var(--slate); }
       <div class="card-head">
         <div class="card-title-group">
           <span class="num">03</span>
-          <h2>Damage and Missing Frames</h2>
+          <h2>Nitrate Damage</h2>
         </div>
         <span class="film-tag"><em>Fatty’s Day Off</em> (1913) · Nitrate</span>
       </div>
@@ -664,8 +667,18 @@ figcaption.film-cap { color: var(--slate); }
           </figure>
         </div>
         <div class="fdo-note">
-          <b>Outside the mask, nothing changes</b>
-          <p>Every undamaged pixel stays as scanned, across all 41 frames. Where two frames are lost in the middle of a fast gesture, <span class="ai-text">the model rebuilds them from the frames around them</span>. Holding a frame would freeze the movement; optical flow leaves ghosts.</p>
+          <b>When the whole frame is gone</b>
+          <p>Two frames are lost in the middle of a fast gesture. Holding a frame would freeze the movement; optical flow leaves ghosts.</p>
+        </div>
+      </div>
+      <div class="ledger">
+        <div class="ledger-col">
+          <b>From the film</b>
+          Every undamaged pixel, exactly as scanned, across all 41 frames of the shot.
+        </div>
+        <div class="ledger-col ai">
+          <b>Generated</b>
+          Only the area marked in red, using the frames around it. The mask is kept with the result.
         </div>
       </div>
     </article>
@@ -676,38 +689,41 @@ figcaption.film-cap { color: var(--slate); }
           <span class="num">04</span>
           <h2>Rebuilding a Lost Picture</h2>
         </div>
-        <span class="film-tag"><em>Wong Rengifo</em> collection · 16mm</span>
+        <span class="film-tag"><em>El Tinterillo</em> · 16mm</span>
       </div>
       <div class="wong-layout">
         <div class="wong-pair">
           <figure>
-            <figcaption class="film-cap">Flaking 16mm · frame 100</figcaption>
-            <img class="img-film" src="assets/wong-source-100.jpg" alt="Severely flaking and stained 16mm scan of riverbank crowd, frame 100">
+            <figcaption class="film-cap">Damaged 16mm · frame 80</figcaption>
+            <img class="img-film" src="assets/tint-source-080.jpg" alt="Washed-out, heavily damaged 16mm frame of two men walking past a wall, El Tinterillo">
           </figure>
           <figure>
-            <figcaption class="ai-cap">Rebuilt frame</figcaption>
-            <img class="img-ai" src="assets/wong-rebuilt-100.jpg" alt="Whole-frame reconstruction of riverbank crowd, frame 100">
+            <figcaption class="ai-cap">Rebuilt · frame 80</figcaption>
+            <img class="img-ai" src="assets/tint-rebuilt-080.jpg" alt="Rebuilt frame 80 of the El Tinterillo stairs shot">
+          </figure>
+          <figure>
+            <figcaption class="film-cap">Damaged 16mm · frame 280</figcaption>
+            <img class="img-film" src="assets/tint-source-280.jpg" alt="Damaged 16mm frame of a man on a balcony, El Tinterillo">
+          </figure>
+          <figure>
+            <figcaption class="ai-cap">Rebuilt · frame 280</figcaption>
+            <img class="img-ai" src="assets/tint-rebuilt-280.jpg" alt="Rebuilt frame 280 of the El Tinterillo stairs shot">
           </figure>
         </div>
         <div class="wong-side">
-          <h3>When there is nothing clean to borrow from</h3>
-          <p>The emulsion is flaking on every frame. The stabilized scan guides the layout and the movement of a new picture.</p>
-          <p>The detail is generated, not recovered. The look reference was made with a cloud model; the video ran locally.</p>
+          <h3>When every frame is damaged</h3>
+          <p>A damaged 16mm print and a soft, cropped telecine are all that survive. Together they guide the layout and movement of a new picture.</p>
+          <p>One 624-frame shot, rebuilt to one look. The detail is generated, not recovered.</p>
         </div>
       </div>
-      <div class="wong-bottom">
-        <div class="ledger">
-          <div class="ledger-col">
-            <b>From the film</b>
-            Framing, where the people are, and the movement of the shot.
-          </div>
-          <div class="ledger-col ai">
-            <b>Generated</b>
-            The whole picture. Making the look reference with a local model is still in progress.
-          </div>
+      <div class="ledger">
+        <div class="ledger-col">
+          <b>From the film</b>
+          Framing, the people and the movement, from the print and the telecine.
         </div>
-        <div class="wong-note">
-          <b>A new picture, not the original.</b> A rebuilt frame follows the damaged one, and its record says so.
+        <div class="ledger-col ai">
+          <b>Generated</b>
+          The whole picture, at 768 × 432. The look references came from ChatGPT Images; the video ran locally.
         </div>
       </div>
     </article>
@@ -799,8 +815,8 @@ figcaption.film-cap { color: var(--slate); }
   </section>
 
   <footer class="footer">
-    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Wong Rengifo</em> 16mm collection.</span>
-    <span>Film frames belong to their rights holders. Workflow tests, not finished restorations.</span>
+    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL; <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>El Tinterillo</em> (16mm print and telecine).</span>
+    <span>Film frames belong to their rights holders. Research tests, not released restorations.</span>
   </footer>
 
 </main>

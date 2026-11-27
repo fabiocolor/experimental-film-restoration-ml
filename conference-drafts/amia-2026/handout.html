@@ -203,19 +203,19 @@ footer {
           <td>Only the color, guided by the edges in the scan. With no reference, the color is an interpretation.</td>
         </tr>
         <tr>
-          <td>Color through a whole shot</td>
-          <td>Brightness and framing. A few corrected frames, or an old DVD or telecine, show the color.</td>
-          <td>A small model trained on the shot (about 90 s) keeps the color steady. A poor reference spreads its mistakes, so full-size playback is checked.</td>
+          <td>Missing frames</td>
+          <td>Every frame before and after the gap, and the sound, which kept running.</td>
+          <td>Only the 15 missing frames in <em>Poison Pen</em>, following the actors’ movement tracked across the gap. Optical flow handles two or three frames; diffusion is for longer gaps.</td>
         </tr>
         <tr>
-          <td>Damage and missing frames</td>
-          <td>Every pixel outside the repair mask stays exactly as scanned. The frames around a gap guide the movement.</td>
-          <td>Repairs nitrate damage and rebuilds lost frames at full scan resolution. The mask and the list of frames are kept with the result.</td>
+          <td>Nitrate damage</td>
+          <td>Every pixel outside the repair mask stays exactly as scanned. The frames around the damage guide the repair.</td>
+          <td>Repairs nitrate decay and frames that are almost completely lost, at full scan resolution. The mask and the list of frames are kept with the result.</td>
         </tr>
         <tr>
           <td>Rebuilding a lost picture</td>
-          <td>Framing and movement from the stabilized scan, when no frame is usable.</td>
-          <td>The whole picture, so the detail is generated, not recovered. In <em>Wong Rengifo</em>, the look reference came from a cloud model; the video ran locally.</td>
+          <td>Framing and movement from the damaged 16mm print and a soft telecine, when no frame is usable.</td>
+          <td>The whole picture, at 768 × 432, so the detail is generated, not recovered. In <em>El Tinterillo</em>, the look references came from ChatGPT Images; the video ran locally.</td>
         </tr>
       </tbody>
     </table>
@@ -232,7 +232,7 @@ footer {
     </section>
   </div>
 
-  <p class="note"><b>Poster examples:</b> <em>Counter Attack</em> (1976); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Wong Rengifo</em> 16mm collection. Workflow tests, not finished restorations. Film frames belong to their rights holders.</p>
+  <p class="note"><b>Poster examples:</b> <em>Counter Attack</em> (1976); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL; <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>El Tinterillo</em> (16mm print and telecine). Research tests, not released restorations. Film frames belong to their rights holders.</p>
 
   <section class="links">
     <h2>Workflows and examples</h2>
