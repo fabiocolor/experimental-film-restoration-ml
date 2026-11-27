@@ -385,7 +385,7 @@ figcaption.film-cap { color: var(--slate); }
   border-top: 2.5pt solid var(--ink);
   padding-top: 0.36in;
   display: grid;
-  grid-template-columns: 10.7in 12.6in 1fr;
+  grid-template-columns: 1fr 10.4in;
   gap: 0.52in;
   align-items: start;
 }
@@ -550,6 +550,30 @@ figcaption.film-cap { color: var(--slate); }
 .qr-copy .url { color: var(--slate); font-weight: 600; overflow-wrap: anywhere; }
 .qr-copy .contact { display: block; margin-top: 0.10in; color: var(--muted); }
 .qr-copy .contact strong { color: var(--ink); }
+
+/* Lower section: published graphs */
+.graphs { display: grid; grid-template-columns: 7.9in 11.96in; gap: 0.24in; align-items: end; }
+.graphs figcaption { font-size: 19pt; line-height: 1.22; color: var(--ink); font-weight: 400; margin-bottom: 0.08in; }
+.graphs figcaption b { color: var(--slate); }
+.graph-shot { width: 100%; height: auto; display: block; box-shadow: 0 0 0 1pt var(--ink); background: #121212; }
+.graph-wrap { position: relative; }
+.chip { position: absolute; transform: translate(-50%, -50%); }
+.chip i, .graphs figcaption i {
+  font-style: normal; display: inline-grid; place-items: center;
+  width: 0.36in; height: 0.36in; border-radius: 50%;
+  background: var(--crimson); color: #fff; font-weight: 700;
+  font-family: "Montserrat", sans-serif; font-size: 18pt;
+  box-shadow: 0 0 0 2.5pt #fff;
+}
+.graphs figcaption i { width: 0.3in; height: 0.3in; box-shadow: none; margin: 0 0.04in 0 0.10in; vertical-align: 0.02in; }
+.graphs figcaption .step { white-space: nowrap; margin-right: 0.12in; }
+.graphs figcaption i { margin-left: 0 !important; }
+.lower-col.side { display: flex; flex-direction: column; gap: 0.22in; }
+.next-k { margin-bottom: -0.10in; }
+.next-list { list-style: none; font-size: 20pt; line-height: 1.26; }
+.next-list li { padding-left: 0.18in; border-left: 3pt solid var(--slate); margin-bottom: 0.08in; }
+.next-list li:first-child { border-left-color: var(--crimson); }
+.lower-col.side .qr-block { margin-top: 0; }
 
 /* ---------- Quiet Footer ---------- */
 .footer {
@@ -748,73 +772,43 @@ figcaption.film-cap { color: var(--slate); }
   <section class="lower-grid">
 
     <div class="lower-col">
-      <div class="col-kicker">Method</div>
-      <h2>The same four steps for every film</h2>
-      <div class="steps">
-        <div class="step-row">
-          <span class="step-num">01</span>
-          <div>
-            <h3>Start from the scan</h3>
-            <p>Keep every usable pixel. What survives decides the route.</p>
-          </div>
-        </div>
-        <div class="step-row">
-          <span class="step-num">02</span>
-          <div>
-            <h3>Guide the model</h3>
-            <p>Edges, motion and corrected frames from the scan hold the model in place.</p>
-          </div>
-        </div>
-        <div class="step-row focus">
-          <span class="step-num">03</span>
-          <div>
-            <h3>Fill only what is lost</h3>
-            <p>New color goes on the scan’s own brightness. Repairs stay inside a mask.</p>
-          </div>
-        </div>
-        <div class="step-row">
-          <span class="step-num">04</span>
-          <div>
-            <h3>Check and record</h3>
-            <p>Review each shot at full size and speed. Keep the scan, masks, seeds and settings.</p>
-          </div>
-        </div>
+      <div class="col-kicker">How it’s done</div>
+      <h2>The actual ComfyUI graphs, as published</h2>
+      <div class="graphs">
+        <figure>
+          <figcaption><b>01 · Faded color, one frame</b><br><span class="step"><i>1</i> Scan, color chart, edges</span> <span class="step"><i>2</i> Qwen Image Edit</span> <span class="step"><i>3</i> 4-step sample</span> <span class="step"><i>4</i> Color onto the scan’s brightness</span></figcaption>
+          <div class="graph-wrap"><img class="graph-shot" src="assets/graph-colour-single.jpg" alt="ComfyUI graph for single-frame faded color recovery">
+            <span class="chip" style="left:8.1%;top:32.2%"><i>1</i></span>
+            <span class="chip" style="left:26.0%;top:6.8%"><i>2</i></span>
+            <span class="chip" style="left:60.5%;top:6.7%"><i>3</i></span>
+            <span class="chip" style="left:84.3%;top:9.6%"><i>4</i></span></div>
+        </figure>
+        <figure>
+          <figcaption><b>04 · <em>El Tinterillo</em>, one 10-second window</b><br><span class="step"><i>1</i> Damaged scan + telecine for movement</span> <span class="step"><i>2</i> Reference stills for look</span> <span class="step"><i>3</i> MiniMax H3, 20 steps</span> <span class="step"><i>4</i> Rebuilt window</span></figcaption>
+          <div class="graph-wrap"><img class="graph-shot" src="assets/graph-stairs.jpg" alt="ComfyUI graph for the El Tinterillo stairs reconstruction">
+            <span class="chip" style="left:21.0%;top:6.0%"><i>1</i></span>
+            <span class="chip" style="left:21.0%;top:73.4%"><i>2</i></span>
+            <span class="chip" style="left:62.9%;top:8.9%"><i>3</i></span>
+            <span class="chip" style="left:94.2%;top:8.3%"><i>4</i></span></div>
+        </figure>
       </div>
       <div class="spec-pill">
-        <b>Runs today:</b> ComfyUI workflows with the exact models, prompts and seeds, on a 16–32 GB NVIDIA GPU (8 GB for stills). Scans stay in-house, but hardware, time and power still cost money.
+        <b>Runs today:</b> built-in ComfyUI nodes, exact models, prompts and seeds in each graph. 16–32 GB NVIDIA GPU (8 GB for stills).
       </div>
     </div>
 
-    <div class="lower-col mid">
-      <div class="col-kicker">Next</div>
-      <h2>From single shots to whole reels</h2>
-      <div class="roadmap">
-        <div class="road-item app">
-          <h3>Restoration Research Lab <span>Desktop app</span></h3>
-          <p>One local app for these workflows, on a familiar restoration timeline. In development.</p>
-        </div>
-        <div class="road-item">
-          <h3>Color for whole reels <span>Scenes &amp; reels</span></h3>
-          <p>The same settings on new footage, judged on the first pass.</p>
-        </div>
-        <div class="road-item">
-          <h3>Longer repairs <span>Past 10 seconds</span></h3>
-          <p>Full-resolution repairs on longer shots, and scratches.</p>
-        </div>
-        <div class="road-item">
-          <h3>Black-and-white and upscaling <span>Separate work</span></h3>
-          <p>1920s black-and-white films, tested on 15 shots including <em>The General</em>.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="lower-col">
+    <div class="lower-col side">
       <div class="distinction">
         <h3>Digital restoration was never about recovery. It was always about masking.</h3>
-        <p>Traditional tools copy picture from nearby. Open models can fill much larger losses, so the record of what was filled matters more.</p>
-        <p>The workflows are published openly, so small archives and nonprofits can run them themselves.</p>
+        <p>Open models can fill much larger losses, so the record of what was filled matters more.</p>
       </div>
-
+      <div class="col-kicker next-k">Next</div>
+      <ul class="next-list">
+        <li><b>Restoration Research Lab:</b> one local app for these workflows. In development.</li>
+        <li><b>Whole reels:</b> the same settings on new footage, judged on the first pass.</li>
+        <li><b>Longer repairs</b> at full resolution, and scratches.</li>
+        <li><b>Black-and-white:</b> 15 shots tested, including <em>The General</em>.</li>
+      </ul>
       <div class="qr-block">
         <div class="qr-frame">
           <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>

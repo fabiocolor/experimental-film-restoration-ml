@@ -54,3 +54,11 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 1. *El Tinterillo*: year, director or credit line for the footer.
 
 Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the three handout QR links (repository, downloads, FIAT/IFTA talk page) are final.
+
+## ComfyUI graph screenshots (27 Nov 2026)
+
+The lower section shows two published graphs, unedited, as ComfyUI draws them: `docs/downloads/colour-recovery-single-frame/graphs/colour-recovery-single-frame-fp8mixed.json` (case 01) and `docs/downloads/upscaling-stairs/graphs/stairs_w1_h3_ref2va_ui.json` (case 04). There is no published *Poison Pen* graph, so none is shown for case 02.
+
+How they were captured: a throwaway CPU-only ComfyUI 0.46.0 (commit `c450ed2`) in `~/agent-work/amia-comfy-render`, bound to 127.0.0.1:8199, opened each graph in Chromium at 2× scale. No models were loaded and nothing was run. Empty placeholder files with the exact model names, plus the kits' own inputs (`source.png`, `chart.png`, `control.png`, `w1_reference_*.png`, and `w1_source.mp4` from the `examples-2026-10` release), stopped ComfyUI from flagging missing files. Menus, the minimap and dialogs were hidden with CSS; the graph was fitted to the view, then cropped to its content. The numbered badges are HTML overlays, placed from ComfyUI's own group and node coordinates. Scripts: scratchpad `shoot2.py` and `labels.json` (not committed).
+
+To keep `poster.pdf` under the repo's 1 MiB guard, graph and *Poison Pen* JPEGs are at q64–72 and `fdo-source-1944.jpg` at q66. For a FedEx print copy, rebuild outside Git from higher-quality exports.

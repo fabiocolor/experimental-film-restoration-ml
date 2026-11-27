@@ -166,6 +166,30 @@
           "effectivePpiY": 71.9
         },
         {
+          "src": "assets/graph-colour-single.jpg",
+          "loaded": true,
+          "naturalWidth": 1500,
+          "naturalHeight": 934,
+          "renderedInches": [
+            7.9,
+            4.919
+          ],
+          "effectivePpiX": 189.9,
+          "effectivePpiY": 189.9
+        },
+        {
+          "src": "assets/graph-stairs.jpg",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 741,
+          "renderedInches": [
+            11.96,
+            4.924
+          ],
+          "effectivePpiX": 150.5,
+          "effectivePpiY": 150.5
+        },
+        {
           "src": "assets/qr-site.svg",
           "loaded": true,
           "naturalWidth": 155,
@@ -183,8 +207,8 @@
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 996592,
-      "pdf_sha256": "2ee149e3858d99b923dd51e6755da996b925e02efb43eb9424aad53611b6e2bd"
+      "pdf_bytes": 1041448,
+      "pdf_sha256": "c381b422e87ef8ecc72fecb0d2477bc7ecd070ba1292c406e1a508c51b591c6b"
     },
     "handout": {
       "width": 816,
@@ -237,7 +261,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "ee84d364790f81b98daa18754fc15c6f067aafb40b43e8bef91d2a9ba751dcae"
+      "pdf_sha256": "96833a78c340184a834dbeefe4583bafdb9b2de64c297e9ccdcca70df2365458"
     }
   },
   "chromium_version": "155.0.8059.84"
