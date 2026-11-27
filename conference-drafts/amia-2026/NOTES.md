@@ -52,6 +52,5 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 ## Open questions for Fabio before printing
 
 1. *El Tinterillo*: year, director or credit line for the footer.
-2. StudioCanal's permission was for the FIAT/IFTA presentation. AMIA posts poster PNGs online; confirm that is fine for *Poison Pen*, or ask AMIA not to post it.
-3. LAC clearance for *Fatty's Day Off* on the printed poster and online PNG.
-4. Final handout QR links (repository, downloads, FIAT/IFTA talk page).
+
+Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the three handout QR links (repository, downloads, FIAT/IFTA talk page) are final.
