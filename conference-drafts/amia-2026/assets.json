@@ -100,60 +100,6 @@
    "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
   },
   {
-   "asset": "assets/pp-held-028.jpg",
-   "title": "Poison Pen (1939)",
-   "role": "delivered master inside the gap (frame 23 held)",
-   "frame_index_zero_based": 28,
-   "input": "04_reconstruction_poison_pen/PP013B_SOURCE_delivered_master_with_holds.mp4 (FIAT/IFTA talk handoff, talk/media)",
-   "input_sha256": "12c81955676ead438ec49b8343696943b5cb61767135226f348712ef3852d41f",
-   "decoded_dimensions": [
-    1920,
-    1080
-   ],
-   "crop_box": [
-    220,
-    0,
-    1700,
-    1080
-   ],
-   "print_dimensions_px": [
-    1360,
-    993
-   ],
-   "sha256": "b1ad5cf7e42ee384a7b3ed35f80de7cb47dd25161b2d223b4e3cf384119fd95a",
-   "approval": "PP013B gap-only fill approved 2026-09-22 (talk outline); research test, not the StudioCanal master",
-   "publication": "StudioCanal permission for FIAT/IFTA clips 2026-09-28 (credit required); Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-   "resize": "Lanczos from 1480 px crop",
-   "jpeg_quality": 74
-  },
-  {
-   "asset": "assets/pp-rebuilt-028.jpg",
-   "title": "Poison Pen (1939)",
-   "role": "gap-only diffusion fill, frame 28",
-   "frame_index_zero_based": 28,
-   "input": "04_reconstruction_poison_pen/PP013B_OUTPUT_gap_only_diffusion_place_in.mp4 (FIAT/IFTA talk handoff, talk/media)",
-   "input_sha256": "fd8ba065d613f50aa7ed23eb1156f6cfa6309e97770f762a5a14f39a31ae386b",
-   "decoded_dimensions": [
-    1920,
-    1080
-   ],
-   "crop_box": [
-    220,
-    0,
-    1700,
-    1080
-   ],
-   "print_dimensions_px": [
-    1360,
-    993
-   ],
-   "sha256": "fbf7fe766189eb731723eff9714b651ff88f730637792d7970ab2138b89cabf6",
-   "approval": "PP013B gap-only fill approved 2026-09-22 (talk outline); research test, not the StudioCanal master",
-   "publication": "StudioCanal permission for FIAT/IFTA clips 2026-09-28 (credit required); Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-   "resize": "Lanczos from 1480 px crop",
-   "jpeg_quality": 74
-  },
-  {
    "asset": "assets/tint-source-080.jpg",
    "title": "El Tinterillo (16mm)",
    "role": "damaged 16mm scan, frame 80",
@@ -296,6 +242,69 @@
    "sha256": "6d5823371a1b75823d3313ee0cd84215c6178b0a7ffc6522cf0d661ec32c17e5",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
    "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/pp-held-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "restored UHD master inside the gap (frame 23 held), window frame 31 = DPX 20863",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/carrier/b_master_63f.mov",
+   "input_sha256": "ce357a3cfe9df78ef1a4e44c61ca9c24cc184c9f96353dbd4c74dd15a7112680",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "7144705d6a1fc31993b7289bc5d84e5b7bded9dc61ee34516947fb1b01f6022f",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/pp-pose-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "approved scan-coordinate pose (PP-MOTION-001 v3) given to Wan VACE for window frame 31; inverse place-in crop=768:432:0:72, scale 5x",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/inputs/approved_pose.mp4",
+   "input_sha256": "1b507a2aa5ab99e0f8b845cef9d71ad2d23a2f4da944b893ca013f5822eec141",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "8808271a7cc42e310cc681d1c16d75e01547e64ca4d6215a9ef8d3236187f420",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/pp-rebuilt-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "PP-SYNTH-013 B gap-only fill placed in, window frame 31",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/out/place_in_B/PP013_place_in_B_R03_20832-20894_inverse.mov",
+   "input_sha256": "8d8bcc6e796b92a15aaa7d36b8b6196436f0bb00f547b47bd41417421b64f72a",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "a74364f215ccf2c8ea49cc8b9ce99bf393d5e57446a416b59f68d6cfb21da996",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
   }
  ]
 }

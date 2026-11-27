@@ -34,28 +34,40 @@
           "effectivePpiY": 163.6
         },
         {
-          "src": "assets/pp-held-028.jpg",
+          "src": "assets/pp-held-031.jpg",
           "loaded": true,
-          "naturalWidth": 1360,
-          "naturalHeight": 993,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
           "renderedInches": [
-            8.315,
-            6.071
+            5.503,
+            4.017
           ],
-          "effectivePpiX": 163.6,
-          "effectivePpiY": 163.6
+          "effectivePpiX": 199.9,
+          "effectivePpiY": 199.9
         },
         {
-          "src": "assets/pp-rebuilt-028.jpg",
+          "src": "assets/pp-pose-031.jpg",
           "loaded": true,
-          "naturalWidth": 1360,
-          "naturalHeight": 993,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
           "renderedInches": [
-            8.315,
-            6.071
+            5.503,
+            4.017
           ],
-          "effectivePpiX": 163.6,
-          "effectivePpiY": 163.6
+          "effectivePpiX": 199.9,
+          "effectivePpiY": 199.9
+        },
+        {
+          "src": "assets/pp-rebuilt-031.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.503,
+            4.017
+          ],
+          "effectivePpiX": 199.9,
+          "effectivePpiY": 199.9
         },
         {
           "src": "assets/fdo-source-1962.jpg",
@@ -183,8 +195,8 @@
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 978972,
-      "pdf_sha256": "31dd56780c2abb61c1cdcbc253835dba0ae578ee3df508585e793b7188cbfda9"
+      "pdf_bytes": 999994,
+      "pdf_sha256": "b154e4b1441b4e95c8e67096a8408a1d2ed7383f7ce643b675e0d66f8ff2a2d9"
     },
     "handout": {
       "width": 816,
@@ -237,7 +249,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "3ab3823ccd8521a7e7956af787b24f1babcdd509cc0c78fa92fb13a6f0909bc0"
+      "pdf_sha256": "de308b0fc5419bd59c0fb490fd67b0fd78965611a712a5727942b943f1632bfd"
     }
   },
   "chromium_version": "155.0.8059.84"

@@ -267,6 +267,28 @@ figcaption.film-cap { color: var(--slate); }
 }
 .ledger-col.ai b { color: var(--crimson); }
 
+/* Card 02: missing-frame process strip and shot timeline */
+.pp-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.15in;
+}
+.timeline { margin-top: 0.20in; }
+.card.pp .ledger { margin-top: auto; }
+.card.pp .timeline { margin-bottom: 0.16in; }
+.tl-cells { display: flex; gap: 1.5pt; height: 0.34in; }
+.tl-cells span { flex: 1; background: var(--slate); }
+.tl-cells span.gap { background: var(--crimson); }
+.tl-labels {
+  display: flex; justify-content: space-between;
+  font-size: 19pt; font-weight: 600; color: var(--muted); margin-top: 0.06in;
+}
+.tl-labels .tl-gap { color: var(--crimson); }
+.tl-sound {
+  margin-top: 0.06in; padding-top: 0.06in; border-top: 2.5pt dashed var(--muted);
+  font-size: 19pt; color: var(--muted);
+}
+
 /* Quadrant 03: Healing 3-panel + Missing-frame gap row */
 .fdo-top {
   display: grid;
@@ -603,7 +625,7 @@ figcaption.film-cap { color: var(--slate); }
       </div>
     </article>
 
-    <article class="card">
+    <article class="card pp">
       <div class="card-head">
         <div class="card-title-group">
           <span class="num">02</span>
@@ -611,24 +633,33 @@ figcaption.film-cap { color: var(--slate); }
         </div>
         <span class="film-tag"><em>Poison Pen</em> (1939) · Camera negative</span>
       </div>
-      <div class="pair-big">
+      <div class="pp-steps">
         <figure>
-          <figcaption class="film-cap">Restored master · gap covered by frozen frames</figcaption>
-          <img class="img-film" src="assets/pp-held-028.jpg" alt="Poison Pen restored master inside the gap: frame 23 repeated over the missing frames">
+          <figcaption class="film-cap">1 · Restored master: frozen</figcaption>
+          <img class="img-film" src="assets/pp-held-031.jpg" alt="Poison Pen restored master at frame 31 of the gap: an earlier frame repeated">
         </figure>
         <figure>
-          <figcaption class="ai-cap">Rebuilt · frame 28 of the gap</figcaption>
-          <img class="img-ai" src="assets/pp-rebuilt-028.jpg" alt="Poison Pen frame 28 rebuilt inside the gap, following the actors' movement">
+          <figcaption class="ai-cap">2 · Movement tracked across the gap</figcaption>
+          <img class="img-ai" src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap, as given to the model for frame 31">
         </figure>
+        <figure>
+          <figcaption class="ai-cap">3 · Rebuilt from that movement</figcaption>
+          <img class="img-ai" src="assets/pp-rebuilt-031.jpg" alt="Poison Pen frame 31 rebuilt inside the gap, following the tracked movement">
+        </figure>
+      </div>
+      <div class="timeline" aria-label="63-frame shot with frames 24 to 38 missing">
+        <div class="tl-cells"><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span></div>
+        <div class="tl-labels"><span>Frame 0</span><span class="tl-gap">Frames 24–38 · 15 missing, rebuilt</span><span>62</span></div>
+        <div class="tl-sound">Sound runs through the whole shot, so the gap has to be filled, not cut</div>
       </div>
       <div class="ledger">
         <div class="ledger-col">
           <b>From the film</b>
-          Every frame before and after the gap, and the sound, which kept running.
+          Every frame before and after the gap, and the sound.
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          Only the 15 missing frames, following the actors’ movement tracked across the gap.
+          Only the 15 missing frames. Every other frame is left as it was.
         </div>
       </div>
     </article>
