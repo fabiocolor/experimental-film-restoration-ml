@@ -106,16 +106,28 @@
           "effectivePpiY": 186.1
         },
         {
+          "src": "assets/fdo-source-1944.jpg",
+          "loaded": true,
+          "naturalWidth": 880,
+          "naturalHeight": 640,
+          "renderedInches": [
+            5.503,
+            4.002
+          ],
+          "effectivePpiX": 159.9,
+          "effectivePpiY": 159.9
+        },
+        {
           "src": "assets/fdo-source-1946.jpg",
           "loaded": true,
           "naturalWidth": 880,
           "naturalHeight": 640,
           "renderedInches": [
-            4.03,
-            2.931
+            5.503,
+            4.002
           ],
-          "effectivePpiX": 218.4,
-          "effectivePpiY": 218.4
+          "effectivePpiX": 159.9,
+          "effectivePpiY": 159.9
         },
         {
           "src": "assets/fdo-rebuilt-1946.jpg",
@@ -123,11 +135,11 @@
           "naturalWidth": 880,
           "naturalHeight": 640,
           "renderedInches": [
-            4.03,
-            2.931
+            5.503,
+            4.002
           ],
-          "effectivePpiX": 218.4,
-          "effectivePpiY": 218.4
+          "effectivePpiX": 159.9,
+          "effectivePpiY": 159.9
         },
         {
           "src": "assets/tint-source-080.jpg",
@@ -135,11 +147,11 @@
           "naturalWidth": 598,
           "naturalHeight": 432,
           "renderedInches": [
-            3.92,
-            2.832
+            8.315,
+            6.007
           ],
-          "effectivePpiX": 152.6,
-          "effectivePpiY": 152.6
+          "effectivePpiX": 71.9,
+          "effectivePpiY": 71.9
         },
         {
           "src": "assets/tint-rebuilt-080.jpg",
@@ -147,35 +159,11 @@
           "naturalWidth": 598,
           "naturalHeight": 432,
           "renderedInches": [
-            3.92,
-            2.832
+            8.315,
+            6.007
           ],
-          "effectivePpiX": 152.5,
-          "effectivePpiY": 152.5
-        },
-        {
-          "src": "assets/tint-source-280.jpg",
-          "loaded": true,
-          "naturalWidth": 598,
-          "naturalHeight": 432,
-          "renderedInches": [
-            3.92,
-            2.832
-          ],
-          "effectivePpiX": 152.6,
-          "effectivePpiY": 152.6
-        },
-        {
-          "src": "assets/tint-rebuilt-280.jpg",
-          "loaded": true,
-          "naturalWidth": 598,
-          "naturalHeight": 432,
-          "renderedInches": [
-            3.92,
-            2.832
-          ],
-          "effectivePpiX": 152.5,
-          "effectivePpiY": 152.5
+          "effectivePpiX": 71.9,
+          "effectivePpiY": 71.9
         },
         {
           "src": "assets/qr-site.svg",
@@ -195,8 +183,8 @@
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 999994,
-      "pdf_sha256": "b154e4b1441b4e95c8e67096a8408a1d2ed7383f7ce643b675e0d66f8ff2a2d9"
+      "pdf_bytes": 996592,
+      "pdf_sha256": "2ee149e3858d99b923dd51e6755da996b925e02efb43eb9424aad53611b6e2bd"
     },
     "handout": {
       "width": 816,
@@ -249,7 +237,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "de308b0fc5419bd59c0fb490fd67b0fd78965611a712a5727942b943f1632bfd"
+      "pdf_sha256": "ee84d364790f81b98daa18754fc15c6f067aafb40b43e8bef91d2a9ba751dcae"
     }
   },
   "chromium_version": "155.0.8059.84"

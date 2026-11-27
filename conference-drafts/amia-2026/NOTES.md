@@ -24,8 +24,8 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 
 1. **01 Faded Color:** *Counter Attack* (1976), frame 74 — T182, approved 30 Sep 2026.
 2. **02 Missing Frames:** *Poison Pen* (1939, StudioCanal) — PP-SYNTH-013 B (the talk's "PP013B"), gap-only Wan VACE fill on the UHD final-master-derived base, approved 22 Sep 2026 (Hub `d19e4028`). 63-frame window (DPX 20832–20894); gap = window frames 24–38 (15 frames), covered by holds in the restored master. The card shows frame 31 three ways: the restored master (frozen; identical to frame 23), the approved scan-coordinate pose skeleton actually given to the model (PP-MOTION-001 v3, `~/pp013_b/inputs/approved_pose.mp4`, mapped with the recorded inverse place-in `crop=768:432:0:72`, scale ×5), and the placed-in result (`~/pp013_b/out/place_in_B/PP013_place_in_B_R03_20832-20894_inverse.mov`, 3840 × 2160). Below them, a 63-cell timeline marks frames 24–38. Research test, not the StudioCanal master.
-3. **03 Nitrate Damage:** *Fatty's Day Off* (1913, LAC / Dawson City) — FDO-HEAL-002 q1 r6, approved 24 Nov 2026: frame 1962 bloom + mask, frame 1946 rebuilt from 1944 and 1949.
-4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frames 80 and 280. Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved FFV1 master (`tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv`, SHA-256 matches the approval record), collected from RESTORE3 onto JIMINU. Look references from ChatGPT Images, disclosed on the poster and handout.
+3. **03 Nitrate Damage:** *Fatty's Day Off* (1913, LAC / Dawson City) — FDO-HEAL-002 q1 r6, approved 24 Nov 2026: frame 1962 bloom + mask, frame 1946 rebuilt from 1944 and 1949, with intact frame 1944 shown beside it (from `plates_native.zip::plate_1944.png`).
+4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frame 80, shown as one large pair (frame 280 exported but not used). Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved FFV1 master (`tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv`, SHA-256 matches the approval record), collected from RESTORE3 onto JIMINU. Look references from ChatGPT Images, disclosed on the poster and handout.
 
 *Unman, Wittering and Zigo* and *Wong Rengifo* were removed. Their JPEGs stay in `assets/` until Fabio approves the final poster.
 
@@ -35,19 +35,19 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 | --- | --- | --- | --- |
 | `counter-source-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
 | `counter-result-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
-| `pp-held-028.jpg` | `1480 × 1080` | `8.31 × 6.07` | **178 ppi** |
-| `pp-rebuilt-028.jpg` | `1480 × 1080` | `8.31 × 6.07` | **178 ppi** |
+| `pp-held-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
+| `pp-pose-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
+| `pp-rebuilt-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
 | `fdo-source-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
 | `fdo-healed-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
 | `fdo-mask-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-source-1946.jpg` | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
-| `fdo-rebuilt-1946.jpg` | `880 × 640` | `4.03 × 2.93` | **218.4 ppi** |
-| `tint-source-080.jpg` | `598 × 432` | `3.92 × 2.83` | **152.6 ppi** |
-| `tint-rebuilt-080.jpg` | `598 × 432` | `3.92 × 2.83` | **152.5 ppi** |
-| `tint-source-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.6 ppi** |
-| `tint-rebuilt-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.5 ppi** |
+| `fdo-source-1944.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
+| `fdo-source-1946.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
+| `fdo-rebuilt-1946.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
+| `tint-source-080.jpg` | `598 × 432` | `8.31 × 6.01` | **71.9 ppi** |
+| `tint-rebuilt-080.jpg` | `598 × 432` | `8.31 × 6.01` | **71.9 ppi** |
 
-- **Stills below 150 ppi:** none. The lowest are the *El Tinterillo* frames at about 152 ppi. They are capped by the 768 × 432 output; the rebuilt frames now come from the FFV1 master. The 16mm source frames are from the 768 × 432 talk clip. New stills were compressed (JPEG q74–84) to keep poster.pdf under the 1 MiB repo limit.
+- **Below 150 ppi:** `tint-source-080.jpg` and `tint-rebuilt-080.jpg` at **71.9 ppi**. Fabio asked (27 Nov) for *El Tinterillo* to fill the card like *Counter Attack*; the approved result only exists at 768 × 432 (598 px wide after removing the film border), so it prints soft at this size by design. Everything else is 159.9 ppi or more.
 
 ## Open questions for Fabio before printing
 

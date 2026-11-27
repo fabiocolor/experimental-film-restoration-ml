@@ -305,6 +305,26 @@
    "sha256": "a74364f215ccf2c8ea49cc8b9ce99bf393d5e57446a416b59f68d6cfb21da996",
    "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
    "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/fdo-source-1944.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "original nitrate scan, intact neighbor used for the 1946 rebuild",
+   "stream_frame_number": 1944,
+   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1944.png",
+   "input_sha256": "ace176aa6d53fd6ae2717ba5ace8341908644070b86aca48e195521e4e4fb060",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    880,
+    640
+   ],
+   "sha256": "b39bb3c28cebd69f2ddf2ff4b504778471f28db7d9e367092f6d901f84138b68",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
   }
  ]
 }

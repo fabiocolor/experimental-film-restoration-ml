@@ -45,7 +45,7 @@ em { font-style: italic; }
   padding: 0.84in 0.88in 0.68in;
   display: flex;
   flex-direction: column;
-  gap: 0.46in;
+  gap: 0.36in;
   background: var(--paper);
 }
 
@@ -173,7 +173,7 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 0.62in;
-  row-gap: 0.44in;
+  row-gap: 0.36in;
 }
 .card {
   display: flex;
@@ -295,6 +295,7 @@ figcaption.film-cap { color: var(--slate); }
   grid-template-columns: repeat(3, 1fr);
   gap: 0.15in;
 }
+.fdo-row2 { margin-top: 0.16in; }
 .fdo-bottom {
   margin-top: 0.16in;
   display: grid;
@@ -576,7 +577,7 @@ figcaption.film-cap { color: var(--slate); }
     <div>
       <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
-      <p class="lede">For many films, the only copy left is a faded or damaged print. Open AI models can now work on that scan on a single local machine. The same steps apply to every film, and each result records which pixels came from the film and which were generated.</p>
+      <p class="lede">For many films, the only copy left is a faded or damaged print. Open AI models can now work on that scan on one local machine, with the same steps for every film and a record of which pixels were generated.</p>
     </div>
     <div class="manifesto">
       <div class="manifesto-kicker">The rule</div>
@@ -620,7 +621,7 @@ figcaption.film-cap { color: var(--slate); }
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          Only the color, guided by the edges in the scan. With no reference, it is an interpretation.
+          Only the color. Without a reference, it is an interpretation.
         </div>
       </div>
     </article>
@@ -650,16 +651,16 @@ figcaption.film-cap { color: var(--slate); }
       <div class="timeline" aria-label="63-frame shot with frames 24 to 38 missing">
         <div class="tl-cells"><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span></div>
         <div class="tl-labels"><span>Frame 0</span><span class="tl-gap">Frames 24–38 · 15 missing, rebuilt</span><span>62</span></div>
-        <div class="tl-sound">Sound runs through the whole shot, so the gap has to be filled, not cut</div>
+        <div class="tl-sound">The sound runs through the gap, so it can’t be cut</div>
       </div>
       <div class="ledger">
         <div class="ledger-col">
           <b>From the film</b>
-          Every frame before and after the gap, and the sound.
+          Every other frame, and the sound.
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          Only the 15 missing frames. Every other frame is left as it was.
+          Only the 15 missing frames.
         </div>
       </div>
     </article>
@@ -686,30 +687,28 @@ figcaption.film-cap { color: var(--slate); }
           <img class="img-mask" src="assets/fdo-mask-1962.jpg" alt="Overlay marking the 39.5 percent repaired area in red">
         </figure>
       </div>
-      <div class="fdo-bottom">
-        <div class="fdo-gap-pair">
-          <figure>
-            <figcaption class="film-cap">Frame 1946 · almost all lost</figcaption>
-            <img class="img-film" src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on frame 1946 during arm motion">
-          </figure>
-          <figure>
-            <figcaption class="ai-cap">Rebuilt from 1944 and 1949</figcaption>
-            <img class="img-ai" src="assets/fdo-rebuilt-1946.jpg" alt="Frame 1946 rebuilt from surrounding frames 1944 and 1949">
-          </figure>
-        </div>
-        <div class="fdo-note">
-          <b>When the whole frame is gone</b>
-          <p>Two frames are lost in the middle of a fast gesture. Holding a frame would freeze the movement; optical flow leaves ghosts.</p>
-        </div>
+      <div class="fdo-top fdo-row2">
+        <figure>
+          <figcaption class="film-cap">Frame 1944 · intact</figcaption>
+          <img class="img-film" src="assets/fdo-source-1944.jpg" alt="Intact nitrate frame 1944, just before the lost frame">
+        </figure>
+        <figure>
+          <figcaption class="film-cap">Frame 1946 · almost all lost</figcaption>
+          <img class="img-film" src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on frame 1946 during arm motion">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">1946 rebuilt from 1944 and 1949</figcaption>
+          <img class="img-ai" src="assets/fdo-rebuilt-1946.jpg" alt="Frame 1946 rebuilt from surrounding frames 1944 and 1949">
+        </figure>
       </div>
       <div class="ledger">
         <div class="ledger-col">
           <b>From the film</b>
-          Every undamaged pixel, exactly as scanned, across all 41 frames of the shot.
+          Every undamaged pixel, exactly as scanned.
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          Only the area marked in red, using the frames around it. The mask is kept with the result.
+          Only the area in red, using the frames around it.
         </div>
       </div>
     </article>
@@ -722,39 +721,24 @@ figcaption.film-cap { color: var(--slate); }
         </div>
         <span class="film-tag"><em>El Tinterillo</em> · 16mm</span>
       </div>
-      <div class="wong-layout">
-        <div class="wong-pair">
-          <figure>
-            <figcaption class="film-cap">Damaged 16mm · frame 80</figcaption>
-            <img class="img-film" src="assets/tint-source-080.jpg" alt="Washed-out, heavily damaged 16mm frame of two men walking past a wall, El Tinterillo">
-          </figure>
-          <figure>
-            <figcaption class="ai-cap">Rebuilt · frame 80</figcaption>
-            <img class="img-ai" src="assets/tint-rebuilt-080.jpg" alt="Rebuilt frame 80 of the El Tinterillo stairs shot">
-          </figure>
-          <figure>
-            <figcaption class="film-cap">Damaged 16mm · frame 280</figcaption>
-            <img class="img-film" src="assets/tint-source-280.jpg" alt="Damaged 16mm frame of a man on a balcony, El Tinterillo">
-          </figure>
-          <figure>
-            <figcaption class="ai-cap">Rebuilt · frame 280</figcaption>
-            <img class="img-ai" src="assets/tint-rebuilt-280.jpg" alt="Rebuilt frame 280 of the El Tinterillo stairs shot">
-          </figure>
-        </div>
-        <div class="wong-side">
-          <h3>When every frame is damaged</h3>
-          <p>A damaged 16mm print and a soft, cropped telecine are all that survive. Together they guide the layout and movement of a new picture.</p>
-          <p>One 624-frame shot, rebuilt to one look. The detail is generated, not recovered.</p>
-        </div>
+      <div class="pair-big">
+        <figure>
+          <figcaption class="film-cap">Damaged 16mm · frame 80</figcaption>
+          <img class="img-film" src="assets/tint-source-080.jpg" alt="Washed-out, heavily damaged 16mm frame of two men walking past a wall, El Tinterillo">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">Rebuilt · whole 624-frame shot</figcaption>
+          <img class="img-ai" src="assets/tint-rebuilt-080.jpg" alt="Rebuilt frame 80 of the El Tinterillo stairs shot">
+        </figure>
       </div>
       <div class="ledger">
         <div class="ledger-col">
           <b>From the film</b>
-          Framing, the people and the movement, from the print and the telecine.
+          Framing and movement, from the 16mm print and a soft telecine.
         </div>
         <div class="ledger-col ai">
           <b>Generated</b>
-          The whole picture, at 768 × 432. The look references came from ChatGPT Images; the video ran locally.
+          The whole picture. Look references from ChatGPT Images; video made locally.
         </div>
       </div>
     </article>
@@ -807,19 +791,19 @@ figcaption.film-cap { color: var(--slate); }
       <div class="roadmap">
         <div class="road-item app">
           <h3>Restoration Research Lab <span>Desktop app</span></h3>
-          <p>One local app that brings these workflows together on a familiar restoration timeline, with a review step before anything is approved. In development.</p>
+          <p>One local app for these workflows, on a familiar restoration timeline. In development.</p>
         </div>
         <div class="road-item">
           <h3>Color for whole reels <span>Scenes &amp; reels</span></h3>
-          <p>The same settings working on footage they were not tuned for, judged on the first pass rather than the best retry.</p>
+          <p>The same settings on new footage, judged on the first pass.</p>
         </div>
         <div class="road-item">
           <h3>Longer repairs <span>Past 10 seconds</span></h3>
-          <p>Repairs at full scan resolution over longer shots, and masked repair for scratches.</p>
+          <p>Full-resolution repairs on longer shots, and scratches.</p>
         </div>
         <div class="road-item">
           <h3>Black-and-white and upscaling <span>Separate work</span></h3>
-          <p>Colorizing 1920s black-and-white films, tested on 15 public-domain shots including <em>The General</em>. Upscaling stays a separate step.</p>
+          <p>1920s black-and-white films, tested on 15 shots including <em>The General</em>.</p>
         </div>
       </div>
     </div>
@@ -827,7 +811,7 @@ figcaption.film-cap { color: var(--slate); }
     <div class="lower-col">
       <div class="distinction">
         <h3>Digital restoration was never about recovery. It was always about masking.</h3>
-        <p>Traditional tools copy picture from nearby. Open models can fill much larger losses, so recording what was filled matters more. The models change every few months; the rule and the records stay the same.</p>
+        <p>Traditional tools copy picture from nearby. Open models can fill much larger losses, so the record of what was filled matters more.</p>
         <p>The workflows are published openly, so small archives and nonprofits can run them themselves.</p>
       </div>
 
