@@ -25,7 +25,7 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 1. **01 Faded Color:** *Counter Attack* (1976), frame 74 — T182, approved 30 Sep 2026.
 2. **02 Missing Frames:** *Poison Pen* (1939, StudioCanal) — PP013B gap-only diffusion fill, approved 22 Sep 2026. The delivered master covers frames 24–39 with holds of frames 23 and 32; frame 32 survives, so 15 frames are missing. Shown: master frame 28 (hold) vs rebuilt frame 28. Source: FIAT talk handoff `talk/media/04_reconstruction_poison_pen/`. Research test, not the StudioCanal master.
 3. **03 Nitrate Damage:** *Fatty's Day Off* (1913, LAC / Dawson City) — FDO-HEAL-002 q1 r6, approved 24 Nov 2026: frame 1962 bloom + mask, frame 1946 rebuilt from 1944 and 1949.
-4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frames 80 and 280. Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved result from the FIAT evidence stream `s15-11` (H.264 stream copy, not the master export). Look references from ChatGPT Images, disclosed on the poster and handout.
+4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frames 80 and 280. Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved FFV1 master (`tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv`, SHA-256 matches the approval record), collected from RESTORE3 onto JIMINU. Look references from ChatGPT Images, disclosed on the poster and handout.
 
 *Unman, Wittering and Zigo* and *Wong Rengifo* were removed. Their JPEGs stay in `assets/` until Fabio approves the final poster.
 
@@ -47,7 +47,7 @@ Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour 
 | `tint-source-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.6 ppi** |
 | `tint-rebuilt-280.jpg` | `598 × 432` | `3.92 × 2.83` | **152.5 ppi** |
 
-- **Stills below 150 ppi:** none. The lowest are the *El Tinterillo* frames at about 152 ppi. They are capped by the 768 × 432 output and the stream copy, so a master export from restore3 (`runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/`) would print cleaner at the same size. New stills were compressed (JPEG q74–84) to keep poster.pdf under the 1 MiB repo limit.
+- **Stills below 150 ppi:** none. The lowest are the *El Tinterillo* frames at about 152 ppi. They are capped by the 768 × 432 output; the rebuilt frames now come from the FFV1 master. The 16mm source frames are from the 768 × 432 talk clip. New stills were compressed (JPEG q74–84) to keep poster.pdf under the 1 MiB repo limit.
 
 ## Open questions for Fabio before printing
 

@@ -184,8 +184,8 @@
    "title": "El Tinterillo (16mm)",
    "role": "approved Q47 whole-shot reconstruction, frame 80",
    "frame_index_zero_based": 80,
-   "input": "https://fiat-ifta-2026-evidence.pages.dev/s15-11_stream/index.m3u8 (saved as stairs-approved.mp4)",
-   "input_sha256": "680c8d6e0a1ddee90bfa364ffa497c768a58051f8b1c85ec8363174816fb1dcf",
+   "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
+   "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
    "decoded_dimensions": [
     768,
     432
@@ -200,7 +200,7 @@
     598,
     432
    ],
-   "sha256": "97df3e472c8fda43b76613e891e32b4b54e07d5ab26589967afa5945b542403a",
+   "sha256": "9966cb3b159a7b7b984e4e50f69cbe313f8f32e8496f03b06478705db7785ec7",
    "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
    "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
    "jpeg_quality": 84
@@ -236,8 +236,8 @@
    "title": "El Tinterillo (16mm)",
    "role": "approved Q47 whole-shot reconstruction, frame 280",
    "frame_index_zero_based": 280,
-   "input": "https://fiat-ifta-2026-evidence.pages.dev/s15-11_stream/index.m3u8 (saved as stairs-approved.mp4)",
-   "input_sha256": "680c8d6e0a1ddee90bfa364ffa497c768a58051f8b1c85ec8363174816fb1dcf",
+   "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
+   "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
    "decoded_dimensions": [
     768,
     432
@@ -252,7 +252,7 @@
     598,
     432
    ],
-   "sha256": "f3b0b2903233c7a629bacf4022c06d535b3a0389a5e5f9641cfcd1c42b291c00",
+   "sha256": "458542dc2a21ec551d80922295cf7e30aaab42f172615589460c93bd5c3d357f",
    "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
    "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
    "jpeg_quality": 84
