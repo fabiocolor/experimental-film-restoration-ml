@@ -10,14 +10,15 @@
 @font-face { font-family: "Inter"; font-weight: 600; src: url("assets/fonts/Inter-600.ttf"); }
 
 :root {
-  --orange: #FF4A1A;
-  --orange-text: #C8380E;
-  --ink: #1D1918;
-  --paper: #F4EEE4;
-  --paper-2: #E9E0D2;
-  --card: #FBF8F3;
-  --rule: #B9AE9F;
-  --muted: #5B534D;
+  --paper: #F8F6F1;
+  --tint: #EDF2F6;
+  --warm-card: #EFECE5;
+  --ink: #14191F;
+  --muted: #4E5863;
+  --slate: #234B6E;
+  --crimson: #C93B2B;
+  --crimson-tint: #F8EAE7;
+  --rule: #CBD2D9;
 }
 
 @page { size: 36in 36in; margin: 0; }
@@ -41,922 +42,776 @@ em { font-style: italic; }
 .poster {
   width: 36in;
   height: 36in;
+  padding: 0.84in 0.88in 0.68in;
   display: flex;
   flex-direction: column;
+  gap: 0.46in;
   background: var(--paper);
 }
 
-/* ---------- FIAT/IFTA edge bands ---------- */
-.topband {
-  height: 0.30in;
-  background: var(--ink);
-  position: relative;
-  flex-shrink: 0;
-}
-.topband i {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 0.075in;
-  background: var(--orange);
-  display: block;
-}
-.footband {
-  margin-top: auto;
-  background: var(--ink);
-  color: #E9E0D2;
-  padding: 0.16in 0.92in 0.18in;
-  font-size: 19pt;
-  line-height: 1.28;
-  flex-shrink: 0;
-}
-.footband b { color: #ffffff; }
-
-/* ---------- Inner body wrapper ---------- */
-.inner {
-  flex: 1;
-  padding: 0.34in 0.92in 0.28in;
-  display: flex;
-  flex-direction: column;
-  gap: 0.22in;
-}
-
-/* ---------- Header ---------- */
-.header-top {
+/* ---------- Top utility strip ---------- */
+.meta-bar {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 0.6in;
-}
-.eyebrow-badge {
-  display: inline-block;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 19.5pt;
-  letter-spacing: 0.10em;
+  align-items: center;
+  padding-bottom: 0.14in;
+  border-bottom: 2.5pt solid var(--ink);
+  font-size: 20pt;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: var(--ink);
-  color: var(--paper);
-  padding: 0.05in 0.16in;
-  border-left: 0.09in solid var(--orange);
-}
-.meta {
-  text-align: right;
-  font-size: 19.5pt;
-  line-height: 1.28;
+  font-weight: 600;
   color: var(--muted);
 }
-.meta b { color: var(--ink); }
+.meta-bar b { color: var(--slate); font-weight: 600; }
 
+/* ---------- Asymmetric Editorial Masthead ---------- */
+.masthead {
+  display: grid;
+  grid-template-columns: 1fr 11.4in;
+  gap: 0.65in;
+  align-items: stretch;
+}
 h1 {
   font-family: "Montserrat", sans-serif;
   font-weight: 800;
-  font-size: 70pt;
-  line-height: 1.02;
-  letter-spacing: -0.018em;
-  margin-top: 0.12in;
+  font-size: 76pt;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
-.sub {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 31pt;
-  line-height: 1.12;
-  color: var(--orange-text);
-  margin-top: 0.09in;
-}
 .byline {
-  font-size: 22.5pt;
-  line-height: 1.25;
-  margin-top: 0.07in;
+  font-size: 25pt;
+  line-height: 1.3;
   color: var(--muted);
+  margin-top: 0.16in;
 }
 .byline b {
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
   color: var(--ink);
 }
-.aim {
-  border-top: 2pt solid var(--ink);
-  padding-top: 0.10in;
-  margin-top: 0.10in;
+.lede {
   font-size: 22pt;
-  line-height: 1.28;
+  line-height: 1.32;
   color: var(--ink);
+  margin-top: 0.14in;
+  max-width: 21.6in;
 }
 
-/* ---------- FIG. 1: Visual spectrum ---------- */
-.fig1-lead {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 29pt;
-  line-height: 1.14;
-  letter-spacing: -0.008em;
-}
-.fig1-lead .o { color: var(--orange-text); }
-
-/* Hero strip: Fatty's Day Off (5 frames in 2 provenance-banded groups) */
-.hero-grid {
-  display: grid;
-  grid-template-columns: 3fr 2fr;
-  gap: 0.34in;
-  margin-top: 0.11in;
-}
-.hero-group-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 0.06in;
-}
-.hero-group-title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 21.5pt;
-  color: var(--ink);
-}
-.hero-group-sub {
-  font-size: 19pt;
-  color: var(--muted);
-}
-
-/* FIAT/IFTA signature split ink/orange proportion bar */
-.band {
-  height: 0.37in;
-  display: flex;
-  font-size: 19pt;
-  font-weight: 600;
-  line-height: 0.37in;
-  text-align: center;
-  margin-bottom: 0.08in;
-}
-.band .s { background: var(--ink); color: var(--paper); font-weight: 400; }
-.band .g { background: var(--orange); color: var(--ink); font-weight: 600; }
-.band .n {
-  display: inline-block;
-  width: 0.27in;
-  height: 0.27in;
-  border-radius: 50%;
+.manifesto {
   background: var(--ink);
-  color: var(--orange);
+  color: #ffffff;
+  border-left: 0.18in solid var(--crimson);
+  padding: 0.28in 0.34in;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.manifesto-kicker {
   font-family: "Montserrat", sans-serif;
   font-weight: 800;
-  font-size: 18pt;
-  line-height: 0.27in;
-  margin-right: 0.07in;
-  vertical-align: 0.01in;
+  font-size: 18.5pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #F07C6E;
+  margin-bottom: 0.10in;
 }
-.band .s .n { background: var(--paper); color: var(--ink); }
+.manifesto-quote {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 31pt;
+  line-height: 1.18;
+  color: #ffffff;
+}
+.manifesto-sub {
+  font-size: 20.5pt;
+  line-height: 1.30;
+  color: #CFD8E0;
+  margin-top: 0.14in;
+}
 
-.frames-3 {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.13in;
+/* ---------- Semantic key bar ---------- */
+.key-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1pt solid var(--rule);
+  border-bottom: 1pt solid var(--rule);
+  padding: 0.11in 0;
+  font-size: 20.5pt;
 }
-.frames-2 {
+.key-strip-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 21pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 0.42in;
+  font-weight: 600;
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.10in;
+}
+.swatch {
+  display: inline-block;
+  width: 0.22in;
+  height: 0.22in;
+  border-radius: 50%;
+}
+.swatch.film { background: var(--slate); }
+.swatch.ai { background: var(--crimson); }
+
+/* ---------- 2x2 Museum Gallery Grid ---------- */
+.gallery {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.13in;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0.62in;
+  row-gap: 0.56in;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+}
+.card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.20in;
+  border-top: 3pt solid var(--slate);
+  padding-top: 0.12in;
+  margin-bottom: 0.12in;
+}
+.card.rebuild .card-head { border-top-color: var(--crimson); }
+.card-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 0.14in;
+}
+.num {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 28pt;
+  color: var(--slate);
+  line-height: 1;
+}
+.card.rebuild .num { color: var(--crimson); }
+.card h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 26pt;
+  line-height: 1.12;
+  color: var(--ink);
+}
+.film-tag {
+  font-size: 20pt;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.film-tag em { color: var(--ink); font-weight: 600; }
+
+/* 2-up big frames (Row 1) */
+.pair-big {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.18in;
 }
 figure { min-width: 0; }
 figure img {
   display: block;
   width: 100%;
   height: auto;
-  outline: 1.2pt solid var(--ink);
   background: #111;
 }
-figure img.ai-out {
-  outline: 2.5pt solid var(--orange);
-}
+.img-film { box-shadow: inset 0 0 0 1pt var(--ink), 0 4pt 0 0 var(--slate); }
+.img-ai { box-shadow: 0 4pt 0 0 var(--crimson); }
+.img-mask { box-shadow: 0 0 0 3.5pt var(--crimson); }
 figcaption {
-  font-size: 19pt;
-  line-height: 1.18;
-  color: var(--ink);
-  margin-top: 0.055in;
-}
-figcaption b { font-weight: 600; }
-figcaption .o { color: var(--orange-text); font-weight: 600; }
-
-/* Callout row directly below hero strip (FIAT/IFTA circular orange markers) */
-.hero-callouts {
-  display: grid;
-  grid-template-columns: 3fr 2fr;
-  gap: 0.34in;
-  margin-top: 0.08in;
-}
-.co {
-  display: grid;
-  grid-template-columns: 0.34in 1fr;
-  column-gap: 0.11in;
   font-size: 19.5pt;
-  line-height: 1.24;
-  color: var(--ink);
+  line-height: 1.18;
+  margin-bottom: 0.07in;
+  color: var(--muted);
+  font-weight: 600;
 }
-.co .n {
-  width: 0.34in;
-  height: 0.34in;
-  border-radius: 50%;
-  background: var(--orange);
-  color: var(--ink);
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 18pt;
-  line-height: 0.34in;
-  text-align: center;
-  margin-top: 0.02in;
-}
+figcaption.ai-cap { color: var(--crimson); }
+figcaption.film-cap { color: var(--slate); }
 
-/* Row 2: Three additional real cases side-by-side */
-.tri-cases {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.38in;
-  margin-top: 0.13in;
-  padding-top: 0.13in;
-  border-top: 1pt solid var(--rule);
-}
-.mini-head {
-  display: flex;
-  align-items: center;
-  gap: 0.09in;
-  margin-bottom: 0.065in;
-}
-.tag {
-  display: inline-block;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 18pt;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 0.025in 0.09in;
-  background: var(--ink);
-  color: var(--paper);
-}
-.tag.alt { background: var(--orange); color: var(--ink); }
-.mini-title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 20.5pt;
-  color: var(--ink);
-}
-.mini-pair {
+/* Ledger below each showcase */
+.ledger {
+  margin-top: 0.16in;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.11in;
+  gap: 0.24in;
+  background: var(--tint);
+  padding: 0.13in 0.18in;
+  font-size: 19.5pt;
+  line-height: 1.26;
 }
-.mini-desc {
-  font-size: 19pt;
-  line-height: 1.24;
-  color: var(--muted);
-  margin-top: 0.055in;
-}
-.mini-desc b { color: var(--ink); }
-.mini-desc .o { color: var(--orange-text); font-weight: 600; }
-
-/* ---------- FIAT/IFTA Horizontal Process Strip ---------- */
-.detail {
-  border-top: 2pt solid var(--ink);
-  padding-top: 0.12in;
-  display: grid;
-  grid-template-columns: 2.25in 1fr;
-  column-gap: 0.24in;
-  align-items: start;
-}
-.process-title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 24pt;
-  line-height: 1.10;
-  padding-top: 0.05in;
-}
-.process-steps {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.20in;
-}
-.process-step {
-  position: relative;
-  padding: 0.10in 0.13in 0.11in;
-  border-top: 3.2pt solid var(--ink);
-  background: var(--paper-2);
-}
-.process-step.active {
-  border-color: var(--orange);
-  background: #F6E4D6;
-}
-.process-step:not(:last-child)::after {
-  content: "→";
-  position: absolute;
-  right: -0.19in;
-  top: 0.18in;
-  z-index: 2;
-  color: var(--orange-text);
-  font-size: 24pt;
-  font-weight: 600;
-}
-.process-n {
-  display: inline-block;
-  width: 0.31in;
-  height: 0.31in;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--paper);
-  text-align: center;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 18pt;
-  line-height: 0.31in;
-  margin-right: 0.07in;
-  vertical-align: 0.01in;
-}
-.process-step.active .process-n {
-  background: var(--orange);
-  color: var(--ink);
-}
-.process-step b {
+.ledger-col { padding-left: 0.14in; border-left: 3pt solid var(--slate); }
+.ledger-col.ai { border-left-color: var(--crimson); }
+.ledger-col b {
+  display: block;
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
-  font-size: 20pt;
-  line-height: 1.14;
-}
-.process-step p {
-  margin-top: 0.05in;
-  font-size: 19pt;
-  line-height: 1.22;
-}
-.process-note {
-  grid-column: 2;
-  margin-top: 0.08in;
-  padding-left: 0.14in;
-  border-left: 3pt solid var(--orange);
-  font-size: 19pt;
-  line-height: 1.22;
-}
-
-/* ---------- Lower Zone: Archival Record + Where This Is Going Next ---------- */
-.lower {
-  border-top: 2pt solid var(--ink);
-  padding-top: 0.15in;
-  display: grid;
-  grid-template-columns: 16.4in 1fr;
-  gap: 0.56in;
-  align-items: start;
-}
-.fighead h2 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 29pt;
-  line-height: 1.08;
-}
-.fighead p {
-  font-size: 20pt;
-  line-height: 1.24;
-  color: var(--muted);
-  margin-top: 0.04in;
-}
-
-/* Archival Record Table (.rec from FIAT/IFTA) */
-.rec {
-  margin-top: 0.10in;
-  border: 1.8pt solid var(--ink);
-  background: var(--card);
-}
-.rec-title {
-  background: var(--ink);
-  color: var(--paper);
-  padding: 0.08in 0.14in;
-  font-size: 19.5pt;
-  font-weight: 600;
-  display: flex;
-  justify-content: space-between;
-}
-.rec-title span {
-  font-weight: 400;
-  color: #CFC5B6;
-}
-.grp {
-  display: grid;
-  grid-template-columns: 2.05in 1fr;
-  border-top: 1pt solid var(--ink);
-}
-.grp:first-of-type { border-top: 0; }
-.grp > .st {
-  padding: 0.10in 0.11in;
-  font-family: "Montserrat", sans-serif;
-  font-size: 18pt;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  line-height: 1.16;
-  border-right: 1pt solid var(--ink);
-}
-.grp.arc > .st { background: var(--ink); color: var(--paper); }
-.grp.doc > .st { background: var(--paper-2); color: var(--ink); }
-.grp.obs > .st {
-  background: repeating-linear-gradient(135deg, var(--paper-2) 0 0.06in, var(--card) 0.06in 0.12in);
-  color: var(--orange-text);
-}
-.rows { padding: 0.04in 0.12in; }
-.row {
-  display: grid;
-  grid-template-columns: 2.65in 1fr 4.35in;
-  column-gap: 0.14in;
-  font-size: 19.5pt;
-  line-height: 1.22;
-  padding: 0.085in 0;
-}
-.row + .row { border-top: 0.8pt dotted var(--rule); }
-.row .f { font-weight: 600; color: var(--ink); }
-.row .std {
-  font-size: 19pt;
-  line-height: 1.22;
-  color: var(--muted);
-  border-left: 1pt solid var(--rule);
-  padding-left: 0.12in;
-}
-.row .std b { color: var(--orange-text); }
-.fig-src {
-  font-size: 19pt;
-  line-height: 1.26;
-  color: var(--muted);
-  margin-top: 0.10in;
-}
-.rec-spec {
-  margin-top: 0.14in;
-  border: 1.4pt solid var(--ink);
-  background: var(--paper-2);
-  padding: 0.12in 0.16in;
-  display: grid;
-  grid-template-columns: 2.05in 1fr;
-  column-gap: 0.16in;
-  align-items: center;
-  font-size: 19.2pt;
-  line-height: 1.26;
-}
-.rec-spec-k {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
   font-size: 18pt;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--ink);
-  border-right: 1pt solid var(--rule);
-  padding-right: 0.12in;
+  color: var(--slate);
+  margin-bottom: 0.03in;
 }
-.rec-spec b { color: var(--ink); }
+.ledger-col.ai b { color: var(--crimson); }
 
-/* Vertical Pathway (.path from FIAT/IFTA) */
-.path {
-  position: relative;
-  margin-top: 0.10in;
-}
-.path::before {
-  content: "";
-  position: absolute;
-  left: 0.19in;
-  top: 0.14in;
-  bottom: 0.30in;
-  border-left: 2.5pt solid var(--ink);
-}
-.stn {
-  position: relative;
-  padding-left: 0.56in;
-  margin-bottom: 0.12in;
-}
-.stn .dot {
-  position: absolute;
-  left: 0.03in;
-  top: 0.01in;
-  width: 0.33in;
-  height: 0.33in;
-  border-radius: 50%;
-  background: var(--paper);
-  border: 2.4pt solid var(--ink);
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 18pt;
-  line-height: 0.27in;
-  text-align: center;
-}
-.stn.final .dot {
-  background: var(--ink);
-  color: var(--paper);
-}
-.stn .verb {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 22.5pt;
-  line-height: 1.10;
-}
-.stn .verb span {
-  font-family: "Inter", sans-serif;
-  font-weight: 600;
-  font-size: 18pt;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--orange-text);
-  margin-left: 0.09in;
-}
-.stn p {
-  font-size: 19.2pt;
-  line-height: 1.23;
-  margin-top: 0.03in;
-  color: var(--ink);
-}
-.gate {
-  position: relative;
-  padding-left: 0.56in;
-  margin: -0.02in 0 0.10in;
-  font-size: 19pt;
-  line-height: 1.20;
-  font-weight: 600;
-  color: var(--ink);
-}
-.gate::before {
-  content: "";
-  position: absolute;
-  left: 0.11in;
-  top: 0.05in;
-  width: 0.17in;
-  height: 0.17in;
-  background: var(--orange);
-  transform: rotate(45deg);
-}
-.label-out {
-  margin-top: 0.08in;
-  background: var(--ink);
-  color: var(--paper);
-  padding: 0.11in 0.16in;
-  font-size: 19.5pt;
-  line-height: 1.24;
-}
-.label-out b { color: #ffffff; }
-
-/* ---------- Central Distinction Band + Conclusion & QR ---------- */
-.evidence {
-  margin-top: auto;
+/* Quadrant 03: Healing 3-panel + Missing-frame gap row */
+.fdo-top {
   display: grid;
-  grid-template-columns: 13.8in 1fr;
-  column-gap: 0.44in;
-  align-items: center;
-  border-top: 3.5pt solid var(--orange);
-  border-bottom: 1.2pt solid var(--ink);
-  padding: 0.16in 0;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.15in;
 }
-.evidence-head {
+.fdo-bottom {
+  margin-top: 0.24in;
+  display: grid;
+  grid-template-columns: 8.20in 1fr;
+  gap: 0.24in;
+  align-items: stretch;
+}
+.fdo-gap-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.14in;
+}
+.fdo-note {
+  background: var(--tint);
+  border-left: 3.5pt solid var(--slate);
+  padding: 0.18in 0.22in;
+  font-size: 20pt;
+  line-height: 1.32;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.fdo-note b {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 19.5pt;
+  color: var(--slate);
+  margin-bottom: 0.05in;
+}
+.fdo-note .ai-text { color: var(--crimson); font-weight: 600; }
+
+/* Quadrant 04: Full reconstruction 2-up (kept <= 6 in wide for >160 ppi) + editorial callout */
+.wong-layout {
+  display: grid;
+  grid-template-columns: 12.15in 1fr;
+  gap: 0.24in;
+  align-items: stretch;
+}
+.wong-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.16in;
+}
+.wong-side {
+  background: var(--crimson-tint);
+  border-left: 3.5pt solid var(--crimson);
+  padding: 0.18in 0.20in;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.14in;
+  font-size: 20pt;
+  line-height: 1.30;
+}
+.wong-side h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 21pt;
+  color: var(--crimson);
+  line-height: 1.16;
+}
+.wong-bottom {
+  margin-top: 0.24in;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18in;
+  flex: 1;
+}
+.wong-note {
+  background: var(--warm-card);
+  border-left: 3.5pt solid var(--ink);
+  padding: 0.18in 0.22in;
+  font-size: 20pt;
+  line-height: 1.32;
+  color: var(--ink);
+  margin-top: auto;
+}
+.wong-note b { color: var(--ink); }
+
+/* ---------- Bottom Architecture: 3-Column Editorial Section ---------- */
+.lower-grid {
+  margin-top: auto;
+  border-top: 2.5pt solid var(--ink);
+  padding-top: 0.36in;
+  display: grid;
+  grid-template-columns: 10.7in 12.6in 1fr;
+  gap: 0.52in;
+  align-items: start;
+}
+.col-kicker {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 19pt;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin-bottom: 0.06in;
+}
+.lower-col h2 {
   font-family: "Montserrat", sans-serif;
   font-weight: 800;
   font-size: 31pt;
   line-height: 1.10;
-}
-.evidence-body {
-  font-size: 21pt;
-  line-height: 1.28;
-}
-
-.concl {
-  display: grid;
-  grid-template-columns: 1fr 10.2in;
-  column-gap: 0.44in;
-  align-items: center;
-  padding: 0.04in 0;
-}
-.concl-lead {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 27pt;
-  line-height: 1.22;
+  margin-bottom: 0.18in;
   color: var(--ink);
 }
-.qr {
+.lower-col.mid {
+  border-left: 1pt solid var(--rule);
+  border-right: 1pt solid var(--rule);
+  padding: 0 0.44in;
+}
+
+/* Column 1: Vertical 4-step pipeline */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22in;
+}
+.step-row {
   display: grid;
-  grid-template-columns: 2.45in 1fr;
-  column-gap: 0.24in;
-  align-items: center;
+  grid-template-columns: 0.62in 1fr;
+  gap: 0.14in;
+  align-items: start;
+  padding: 0.16in 0.18in;
+  background: var(--warm-card);
+  border-left: 3.5pt solid var(--slate);
 }
-.qr-wrap {
-  background: #ffffff;
-  padding: 0.10in;
-  outline: 1.2pt solid var(--ink);
+.step-row.focus {
+  background: var(--crimson-tint);
+  border-left-color: var(--crimson);
 }
-.qr-wrap img {
-  width: 2.25in;
-  height: 2.25in;
-  display: block;
+.step-num {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 22pt;
+  color: var(--slate);
+  line-height: 1.1;
 }
-.qr-text {
+.step-row.focus .step-num { color: var(--crimson); }
+.step-row h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 21.5pt;
+  line-height: 1.15;
+  margin-bottom: 0.04in;
+}
+.step-row p {
+  font-size: 20pt;
+  line-height: 1.26;
+  color: var(--ink);
+}
+.spec-pill {
+  margin-top: 0.22in;
+  padding: 0.16in 0.20in;
+  background: var(--tint);
+  font-size: 20pt;
+  line-height: 1.30;
+  color: var(--ink);
+}
+.spec-pill b { color: var(--slate); }
+
+/* Column 2: Where this is going next */
+.roadmap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.26in;
+}
+.road-item {
+  padding-left: 0.20in;
+  border-left: 3pt solid var(--slate);
+}
+.road-item.app {
+  border-left-color: var(--crimson);
+}
+.road-item h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 22pt;
+  line-height: 1.16;
+  margin-bottom: 0.05in;
+  color: var(--ink);
+}
+.road-item h3 span {
+  font-family: "Inter", sans-serif;
+  font-size: 18pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-left: 0.08in;
+}
+.road-item p {
   font-size: 20pt;
   line-height: 1.28;
   color: var(--ink);
 }
-.qr-text b {
+
+/* Column 3: Distinction card + QR */
+.distinction {
+  background: var(--ink);
+  color: #ffffff;
+  border-top: 5pt solid var(--crimson);
+  padding: 0.36in 0.34in;
+}
+.distinction h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 28pt;
+  line-height: 1.16;
+  margin-bottom: 0.16in;
+}
+.distinction p {
+  font-size: 20.5pt;
+  line-height: 1.34;
+  color: #D5DDE5;
+}
+.distinction p + p { margin-top: 0.16in; }
+
+.qr-block {
+  margin-top: 0.38in;
+  display: grid;
+  grid-template-columns: 2.75in 1fr;
+  gap: 0.24in;
+  align-items: center;
+}
+.qr-frame {
+  background: #ffffff;
+  padding: 0.11in;
+  border: 1.5pt solid var(--ink);
+}
+.qr-frame img {
+  width: 2.50in;
+  height: 2.50in;
+  display: block;
+}
+.qr-copy {
+  font-size: 20pt;
+  line-height: 1.30;
+  color: var(--ink);
+}
+.qr-copy b {
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
   font-size: 22pt;
+  display: block;
+  margin-bottom: 0.06in;
 }
-.qr-text .muted { color: var(--muted); display: block; margin-top: 0.03in; }
-.qr-text .contact { display: block; margin-top: 0.08in; }
+.qr-copy .url { color: var(--slate); font-weight: 600; overflow-wrap: anywhere; }
+.qr-copy .contact { display: block; margin-top: 0.10in; color: var(--muted); }
+.qr-copy .contact strong { color: var(--ink); }
+
+/* ---------- Quiet Footer ---------- */
+.footer {
+  border-top: 1pt solid var(--rule);
+  padding-top: 0.12in;
+  font-size: 18.5pt;
+  line-height: 1.28;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4in;
+}
+.footer b { color: var(--ink); }
 </style>
 </head>
 <body>
 <main class="poster" data-page>
 
-  <div class="topband"><i></i></div>
-
-  <div class="inner">
-
-    <!-- HEADER -->
-    <header>
-      <div class="header-top">
-        <span class="eyebrow-badge">AMIA 2026 · Poster Session II</span>
-        <div class="meta">
-          <b>AMIA Annual Conference 2026</b><br>
-          Omni William Penn, Pittsburgh · Fri 4 Dec, 12:00–2:00 PM
-        </div>
-      </div>
-      <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
-      <p class="sub">Whatever survives in the film is evidence. The models only fill what is lost.</p>
-      <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
-      <p class="aim">Open-weight AI models now make archival color recovery and damage repair practical on a local workstation—without commercial facility budgets or per-run cloud fees. Every workflow treats the original scan as the record, bounds the model strictly to missing information, and documents which pixels came from the film and which were generated.</p>
-    </header>
-
-    <!-- FIG 1: FOUR REAL CASES -->
-    <section>
-      <p class="fig1-lead">Four real restoration cases—from untouched film brightness to full reconstruction. <span class="o">Orange marks what the model generated.</span></p>
-
-      <!-- HERO ROW: FATTY'S DAY OFF (NATIVE-RES HEALING + MISSING FRAME) -->
-      <div class="hero-grid">
-        <div>
-          <div class="hero-group-head">
-            <span class="hero-group-title">Selective damage healing &amp; pixel record — <em>Fatty’s Day Off</em> (1913)</span>
-            <span class="hero-group-sub">Nitrate scan · native resolution · 100% local</span>
-          </div>
-          <div class="band">
-            <div class="s" style="width:60.5%"><span class="n">1</span>From the original scan · 60.5% bit-identical</div>
-            <div class="g" style="width:39.5%">Generated · 39.5%</div>
-          </div>
-          <div class="frames-3">
-            <figure>
-              <img src="assets/fdo-source-1962.jpg" alt="Nitrate scan exposure 1962 showing emulsion bloom over both heads and decayed edges">
-              <figcaption><b>Original scan</b> · exposure 1962 bloom</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/fdo-healed-1962.jpg" alt="Selectively healed exposure 1962 at native resolution">
-              <figcaption><span class="o">Healed locally</span> · intact pixels untouched</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/fdo-mask-1962.jpg" alt="Provenance overlay tinting the exact 39.5 percent generated repair mask in orange">
-              <figcaption><span class="o">On record</span> · exact generated mask</figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div>
-          <div class="hero-group-head">
-            <span class="hero-group-title">Missing exposure rebuilt from neighbors</span>
-            <span class="hero-group-sub">Exposure 1946 · bridged from 1944 &amp; 1949</span>
-          </div>
-          <div class="band">
-            <div class="g" style="width:100%"><span class="n">2</span>Missing frame rebuilt from surrounding exposures (99.9% lost)</div>
-          </div>
-          <div class="frames-2">
-            <figure>
-              <img src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on exposure 1946 during fast arm motion">
-              <figcaption><b>Lost scan</b> · 99.9% whiteout</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/fdo-rebuilt-1946.jpg" alt="Exposure 1946 rebuilt locally from surrounding frames 1944 and 1949">
-              <figcaption><span class="o">Rebuilt locally</span> · bridged across motion</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-callouts">
-        <div class="co">
-          <div class="n">1</div>
-          <div><b>Surviving photography stays bit-for-bit identical.</b> Across all 41 exposures, local open-weight models repair nitrate blooms and persistent edge decay strictly inside declared masks; every pixel outside stays untouched.</div>
-        </div>
-        <div class="co">
-          <div class="n">2</div>
-          <div><b>Beyond optical flow.</b> Where a two-exposure whiteout wipes out a fast arm-and-hat gesture, conventional hold freezes and flow ghosts. Local keyframes + video diffusion bridge the gap from neighbors.</div>
-        </div>
-      </div>
-
-      <!-- ROW 2: THREE MORE REAL CASES -->
-      <div class="tri-cases">
-        <div>
-          <div class="mini-head">
-            <span class="tag">Faded Color</span>
-            <span class="mini-title"><em>Counter Attack</em> (1976)</span>
-          </div>
-          <div class="mini-pair">
-            <figure>
-              <img src="assets/counter-source-074.jpg" alt="Faded magenta 35mm scan of crowd pan in Counter Attack, frame 74">
-              <figcaption><b>Faded scan</b> · frame 74</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/counter-result-074.jpg" alt="Restored color merged onto original scan brightness, frame 74">
-              <figcaption><span class="o">Inferred color</span> on original scan</figcaption>
-            </figure>
-          </div>
-          <p class="mini-desc"><b>No color reference survives.</b> Edge outlines from the scan guide local color recovery across a fast crowd pan; original brightness, grain, and detail stay intact. <span class="o">Color is an interpretation.</span></p>
-        </div>
-
-        <div>
-          <div class="mini-head">
-            <span class="tag">Propagation</span>
-            <span class="mini-title"><em>Unman, Wittering and Zigo</em> (1971)</span>
-          </div>
-          <div class="mini-pair">
-            <figure>
-              <img src="assets/unman-source-120.jpg" alt="Faded magenta 35mm scan of choir pan, frame 120">
-              <figcaption><b>Faded scan</b> · frame 120</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/unman-result-120.jpg" alt="Shot-level propagated color merged onto original scan brightness, frame 120">
-              <figcaption><span class="o">Per-shot model</span> (~90 s local)</figcaption>
-            </figure>
-          </div>
-          <p class="mini-desc"><b>One small model per shot.</b> Trained locally in ~90 s on reviewed frames (or a historical DVD/telecine), it carries stained glass and skin tones across the whole pan.</p>
-        </div>
-
-        <div>
-          <div class="mini-head">
-            <span class="tag alt">Full Rebuild</span>
-            <span class="mini-title"><em>Wong Rengifo</em> 16mm Crowd</span>
-          </div>
-          <div class="mini-pair">
-            <figure>
-              <img src="assets/wong-source-100.jpg" alt="Severely flaking and stained 16mm scan of riverbank crowd, frame 100">
-              <figcaption><b>Damaged 16mm</b> · frame 100</figcaption>
-            </figure>
-            <figure>
-              <img class="ai-out" src="assets/wong-rebuilt-100.jpg" alt="Whole-frame full reconstruction of riverbank crowd, frame 100">
-              <figcaption><span class="o">Rebuilt frame</span> (inferred)</figcaption>
-            </figure>
-          </div>
-          <p class="mini-desc"><b>When the picture cannot be kept.</b> Whole-frame rebuild from stabilized film structure. <span class="o">Labeled separately as reconstruction.</span> Look still used a cloud model; video ran locally.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- HORIZONTAL 4-STEP PROCESS BAR (FIAT/IFTA .detail) -->
-    <section class="detail">
-      <div class="process-title">How one<br>pipeline works</div>
-      <div class="process-steps">
-        <div class="process-step">
-          <span class="process-n">1</span><b>Start from film</b>
-          <p>Keep every usable frame and compare surviving elements first.</p>
-        </div>
-        <div class="process-step">
-          <span class="process-n">2</span><b>Lock geometry</b>
-          <p>Guide models with crisp edge outlines and reviewed keyframes.</p>
-        </div>
-        <div class="process-step active">
-          <span class="process-n">3</span><b>Fill only loss</b>
-          <p>Merge color onto scan brightness, or repair strictly inside masks.</p>
-        </div>
-        <div class="process-step">
-          <span class="process-n">4</span><b>Review &amp; record</b>
-          <p>Inspect full shots in motion; archive scan, masks, and settings.</p>
-        </div>
-      </div>
-      <p class="process-note">Every ComfyUI graph stores its model weights, prompt, seed, and parameters so another archive can inspect and repeat the run locally.</p>
-    </section>
-
-    <!-- LOWER ZONE: RECORD TABLE + ROADMAP -->
-    <div class="lower">
-
-      <!-- LEFT: ARCHIVAL RECORD TABLE (FIAT/IFTA .rec) -->
-      <section>
-        <div class="fighead">
-          <h2>The record behind every result</h2>
-          <p>Each restoration mode keeps a strict contract between film evidence and model output.</p>
-        </div>
-
-        <div class="rec">
-          <div class="rec-title">
-            What stays from the film, and what the model adds
-            <span>Four restoration modes</span>
-          </div>
-
-          <div class="grp arc">
-            <div class="st">Color only</div>
-            <div class="rows">
-              <div class="row">
-                <div class="f">Faded color (no ref.)</div>
-                <div>Original brightness, grain, detail, and full scan resolution stay intact.</div>
-                <div class="std"><b>Inferred color</b> — interpretation, not proof of original color.</div>
-              </div>
-              <div class="row">
-                <div class="f">Color propagation</div>
-                <div>Original brightness &amp; geometry kept; aligned references teach a small per-shot model.</div>
-                <div class="std"><b>Consistent shot color</b> — works from historical DVD/telecine or reviewed frames.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="grp doc">
-            <div class="st">Masked repair</div>
-            <div class="rows">
-              <div class="row">
-                <div class="f">Damage &amp; gap healing</div>
-                <div>Usable pixels outside the declared repair mask remain bit-for-bit identical; neighbors anchor motion.</div>
-                <div class="std"><b>Masked decay &amp; gaps</b> — exact repair mask and frame list archived.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="grp obs">
-            <div class="st">Whole frame</div>
-            <div class="rows">
-              <div class="row">
-                <div class="f">Full reconstruction</div>
-                <div>Surviving damaged elements guide overall composition and movement only.</div>
-                <div class="std"><b>Whole picture inferred</b> — fine detail synthetic; labeled separately from recovery.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="rec-spec">
-          <div class="rec-spec-k">What it takes locally</div>
-          <div><b>Workstation:</b> 16–32 GB NVIDIA GPU (8 GB+ for still-frame color), built-in ComfyUI nodes, Python &amp; FFmpeg. No custom forks or per-run cloud fees required.</div>
-        </div>
-
-        <p class="fig-src">Current bottlenecks: working resolution on video models, ~10-second windows, slow runs, flicker, and geometry drift. Hardware, operator time, and electricity still carry real costs.</p>
-      </section>
-
-      <!-- RIGHT: WHERE THIS IS GOING NEXT (FIAT/IFTA .path) -->
-      <section>
-        <div class="fighead">
-          <h2>Where this is going next</h2>
-          <p>Open models improve every few months; active work targets full reels and in-house archive tools.</p>
-        </div>
-
-        <div class="path">
-          <div class="stn">
-            <div class="dot">1</div>
-            <div class="verb">Full-reel color <span>Generalization</span></div>
-            <p>Move beyond shot-by-shot tuning to automatic recovery across scenes, reels, and whole films—handling both raw faded scans and pre-balanced copies.</p>
-          </div>
-          <div class="gate">Source brightness, film grain, and timing remain authoritative</div>
-
-          <div class="stn">
-            <div class="dot">2</div>
-            <div class="verb">Native-res healing <span>Longer shots &amp; tears</span></div>
-            <p>Combine masked healing with two-stage tear reconstruction at native scan resolution, with film-true frame cadence—admitting AI only where conventional tools run out of evidence.</p>
-          </div>
-
-          <div class="stn">
-            <div class="dot">3</div>
-            <div class="verb">Stock-informed color <span>Monochrome film</span></div>
-            <p>Expand local colorization constrained by panchromatic and orthochromatic film stock response (already tested on 15 public-domain 1920s shots, including <em>The General</em>), keeping interpretation disclosed.</p>
-          </div>
-          <div class="gate">Every generated pixel remains documented and inspectable</div>
-
-          <div class="stn final">
-            <div class="dot">4</div>
-            <div class="verb">Restoration Research Lab <span>Local desktop app</span></div>
-            <p>Unite every workflow in one open, local-first workstation harness (in active development): timeline layer stack, AI assistant, ComfyUI execution, and human review gates.</p>
-          </div>
-
-          <div class="label-out">
-            <b>The direction:</b> higher resolution, longer shots, and fewer manual steps—running locally on an archive’s workstation, with the restorer deciding.
-          </div>
-        </div>
-      </section>
-
-    </div>
-
-    <!-- CENTRAL DISTINCTION BAND (FIAT/IFTA .evidence) -->
-    <section class="evidence">
-      <div class="evidence-head">Masking hides damage.<br>Documentation preserves history.</div>
-      <div class="evidence-body">Conventional tools copy nearby pixels; AI models infer larger losses. Running open-weight workflows locally keeps archival scans under institutional custody and makes repeated testing practical without per-run cloud fees.</div>
-    </section>
-
-    <!-- CONCLUSION + QR BAND (FIAT/IFTA .concl) -->
-    <section class="concl">
-      <p class="concl-lead">Open ComfyUI workflows, reproducible download kits, shot records, and full-motion comparisons are published openly for small archives and nonprofits.</p>
-      <div class="qr">
-        <div class="qr-wrap">
-          <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to open workflows, download kits, and examples"></a>
-        </div>
-        <div class="qr-text">
-          <b>Explore workflows &amp; examples</b><br>
-          fabiocolor.github.io/experimental-film-restoration-ml
-          <span class="muted">Downloadable ComfyUI kits, shot records &amp; São Paulo talk</span>
-          <span class="contact"><b>Contact</b> · info@fabiocolor.com</span>
-        </div>
-      </div>
-    </section>
-
+  <div class="meta-bar">
+    <span><b>AMIA 2026 Annual Conference</b> · Pittsburgh · Poster Session II</span>
+    <span>Fri 4 Dec · 12:00–2:00 PM · Omni William Penn</span>
   </div>
 
-  <footer class="footband">
-    <b>Sources:</b> <em>Counter Attack</em> (1976); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Wong Rengifo</em> 16mm collection. Images belong to their rights holders. Workflow demonstrations, not finished restorations.
+  <!-- EDITORIAL MASTHEAD -->
+  <header class="masthead">
+    <div>
+      <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
+      <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
+      <p class="lede">Open-weight AI models now make archival color recovery and damage repair practical on a single local workstation—keeping scans under archive control, bounding models to missing information, and putting every generated pixel on record.</p>
+    </div>
+    <div class="manifesto">
+      <div class="manifesto-kicker">The Guiding Rule</div>
+      <div class="manifesto-quote">Whatever survives in the film is evidence. The models only fill what is lost.</div>
+      <div class="manifesto-sub">Keep the original scan. Review full shots in motion. Separate film evidence from model inference.</div>
+    </div>
+  </header>
+
+  <!-- SEMANTIC LEGEND -->
+  <div class="key-strip">
+    <span class="key-strip-title">Four Real Restoration Cases Across the Research Spectrum</span>
+    <div class="legend">
+      <span class="legend-item"><span class="swatch film"></span>Original film evidence kept</span>
+      <span class="legend-item"><span class="swatch ai"></span>Model-inferred / generated region</span>
+    </div>
+  </div>
+
+  <!-- 2x2 EXHIBITION GALLERY -->
+  <section class="gallery">
+
+    <!-- QUADRANT 01: FADED COLOR RECOVERY -->
+    <article class="card">
+      <div class="card-head">
+        <div class="card-title-group">
+          <span class="num">01</span>
+          <h2>Faded Color Recovery</h2>
+        </div>
+        <span class="film-tag"><em>Counter Attack</em> (1976) · 35mm crowd pan</span>
+      </div>
+      <div class="pair-big">
+        <figure>
+          <figcaption class="film-cap">Faded scan · frame 74</figcaption>
+          <img class="img-film" src="assets/counter-source-074.jpg" alt="Magenta-faded 35mm scan of crowd pan in Counter Attack, frame 74">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">Scan brightness + inferred color</figcaption>
+          <img class="img-ai" src="assets/counter-result-074.jpg" alt="Restored color merged onto original scan brightness, frame 74">
+        </figure>
+      </div>
+      <div class="ledger">
+        <div class="ledger-col">
+          <b>Kept from film</b>
+          Original brightness, film grain, fine detail, and full scan resolution stay untouched.
+        </div>
+        <div class="ledger-col ai">
+          <b>Generated locally</b>
+          Color rebuilt from the scan using crisp edge outlines. An interpretation, not proof of original color.
+        </div>
+      </div>
+    </article>
+
+    <!-- QUADRANT 02: SHOT-LEVEL COLOR PROPAGATION -->
+    <article class="card">
+      <div class="card-head">
+        <div class="card-title-group">
+          <span class="num">02</span>
+          <h2>Shot-Level Color Propagation</h2>
+        </div>
+        <span class="film-tag"><em>Unman, Wittering and Zigo</em> (1971) · Choir pan</span>
+      </div>
+      <div class="pair-big">
+        <figure>
+          <figcaption class="film-cap">Faded scan · frame 120</figcaption>
+          <img class="img-film" src="assets/unman-source-120.jpg" alt="Faded magenta 35mm trailer scan of choir pan, frame 120">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">Per-shot model · ~90 s local training</figcaption>
+          <img class="img-ai" src="assets/unman-result-120.jpg" alt="Shot-level propagated color merged onto original scan brightness, frame 120">
+        </figure>
+      </div>
+      <div class="ledger">
+        <div class="ledger-col">
+          <b>Kept from film</b>
+          Original brightness, dirt, and scan texture; reviewed frames or a historical DVD/telecine teach the color.
+        </div>
+        <div class="ledger-col ai">
+          <b>Generated locally</b>
+          One lightweight model per shot carries stained glass and skin tones consistently across the whole pan.
+        </div>
+      </div>
+    </article>
+
+    <!-- QUADRANT 03: SELECTIVE DAMAGE & MISSING-FRAME HEALING -->
+    <article class="card">
+      <div class="card-head">
+        <div class="card-title-group">
+          <span class="num">03</span>
+          <h2>Damage &amp; Missing-Frame Healing</h2>
+        </div>
+        <span class="film-tag"><em>Fatty’s Day Off</em> (1913) · Nitrate scan, native res</span>
+      </div>
+      <div class="fdo-top">
+        <figure>
+          <figcaption class="film-cap">Damaged scan · exp. 1962</figcaption>
+          <img class="img-film" src="assets/fdo-source-1962.jpg" alt="Nitrate bloom wiping out both heads and frame edges, exposure 1962">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">Healed · 60.5% untouched</figcaption>
+          <img class="img-ai" src="assets/fdo-healed-1962.jpg" alt="Selectively healed exposure 1962 at native resolution">
+        </figure>
+        <figure>
+          <figcaption class="ai-cap">Pixel record · 39.5% mask</figcaption>
+          <img class="img-mask" src="assets/fdo-mask-1962.jpg" alt="Provenance overlay tinting the exact 39.5 percent generated repair mask in crimson">
+        </figure>
+      </div>
+      <div class="fdo-bottom">
+        <div class="fdo-gap-pair">
+          <figure>
+            <figcaption class="film-cap">Lost scan · exp. 1946 (99.9%)</figcaption>
+            <img class="img-film" src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on exposure 1946 during arm motion">
+          </figure>
+          <figure>
+            <figcaption class="ai-cap">Rebuilt from 1944 &amp; 1949</figcaption>
+            <img class="img-ai" src="assets/fdo-rebuilt-1946.jpg" alt="Exposure 1946 rebuilt locally from surrounding frames 1944 and 1949">
+          </figure>
+        </div>
+        <div class="fdo-note">
+          <b>Bit-identical outside the mask</b>
+          Every intact pixel stays untouched across all 41 exposures. Where a two-frame whiteout destroys a fast gesture, <span class="ai-text">local open-weight models bridge the gap</span> from neighboring frames—where hold freezes and optical flow ghosts.
+        </div>
+      </div>
+    </article>
+
+    <!-- QUADRANT 04: FULL RECONSTRUCTION -->
+    <article class="card rebuild">
+      <div class="card-head">
+        <div class="card-title-group">
+          <span class="num">04</span>
+          <h2>Full Reconstruction</h2>
+        </div>
+        <span class="film-tag"><em>Wong Rengifo</em> 16mm · Total-loss emulsion</span>
+      </div>
+      <div class="wong-layout">
+        <div class="wong-pair">
+          <figure>
+            <figcaption class="film-cap">Flaking 16mm · frame 100</figcaption>
+            <img class="img-film" src="assets/wong-source-100.jpg" alt="Severely flaking and stained 16mm scan of riverbank crowd, frame 100">
+          </figure>
+          <figure>
+            <figcaption class="ai-cap">Rebuilt frame · inferred</figcaption>
+            <img class="img-ai" src="assets/wong-rebuilt-100.jpg" alt="Whole-frame full reconstruction of riverbank crowd, frame 100">
+          </figure>
+        </div>
+        <div class="wong-side">
+          <h3>When the picture cannot be kept</h3>
+          <p>Emulsion loss leaves no clean frame to borrow from. Stabilized scan structure guides a whole-frame rebuild.</p>
+          <p><b>Declared separately:</b> fine detail is synthetic—never archival recovery. Look still used a cloud model; video pass ran locally.</p>
+        </div>
+      </div>
+      <div class="wong-bottom">
+        <div class="ledger">
+          <div class="ledger-col">
+            <b>Kept from film</b>
+            Stabilized framing, crowd layout, and overall shot motion from the damaged 16mm scan.
+          </div>
+          <div class="ledger-col ai">
+            <b>Generated picture</b>
+            Entire frame rebuilt to a consistent look; moving look references to local open models is active work.
+          </div>
+        </div>
+        <div class="wong-note">
+          <b>Why the boundary matters:</b> Cases 01–03 preserve surviving film pixels as ground truth. Case 04 replaces unusable frames—kept separate so audiences and archivists never mistake reconstruction for photography.
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- LOWER 3-COLUMN ARCHITECTURE -->
+  <section class="lower-grid">
+
+    <!-- COL 1: PIPELINE -->
+    <div class="lower-col">
+      <div class="col-kicker">Method</div>
+      <h2>How one local pipeline works</h2>
+      <div class="steps">
+        <div class="step-row">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Start from the scan</h3>
+            <p>Keep every usable pixel and compare surviving film elements first.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Lock to film geometry</h3>
+            <p>Guide local open-weight models with crisp edge outlines and reviewed frames.</p>
+          </div>
+        </div>
+        <div class="step-row focus">
+          <span class="step-num">03</span>
+          <div>
+            <h3>Fill only what is lost</h3>
+            <p>Merge color onto scan brightness, or limit picture repair to declared masks.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">04</span>
+          <div>
+            <h3>Review &amp; document</h3>
+            <p>Inspect full shots in motion; archive scans, masks, settings, and outputs.</p>
+          </div>
+        </div>
+      </div>
+      <div class="spec-pill">
+        <b>Local workstation:</b> 16–32 GB NVIDIA GPU (8 GB+ for stills), built-in ComfyUI nodes, Python &amp; FFmpeg. Scans stay in-house; hardware, time, and electricity still cost.
+      </div>
+    </div>
+
+    <!-- COL 2: WHERE THIS IS GOING NEXT -->
+    <div class="lower-col mid">
+      <div class="col-kicker">Roadmap</div>
+      <h2>Where this is going next</h2>
+      <div class="roadmap">
+        <div class="road-item">
+          <h3>Full-reel color generalization <span>Scenes &amp; reels</span></h3>
+          <p>Moving beyond shot-by-shot tuning toward automatic recovery across complete reels—handling raw faded scans and pre-balanced copies while keeping original brightness authoritative.</p>
+        </div>
+        <div class="road-item">
+          <h3>Native-resolution healing <span>Longer windows</span></h3>
+          <p>Scaling masked nitrate healing and two-stage tear repair past current ~10-second windows toward full scan resolution and film-true cadence, using AI only where conventional tools fail.</p>
+        </div>
+        <div class="road-item">
+          <h3>Stock-informed monochrome color <span>1920s films</span></h3>
+          <p>Expanding local open-weight colorization guided by panchromatic and orthochromatic stock response (15 public-domain shots tested, including <em>The General</em>), with interpretation disclosed.</p>
+        </div>
+        <div class="road-item app">
+          <h3>Restoration Research Lab <span>Local desktop app</span></h3>
+          <p>Bringing every workflow into one open, local-first workstation harness (in active development): timeline layer stack, AI assistant, ComfyUI execution, and human review gates.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- COL 3: DISTINCTION + OPEN ACCESS + QR -->
+    <div class="lower-col">
+      <div class="distinction">
+        <h3>Masking hides damage. Documentation preserves history.</h3>
+        <p>Conventional tools copy nearby pixels; AI models infer larger losses. Open models improve every few months, but the archival rule stays fixed: keep the scan, bound the model, and put every generated pixel on record.</p>
+        <p>Open ComfyUI workflows, reproducible kits, and shot records are published openly for small archives and nonprofits.</p>
+      </div>
+
+      <div class="qr-block">
+        <div class="qr-frame">
+          <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to open workflows, download kits, and examples"></a>
+        </div>
+        <div class="qr-copy">
+          <b>Workflows &amp; full-motion examples</b>
+          <span class="url">fabiocolor.github.io/experimental-film-restoration-ml</span>
+          <span class="contact"><strong>Contact:</strong> info@fabiocolor.com</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Unman, Wittering and Zigo</em> (1971, archive.org trailer reel); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Wong Rengifo</em> 16mm collection.</span>
+    <span>Film frames belong to their rights holders. Workflow demonstrations, not finished restorations.</span>
   </footer>
 
 </main>

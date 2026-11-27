@@ -88,7 +88,7 @@ def main():
             layout['pdf_sha256'] = hashlib.sha256((HERE / f'{stem}.pdf').read_bytes()).hexdigest()
             if stem == 'poster':
                 # Review image rasterized directly from the final PDF, not an HTML screenshot.
-                doc[0].get_pixmap(matrix=fitz.Matrix(1200 / 2592, 1200 / 2592), alpha=False).save(HERE / 'poster-preview.png')
+                doc[0].get_pixmap(matrix=fitz.Matrix(1100 / 2592, 1100 / 2592), alpha=False).save(HERE / 'poster-preview.png')
                 assert layout['minTextPt'] >= 18, layout['minTextPt']
             report['documents'][stem] = layout
         browser.close()
