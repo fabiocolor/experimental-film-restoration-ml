@@ -24,13 +24,22 @@ Fabio, 28 Nov: black-and-white colorization (*The General*) and faded color with
 - **How it's done** (full width): one *Counter Attack* frame in four real stills (scan, edge map with the chart, the model's frame, color on the scan), a text card for the whole-shot steps, then the single-frame ComfyUI graph at 6.2 in wide.
 - **Closing band:** published openly (19 example records, 4 kits), what it takes, what is still open, QR and contact.
 
-Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty's Day Off* row (frames 1944/1946), the "masking" card, the separate "Next" list, and all-caps labels.
+Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty's Day Off* row (frames 1944/1946), the separate "Next" list, and all-caps labels.
+
+## Wording (28 Nov, second pass)
+
+Fabio: the copy over-explained and did not sound like him. The "From the film / Generated" two-column boxes, the 60.5% / 39.5% bar, frame counts and the hardware list are gone. Each example now has one short paragraph, and the lines are his own where one exists:
+
+- FIAT/IFTA slides: "Digital restoration was never about recovery. It was always about masking."; "working with the scan as it is"; "One good frame is a thumbnail. A restoration needs the whole shot to agree with itself."; "There is no free compute, even if you own the computer."; "none of it is one click. It takes patience, and a restorer to decide what is acceptable"; "what is generated is declared"; "The edges keep the model on the film".
+- Abstract v3: "Whatever survives in the film is evidence. The models only fill what is lost."; "small archives and nonprofits can use them themselves".
+
+Still impersonal, no first person, US spelling.
 
 ## Text and image balance (from `validation.json`)
 
 | | `19d11845` | `fc438dc` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 378 | 515 | about 552 |
+| Words on the poster | 378 | 515 | about 559 |
 | Image area | n/a | 39% | 34% |
 
 The first two word counts are a plain HTML count; the current one is the build's own count of visible text. Smallest type is 18 pt (graph step badges); body text is 20–25 pt.
@@ -68,8 +77,7 @@ For the FedEx copy, `fdo-*`, `pp-*` and the graph are still the q64–72 files m
 
 ## Open questions for Fabio
 
-1. The "masking" line was dropped to save words. Bring it back?
-2. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
-3. The handout still follows the earlier layout and wording. Update it to match?
+1. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
+2. The handout still follows the earlier layout and wording. Update it to match?
 
 Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the handout's QR links are final.
