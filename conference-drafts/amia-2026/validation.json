@@ -8,8 +8,8 @@
       "scrollHeight": 3456,
       "outside": [],
       "minTextPt": 18,
-      "words": 593,
-      "imageAreaShare": 37.9,
+      "words": 552,
+      "imageAreaShare": 34.4,
       "images": [
         {
           "src": "assets/counter-source-074.jpg",
@@ -132,112 +132,16 @@
           "effectivePpiY": 200.1
         },
         {
-          "src": "assets/general-source.jpg",
-          "loaded": true,
-          "naturalWidth": 949,
-          "naturalHeight": 720,
-          "renderedInches": [
-            5.6,
-            4.249
-          ],
-          "effectivePpiX": 169.5,
-          "effectivePpiY": 169.5
-        },
-        {
-          "src": "assets/general-result.jpg",
-          "loaded": true,
-          "naturalWidth": 949,
-          "naturalHeight": 720,
-          "renderedInches": [
-            5.6,
-            4.249
-          ],
-          "effectivePpiX": 169.5,
-          "effectivePpiY": 169.5
-        },
-        {
-          "src": "assets/candy-source-0600.jpg",
-          "loaded": true,
-          "naturalWidth": 554,
-          "naturalHeight": 430,
-          "renderedInches": [
-            2.602,
-            2.02
-          ],
-          "effectivePpiX": 212.9,
-          "effectivePpiY": 212.9
-        },
-        {
-          "src": "assets/candy-reference-0600.jpg",
-          "loaded": true,
-          "naturalWidth": 501,
-          "naturalHeight": 420,
-          "renderedInches": [
-            2.409,
-            2.02
-          ],
-          "effectivePpiX": 207.9,
-          "effectivePpiY": 207.9
-        },
-        {
-          "src": "assets/candy-result-0600.jpg",
-          "loaded": true,
-          "naturalWidth": 578,
-          "naturalHeight": 420,
-          "renderedInches": [
-            2.78,
-            2.02
-          ],
-          "effectivePpiX": 207.9,
-          "effectivePpiY": 207.9
-        },
-        {
-          "src": "assets/candy-source-1200.jpg",
-          "loaded": true,
-          "naturalWidth": 554,
-          "naturalHeight": 430,
-          "renderedInches": [
-            2.602,
-            2.02
-          ],
-          "effectivePpiX": 212.9,
-          "effectivePpiY": 212.9
-        },
-        {
-          "src": "assets/candy-reference-1200.jpg",
-          "loaded": true,
-          "naturalWidth": 501,
-          "naturalHeight": 420,
-          "renderedInches": [
-            2.409,
-            2.02
-          ],
-          "effectivePpiX": 207.9,
-          "effectivePpiY": 207.9
-        },
-        {
-          "src": "assets/candy-result-1200.jpg",
-          "loaded": true,
-          "naturalWidth": 578,
-          "naturalHeight": 420,
-          "renderedInches": [
-            2.78,
-            2.02
-          ],
-          "effectivePpiX": 207.9,
-          "effectivePpiY": 207.9
-        },
-        {
           "src": "assets/step-1-scan.jpg",
           "loaded": true,
           "naturalWidth": 940,
           "naturalHeight": 705,
           "renderedInches": [
-            4.08,
-            3.06
+            5.15,
+            3.862
           ],
-          "effectivePpiX": 230.4,
-          "effectivePpiY": 230.4
+          "effectivePpiX": 182.5,
+          "effectivePpiY": 182.5
         },
         {
           "src": "assets/step-2-edges.jpg",
@@ -245,11 +149,11 @@
           "naturalWidth": 940,
           "naturalHeight": 705,
           "renderedInches": [
-            4.08,
-            3.06
+            5.15,
+            3.862
           ],
-          "effectivePpiX": 230.4,
-          "effectivePpiY": 230.4
+          "effectivePpiX": 182.5,
+          "effectivePpiY": 182.5
         },
         {
           "src": "assets/step-2-chart.jpg",
@@ -257,11 +161,11 @@
           "naturalWidth": 333,
           "naturalHeight": 238,
           "renderedInches": [
-            1.45,
-            1.036
+            1.8,
+            1.286
           ],
-          "effectivePpiX": 229.7,
-          "effectivePpiY": 229.7
+          "effectivePpiX": 185,
+          "effectivePpiY": 185
         },
         {
           "src": "assets/step-3-model.jpg",
@@ -269,11 +173,11 @@
           "naturalWidth": 940,
           "naturalHeight": 699,
           "renderedInches": [
-            4.08,
-            3.034
+            5.15,
+            3.829
           ],
-          "effectivePpiX": 230.4,
-          "effectivePpiY": 230.4
+          "effectivePpiX": 182.5,
+          "effectivePpiY": 182.5
         },
         {
           "src": "assets/step-4-result.jpg",
@@ -281,11 +185,11 @@
           "naturalWidth": 940,
           "naturalHeight": 705,
           "renderedInches": [
-            4.08,
-            3.06
+            5.15,
+            3.862
           ],
-          "effectivePpiX": 230.4,
-          "effectivePpiY": 230.4
+          "effectivePpiX": 182.5,
+          "effectivePpiY": 182.5
         },
         {
           "src": "assets/graph-colour-single.jpg",
@@ -293,11 +197,11 @@
           "naturalWidth": 1500,
           "naturalHeight": 934,
           "renderedInches": [
-            5.601,
-            3.487
+            6.2,
+            3.86
           ],
-          "effectivePpiX": 267.8,
-          "effectivePpiY": 267.8
+          "effectivePpiX": 241.9,
+          "effectivePpiY": 241.9
         },
         {
           "src": "assets/qr-site.svg",
@@ -305,21 +209,21 @@
           "naturalWidth": 155,
           "naturalHeight": 155,
           "renderedInches": [
-            2.33,
-            2.33
+            2.3,
+            2.3
           ],
           "effectivePpiX": null,
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 1536359,
+      "print_pdf_bytes": 1072906,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 932550,
-      "pdf_sha256": "f843c83f087b3fae64bd9721799fd5e89f1934b4c1ec119fdad2f4a7515eb030"
+      "pdf_bytes": 763624,
+      "pdf_sha256": "30b2b24d49de51ac8ae6f124a0955ac2e39043632232fc5e140dee3b38ecd653"
     },
     "handout": {
       "width": 816,
@@ -374,7 +278,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "1e8da572103014ed0acf9035bf6c5e898e53f671609c477084c6fa21fbaf4a1c"
+      "pdf_sha256": "50f01668873a174da1a306e79169c356984568c468938bade65cb1106c519d0b"
     }
   },
   "chromium_version": "155.0.8059.84"

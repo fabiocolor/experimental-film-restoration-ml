@@ -13,17 +13,16 @@
 
 ## Layout
 
-- Header: title, name line, one-sentence summary that says this is a year of research on seven lines, and the rule.
-- **A year of research, in six examples** (three rows of two):
+Fabio, 28 Nov: black-and-white colorization (*The General*) and faded color with a second copy (*Candy Candy*) are not used. Both were removed, with their stills.
+
+- Header: title, name line, one-sentence summary that says this is a year of tests, and the rule.
+- **A year of research, in four examples** (two rows of two):
   1. Faded color: *Counter Attack*, frame 74 (T182).
   2. A picture beyond repair: *El Tinterillo* stairs, frame 80 (Q47).
   3. Nitrate damage: *Fatty's Day Off*, frame 1962, with a bar for the 60.5% / 39.5% split.
   4. Missing frames: *Poison Pen*, window frame 31, with the 63-frame timeline.
-  5. Black-and-white to color: *The General*, garden shot.
-  6. Faded color with a second copy: *Candy Candy*, frames 600 and 1200 (scan, PAL DVD, result).
-- **How it's done:** one *Counter Attack* frame in four real stills (scan, edge map with the chart, the model's frame, color on the scan), then the single-frame ComfyUI graph at 5.6 in wide, then one line on the whole-shot steps.
-- **Published openly:** 7 lines of research, 19 example records, 4 kits; what is still open; QR and contact.
-- The six examples cover five of the seven research lines. Scratch repair and upscaling have no cleared still, so they are named under "Still open".
+- **How it's done** (full width): one *Counter Attack* frame in four real stills (scan, edge map with the chart, the model's frame, color on the scan), a text card for the whole-shot steps, then the single-frame ComfyUI graph at 6.2 in wide.
+- **Closing band:** published openly (19 example records, 4 kits), what it takes, what is still open, QR and contact.
 
 Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty's Day Off* row (frames 1944/1946), the "masking" card, the separate "Next" list, and all-caps labels.
 
@@ -31,9 +30,8 @@ Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty'
 
 | | `19d11845` | `fc438dc` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 378 | 515 | about 590 |
-| Image area | n/a | 39% | 38% |
-| Research lines shown | 4 | 4 | 5 of 7, two named as open |
+| Words on the poster | 378 | 515 | about 552 |
+| Image area | n/a | 39% | 34% |
 
 The first two word counts are a plain HTML count; the current one is the build's own count of visible text. Smallest type is 18 pt (graph step badges); body text is 20–25 pt.
 
@@ -49,11 +47,7 @@ The first two word counts are a plain HTML count; the current one is the build's
 
 ## Stills
 
-Cases 01–04 use the stills exported from the approved masters on JIMINU (see `assets.json`). The stills added on 28 Nov come from this repository's own `docs/` folder, already public on the website, with no new inference:
-
-- *The General*: `docs/images_kebab/examples/the-general-garden-b-{source,result}.jpg`, black pillarbox bars removed.
-- *Candy Candy*: `docs/images_kebab/examples/candy-candy-f{0600,1200}-{source,reference,result}.jpg`, copied unchanged.
-- Steps: `docs/images_kebab/seapavaa2026/originals/fanji_garden/01–05`, resized to 940 px wide.
+Cases 01–04 use the stills exported from the approved masters on JIMINU (see `assets.json`). The step stills come from this repository's own `docs/images_kebab/seapavaa2026/originals/fanji_garden/01–05`, already public on the website, resized to 940 px wide, with no new inference.
 
 The graph screenshot is the one made on 27 Nov: a CPU-only ComfyUI 0.46.0 with no models loaded opened `docs/downloads/colour-recovery-single-frame/graphs/colour-recovery-single-frame-fp8mixed.json`; nothing was run. The numbered badges are HTML overlays.
 
@@ -65,10 +59,8 @@ The graph screenshot is the one made on 27 Nov: a CPU-only ComfyUI 0.46.0 with n
 | `tint-source-080`, `tint-rebuilt-080` | 598 × 432 | 8.30 × 6.00 | **72** |
 | `fdo-source-1962`, `fdo-healed-1962`, `fdo-mask-1962` | 1024 × 745 | 5.50 × 4.00 | 186 |
 | `pp-held-031`, `pp-pose-031`, `pp-rebuilt-031` | 1100 × 803 | 5.50 × 4.01 | 200 |
-| `general-source`, `general-result` | 949 × 720 | 5.60 × 4.25 | 170 |
-| `candy-*` (six) | about 550 × 425 | about 2.6 × 2.0 | 208–213 |
-| `step-1` to `step-4` | 940 × 705 | 4.08 × 3.06 | 230 |
-| `graph-colour-single` | 1500 × 934 | 5.60 × 3.49 | 268 |
+| `step-1` to `step-4` | 940 × 705 | 5.15 × 3.86 | 183 |
+| `graph-colour-single` | 1500 × 934 | 6.20 × 3.86 | 242 |
 
 **Below 150 ppi:** only the *El Tinterillo* pair, at 72 ppi. Fabio asked on 27 Nov for it to fill its card like *Counter Attack*; the approved result exists only at 768 × 432. At 4 in wide it would reach 150 ppi.
 
@@ -76,10 +68,8 @@ For the FedEx copy, `fdo-*`, `pp-*` and the graph are still the q64–72 files m
 
 ## Open questions for Fabio
 
-1. Is the new structure right: six examples, one step-by-step strip, one graph?
-2. *Candy Candy* and *The General* are new on the poster. Both are on the public site. Are they cleared for AMIA, including AMIA's online posting?
-3. The "masking" line was dropped to save words. Bring it back?
-4. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
-5. The handout still follows the four-case layout. Restructure it to match?
+1. The "masking" line was dropped to save words. Bring it back?
+2. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
+3. The handout still follows the earlier layout and wording. Update it to match?
 
 Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the handout's QR links are final.

@@ -44,7 +44,7 @@ b, strong { font-weight: 600; }
 .meta-bar b { color: var(--slate); }
 .masthead { display: grid; grid-template-columns: 1fr 11.0in; gap: 0.62in; align-items: stretch; }
 h1 {
-  font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 78pt;
+  font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 84pt;
   line-height: 1.03; letter-spacing: -0.025em;
 }
 .byline { font-size: 26pt; line-height: 1.3; color: var(--muted); margin-top: 0.18in; }
@@ -84,10 +84,7 @@ h1 {
 .film-tag { font-size: 20pt; color: var(--muted); white-space: nowrap; }
 .film-tag em { color: var(--ink); font-weight: 600; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.20in; }
-.pair.fix { grid-template-columns: 5.6in 5.6in; }
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.16in; }
-.sixup { display: grid; grid-template-columns: auto auto auto; gap: 0.20in 0.15in; align-items: end; }
-.sixup img { height: 2.02in; width: auto; }
 figure { min-width: 0; }
 figure img { display: block; width: 100%; height: auto; background: #111; }
 .film-img { box-shadow: 0 4pt 0 0 var(--slate); }
@@ -114,42 +111,40 @@ figcaption.a { color: var(--crimson); }
 .ledger div.ai { border-left-color: var(--crimson); }
 .ledger b { display: block; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 20pt; color: var(--slate); margin-bottom: 0.02in; }
 .ledger .ai b { color: var(--crimson); }
-.ledger div.note { border-left-color: var(--ink); }
-.ledger .note b { color: var(--ink); }
-.side { display: grid; grid-template-columns: auto 1fr; gap: 0.30in; align-items: stretch; }
-.side .ledger { margin-top: 0.40in; grid-template-columns: 1fr; align-content: center; gap: 0.30in; padding: 0.2in 0.22in; }
 
-/* ---------- Lower band: how it's done + closing ---------- */
-.lower { display: grid; grid-template-columns: 1fr 10.5in; gap: 0.62in; align-items: stretch; }
-.lower h2 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 32pt; line-height: 1.1; margin-bottom: 0.16in; }
-.lower h2 span { font-family: "Inter", sans-serif; font-weight: 400; font-size: 21pt; color: var(--muted); margin-left: 0.14in; }
-.how { display: grid; grid-template-columns: repeat(4, 4.08in) 1fr; gap: 0.30in; align-items: start; }
-.step .cap { display: flex; align-items: center; gap: 0.10in; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 21pt; margin-bottom: 0.09in; white-space: nowrap; }
+
+/* ---------- How it's done ---------- */
+.band { display: flex; flex-direction: column; gap: 0.20in; }
+.how { display: grid; grid-template-columns: repeat(4, 5.15in) 1fr 6.2in; gap: 0.36in; align-items: start; }
+.step .cap { display: flex; align-items: center; gap: 0.12in; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 23pt; margin-bottom: 0.10in; white-space: nowrap; }
 .n {
   font-style: normal; display: inline-grid; place-items: center; flex: none;
-  width: 0.38in; height: 0.38in; border-radius: 50%; background: var(--crimson); color: #fff;
+  width: 0.40in; height: 0.40in; border-radius: 50%; background: var(--crimson); color: #fff;
   font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 19pt;
 }
-.step p { font-size: 20pt; line-height: 1.25; margin-top: 0.11in; }
+.step p { font-size: 21pt; line-height: 1.27; margin-top: 0.12in; }
 .step .frame { position: relative; }
-.step .inset { position: absolute; right: 0.10in; bottom: 0.10in; width: 1.45in; box-shadow: 0 0 0 3pt #fff; }
+.step .inset { position: absolute; right: 0.14in; bottom: 0.14in; width: 1.8in; box-shadow: 0 0 0 3pt #fff; }
+.step.text .box { background: var(--warm-card); border-left: 3.5pt solid var(--slate); padding: 0.22in 0.24in; height: 3.86in; display: flex; flex-direction: column; justify-content: center; gap: 0.16in; }
+.step.text .box p { margin: 0; }
 .graph .frame { box-shadow: 0 0 0 1pt var(--ink); }
 .graph .chip { position: absolute; transform: translate(-50%, -50%); display: flex; gap: 0.04in; }
-.graph .chip .n { box-shadow: 0 0 0 2.5pt #fff; width: 0.34in; height: 0.34in; font-size: 18pt; }
-.shot { margin-top: 0.16in; border-left: 3.5pt solid var(--slate); padding-left: 0.18in; font-size: 21pt; line-height: 1.27; }
-.closing { display: grid; grid-template-columns: 1fr 2.56in; column-gap: 0.34in; row-gap: 0.18in; align-content: start; }
-.closing .sec-head, .closing .links { grid-column: 1 / -1; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.2in; margin-bottom: 0.2in; }
-.stats div { font-size: 20pt; line-height: 1.2; color: var(--muted); }
-.stats b { display: block; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 52pt; line-height: 1; color: var(--slate); }
-.open { list-style: none; font-size: 21pt; line-height: 1.26; }
-.open li { padding-left: 0.18in; border-left: 3pt solid var(--slate); margin-bottom: 0.09in; }
+.graph .chip .n { box-shadow: 0 0 0 2.5pt #fff; width: 0.36in; height: 0.36in; font-size: 18pt; }
+
+/* ---------- Closing band ---------- */
+.close { display: grid; grid-template-columns: 1fr 1fr 1fr 8.9in; gap: 0.55in; border-top: 2.5pt solid var(--ink); padding-top: 0.22in; align-items: start; }
+.col h3 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 28pt; margin-bottom: 0.14in; }
+.stats { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0.3in; }
+.stats div { font-size: 20.5pt; line-height: 1.22; color: var(--muted); }
+.stats b { display: block; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 60pt; line-height: 1; color: var(--slate); margin-bottom: 0.04in; }
+.open { list-style: none; font-size: 21.5pt; line-height: 1.26; }
+.open li { padding-left: 0.18in; border-left: 3pt solid var(--slate); margin-bottom: 0.11in; }
 .open li:last-child { margin-bottom: 0; }
-.open-h { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 23pt; margin-bottom: 0.10in; }
-.qr-frame { background: #fff; padding: 0.10in; border: 1.5pt solid var(--ink); align-self: start; }
-.qr-frame img { width: 2.33in; height: 2.33in; display: block; }
-.links { background: var(--warm-card); padding: 0.13in 0.2in; font-size: 20.5pt; line-height: 1.3; }
-.links b { font-family: "Montserrat", sans-serif; font-weight: 700; }
+.qr { display: grid; grid-template-columns: auto 1fr; gap: 0.28in; align-items: center; background: var(--warm-card); padding: 0.18in; }
+.qr-frame { background: #fff; padding: 0.09in; }
+.qr-frame img { width: 2.3in; height: 2.3in; display: block; }
+.links { font-size: 21pt; line-height: 1.3; display: flex; flex-direction: column; gap: 0.07in; }
+.links b { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 24pt; }
 .links .url { color: var(--slate); font-weight: 600; }
 
 .footer {
@@ -172,7 +167,7 @@ figcaption.a { color: var(--crimson); }
     <div>
       <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
-      <p class="lede">For many films, the only copy left is a faded or damaged print. This poster brings together a year of tests with open AI models on such scans: seven lines of research, run on one local machine.</p>
+      <p class="lede">For many films, the only copy left is a faded or damaged print. This poster brings together a year of tests with open AI models on such scans, all run on one local machine.</p>
     </div>
     <div class="rule-card">
       <div class="k">The rule</div>
@@ -183,7 +178,7 @@ figcaption.a { color: var(--crimson); }
 
   <section class="gallery">
     <div class="sec-head">
-      <h2>A year of research, in six examples</h2>
+      <h2>A year of research, in four examples</h2>
       <div class="legend"><span><i class="dot"></i>From the film</span><span><i class="dot ai"></i>Generated by the model</span></div>
     </div>
 
@@ -220,7 +215,11 @@ figcaption.a { color: var(--crimson); }
           <figure><figcaption class="a">Repaired</figcaption><img class="ai-img" src="assets/fdo-healed-1962.jpg" alt="Frame 1962 repaired"></figure>
           <figure><figcaption class="a">Repaired area, in red</figcaption><img class="mask-img" src="assets/fdo-mask-1962.jpg" alt="Overlay marking the 39.5 percent repaired area in red"></figure>
         </div>
-        <div class="extra"><div class="share" role="img" aria-label="60.5 percent of the frame from the film, 39.5 percent generated"><div class="f"></div><div class="a"></div></div><div class="tl-labels"><span class="s">60.5% from the film, exactly as scanned</span><span class="g">39.5% generated, from the frames around it</span></div></div>
+        <div class="extra"><div class="share" role="img" aria-label="60.5 percent of the frame from the film, 39.5 percent generated"><div class="f"></div><div class="a"></div></div><div class="tl-labels"><span class="s">60.5% of the frame from the film</span><span class="g">39.5% generated</span></div></div>
+        <div class="ledger">
+          <div><b>From the film</b>Every undamaged pixel, exactly as scanned.</div>
+          <div class="ai"><b>Generated</b>Only the area in red, from the frames around it.</div>
+        </div>
       </article>
       <article class="card">
         <div class="card-head"><div class="t"><span class="num">04</span><h3>Missing frames</h3></div><span class="film-tag"><em>Poison Pen</em> (1939) · camera negative</span></div>
@@ -231,80 +230,61 @@ figcaption.a { color: var(--crimson); }
         </div>
         <div class="extra" aria-label="63-frame shot with frames 24 to 38 missing">
           <div class="tl"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="tl-labels"><span class="s">48 frames from the film</span><span class="g">15 missing frames, generated</span><span>The sound runs through the gap</span></div>
+          <div class="tl-labels"><span>Frame 0</span><span class="g">15 missing frames, rebuilt</span><span>62</span></div>
+        </div>
+        <div class="ledger">
+          <div><b>From the film</b>Every other frame, and the sound that runs through the gap.</div>
+          <div class="ai"><b>Generated</b>Only the 15 missing frames.</div>
         </div>
       </article>
     </div>
 
-    <div class="row">
-      <article class="card">
-        <div class="card-head"><div class="t"><span class="num">05</span><h3>Black-and-white to color</h3></div><span class="film-tag"><em>The General</em> (1926)</span></div>
-        <div class="side">
-          <div class="pair fix">
-            <figure><figcaption class="f">Black-and-white source</figcaption><img class="film-img" src="assets/general-source.jpg" alt="Black-and-white frame from The General: a woman takes a book over a garden fence"></figure>
-            <figure><figcaption class="a">Color added</figcaption><img class="ai-img" src="assets/general-result.jpg" alt="The same frame with color added on the source brightness"></figure>
-          </div>
-          <div class="ledger">
-            <div><b>From the film</b>The brightness of every pixel, unchanged.</div>
-            <div class="ai"><b>Generated</b>All of the color. A gray value does not fix a color, so it is an interpretation.</div>
-          </div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-head"><div class="t"><span class="num">06</span><h3>Faded color, with a second copy</h3></div><span class="film-tag"><em>Candy Candy</em> (1976) · 16mm</span></div>
-        <div class="side">
-          <div class="sixup">
-            <figure><figcaption class="f">Faded 16mm scan</figcaption><img class="film-img" src="assets/candy-source-0600.jpg" alt="Magenta-faded 16mm frame from the Candy Candy opening"></figure>
-            <figure><figcaption class="f">DVD, same title</figcaption><img class="film-img" src="assets/candy-reference-0600.jpg" alt="The matching frame from a PAL DVD, with its color"></figure>
-            <figure><figcaption class="a">Scan + DVD color</figcaption><img class="ai-img" src="assets/candy-result-0600.jpg" alt="The 16mm scan with color learned from the DVD"></figure>
-            <figure><img class="film-img" src="assets/candy-source-1200.jpg" alt="A second magenta-faded 16mm frame from the Candy Candy opening"></figure>
-            <figure><img class="film-img" src="assets/candy-reference-1200.jpg" alt="The matching PAL DVD frame"></figure>
-            <figure><img class="ai-img" src="assets/candy-result-1200.jpg" alt="The second 16mm frame with color learned from the DVD"></figure>
-          </div>
-          <div class="ledger">
-            <div><b>From the film</b>Brightness and detail from the scan. Color evidence from the DVD.</div>
-            <div class="ai"><b>Generated</b>The color on the scan, learned from matching frames of the two copies.</div>
-            <div class="note"><b>Where it works</b>Wherever a DVD, telecine or second print survives.</div>
-          </div>
-        </div>
-      </article>
+  </section>
+
+  <section class="band">
+    <div class="sec-head"><h2>How it’s done: one faded frame, step by step</h2><span class="aside"><em>Counter Attack</em> (1976), another shot</span></div>
+    <div class="how">
+      <figure class="step"><div class="cap"><i class="n">1</i>The scan</div><div class="frame"><img class="film-img" src="assets/step-1-scan.jpg" alt="Faded magenta frame of Counter Attack: a crowd runs toward a building"></div><p>A faded frame, as scanned. Nothing is corrected first.</p></figure>
+      <figure class="step"><div class="cap"><i class="n">2</i>Edges and a color chart</div><div class="frame"><img class="film-img" src="assets/step-2-edges.jpg" alt="Outline map of the same frame"><img class="inset" src="assets/step-2-chart.jpg" alt="Softly blurred color chart"></div><p>The frame’s own outlines hold the shapes. A blurred chart guides the color.</p></figure>
+      <figure class="step"><div class="cap"><i class="n">3</i>The model’s color frame</div><div class="frame"><img class="ai-img" src="assets/step-3-model.jpg" alt="The image model’s output: the frame in color, smaller than the scan"></div><p>An open image model returns a smaller picture. Only its color is used.</p></figure>
+      <figure class="step"><div class="cap"><i class="n">4</i>Color on the scan</div><div class="frame"><img class="ai-img" src="assets/step-4-result.jpg" alt="Final frame: the model’s color on the scan’s own brightness"></div><p>That color is laid onto the scan’s own brightness, at full size.</p></figure>
+      <div class="step text"><div class="cap"><i class="n">5</i>Then the whole shot</div><div class="box"><p>A video model carries the approved color through the shot, ten seconds at a time.</p><p>A small model, trained on the frames that pass review, then colors every frame.</p><p>A restorer reviews each step.</p></div></div>
+      <figure class="step graph"><div class="cap">The same steps, as published</div><div class="frame" style="position:relative"><img src="assets/graph-colour-single.jpg" alt="ComfyUI graph for single-frame faded color recovery">
+        <span class="chip" style="left:8.1%;top:32.2%"><i class="n">1</i><i class="n">2</i></span>
+        <span class="chip" style="left:60.5%;top:6.7%"><i class="n">3</i></span>
+        <span class="chip" style="left:84.3%;top:9.6%"><i class="n">4</i></span></div><p>The ComfyUI graph from the download kit. Its models, prompt and seed are in the file.</p></figure>
     </div>
   </section>
 
-  <section class="lower">
-    <div>
-      <div class="sec-head" style="display:block"><h2 style="margin-bottom:0.16in">How it’s done: one faded frame, step by step</h2></div>
-      <div class="how">
-        <figure class="step"><div class="cap"><i class="n">1</i>The scan</div><div class="frame"><img class="film-img" src="assets/step-1-scan.jpg" alt="Faded magenta frame of Counter Attack: a crowd runs toward a building"></div><p>A faded frame of <em>Counter Attack</em>, as scanned.</p></figure>
-        <figure class="step"><div class="cap"><i class="n">2</i>Edges and a chart</div><div class="frame"><img class="film-img" src="assets/step-2-edges.jpg" alt="Outline map of the same frame"><img class="inset" src="assets/step-2-chart.jpg" alt="Softly blurred color chart"></div><p>Its own outlines hold the shapes. A blurred chart guides the color.</p></figure>
-        <figure class="step"><div class="cap"><i class="n">3</i>The model’s frame</div><div class="frame"><img class="ai-img" src="assets/step-3-model.jpg" alt="The image model’s output: the frame in color, smaller than the scan"></div><p>An open image model returns a smaller picture.</p></figure>
-        <figure class="step"><div class="cap"><i class="n">4</i>Color on the scan</div><div class="frame"><img class="ai-img" src="assets/step-4-result.jpg" alt="Final frame: the model’s color on the scan’s own brightness"></div><p>Only its color is kept, on the scan’s brightness.</p></figure>
-        <figure class="step graph"><div class="cap">The same steps as a ComfyUI graph</div><div class="frame" style="position:relative"><img src="assets/graph-colour-single.jpg" alt="ComfyUI graph for single-frame faded color recovery">
-          <span class="chip" style="left:8.1%;top:32.2%"><i class="n">1</i><i class="n">2</i></span>
-          <span class="chip" style="left:60.5%;top:6.7%"><i class="n">3</i></span>
-          <span class="chip" style="left:84.3%;top:9.6%"><i class="n">4</i></span></div><p>Published as it runs: models, prompt and seed are in the file.</p></figure>
-      </div>
-      <p class="shot"><b>Then the whole shot.</b> A video model carries the approved color through the shot, ten seconds at a time. A small model trained on the frames that pass review colors every frame. A restorer reviews each step.</p>
+  <section class="close">
+    <div class="col">
+      <h3>Published openly</h3>
+      <div class="stats"><div><b>19</b>examples, each with a record of source, models and settings</div><div><b>4</b>kits to download and run</div></div>
     </div>
-
-    <div class="closing">
-      <div class="sec-head" style="display:block"><h2 style="margin-bottom:0">Published openly</h2></div>
-      <div>
-        <div class="stats"><div><b>7</b>lines of research</div><div><b>19</b>examples, each with a record</div><div><b>4</b>kits to download and run</div></div>
-        <p class="open-h">Still open</p>
-        <ul class="open">
-          <li>Scratch repair is under review. Upscaling has no result yet.</li>
-          <li>Video works at about 768 × 576, ten seconds at a time. Lips still fail.</li>
-          <li>One local app for all of this is in development.</li>
-        </ul>
-      </div>
+    <div class="col">
+      <h3>What it takes</h3>
+      <ul class="open">
+        <li>ComfyUI, with built-in nodes only.</li>
+        <li>One NVIDIA GPU with 16–32 GB; 8 GB is enough for single frames.</li>
+        <li>A restorer. None of this is one click.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>Still open</h3>
+      <ul class="open">
+        <li>Video works at about 768 × 576, ten seconds at a time.</li>
+        <li>Small faces and lips. Scratch repair. Upscaling.</li>
+        <li>One local app for all of this, in development.</li>
+      </ul>
+    </div>
+    <div class="qr">
       <div class="qr-frame"><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows, kits and records"></a></div>
-      <p class="links"><b>Workflows, kits and records</b><br><span class="url">fabiocolor.github.io/experimental-film-restoration-ml</span> · info@fabiocolor.com</p>
+      <p class="links"><b>Workflows, kits and records</b><span class="url" style="white-space:nowrap">fabiocolor.github.io/<br>experimental-film-restoration-ml</span><span>info@fabiocolor.com</span></p>
     </div>
   </section>
 
   <footer class="footer">
-    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>El Tinterillo</em> (16mm print and telecine); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL; <em>The General</em> (1926, public domain); <em>Candy Candy</em> (1976, 16mm print and PAL DVD).</span>
+    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>El Tinterillo</em> (16mm print and telecine); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL.</span>
     <span>Film frames belong to their rights holders. Research tests, not released restorations.</span>
   </footer>
 
