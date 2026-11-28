@@ -1,64 +1,85 @@
-# AMIA 2026 — final review draft (original 2×2 layout)
+# AMIA 2026 poster: review draft (year-of-research layout)
 
-**Updated 27 Nov 2026.** Copy rewritten in the plain, impersonal voice of the FIAT/IFTA and SEAPAVAA material. The positioning (a more advanced follow-up to São Paulo, one repeatable pipeline instead of case-by-case work) shapes the content but is not stated on the poster or handout: no references to São Paulo, "updates", "new organization" or "updated criteria". Case names are plain: Faded Color, Color Through a Whole Shot, Damage and Missing Frames, Rebuilding a Lost Picture. Nothing printed, sent, published, or merged. No GitHub Actions.
+**Updated 28 Nov 2026.** Restructured after Fabio's review of `fc438dc`: the two ComfyUI graph screenshots had taken over the lower third, and the poster showed four cases rather than the year's research. Nothing printed, sent, published or merged. No GitHub Actions.
 
-**Repo & branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
+**Repo and branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
-## Design system & layout
+## What AMIA asks for
 
-- **Palette (warm matte paper, semantic two-accent restraint):** warm paper ground `#F8F6F1`, deep darkroom charcoal `#14191F`, archival slate-blue `#234B6E` for surviving film evidence, and film-splice crimson `#C93B2B` strictly for model-inferred / generated regions.
-- **Structure:** Asymmetric editorial masthead (title, byline, lede from the abstract + dark rule card) → legend bar (`Four cases, from faded color to lost picture`) → **2×2 Exhibition Gallery** of four real approved research cases → **3-column Lower Architecture** (4-step structured local pipeline + replicable ComfyUI kits | **Next — From single shots to whole reels**: Restoration Research Lab, repeatable whole-reel color, native healing & separate Diffusion Inpainting, Monochrome Colorization & separate Diffusion Upscaling | dark archival distinction card + 2.5 in QR block) → quiet archival footer.
+- **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
+- **Display:** boards are provided, two posters per board, one shared six-foot table, no electricity. Posters come down the same day.
+- **Content:** AMIA gives no rules on sections, word count or type size. The call says only that "information is summarized using texts and images", and the FAQ that "well-designed posters convey important points and ideas quickly". Its accessibility guidance for presenters asks for larger type, high contrast, no all-caps and little jargon.
+- **Used here as a yardstick (not AMIA's):** 300–800 words, and roughly 40% figures, 20% text, 40% space (NYU Libraries, UC Davis poster guides).
+
+## Layout
+
+- Header: title, name line, one-sentence summary that says this is a year of research on seven lines, and the rule.
+- **A year of research, in six examples** (three rows of two):
+  1. Faded color: *Counter Attack*, frame 74 (T182).
+  2. A picture beyond repair: *El Tinterillo* stairs, frame 80 (Q47).
+  3. Nitrate damage: *Fatty's Day Off*, frame 1962, with a bar for the 60.5% / 39.5% split.
+  4. Missing frames: *Poison Pen*, window frame 31, with the 63-frame timeline.
+  5. Black-and-white to color: *The General*, garden shot.
+  6. Faded color with a second copy: *Candy Candy*, frames 600 and 1200 (scan, PAL DVD, result).
+- **How it's done:** one *Counter Attack* frame in four real stills (scan, edge map with the chart, the model's frame, color on the scan), then the single-frame ComfyUI graph at 5.6 in wide, then one line on the whole-shot steps.
+- **Published openly:** 7 lines of research, 19 example records, 4 kits; what is still open; QR and contact.
+- The six examples cover five of the seven research lines. Scratch repair and upscaling have no cleared still, so they are named under "Still open".
+
+Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty's Day Off* row (frames 1944/1946), the "masking" card, the separate "Next" list, and all-caps labels.
+
+## Text and image balance (from `validation.json`)
+
+| | `19d11845` | `fc438dc` | now |
+| --- | --- | --- | --- |
+| Words on the poster | 378 | 515 | about 590 |
+| Image area | n/a | 39% | 38% |
+| Research lines shown | 4 | 4 | 5 of 7, two named as open |
+
+The first two word counts are a plain HTML count; the current one is the build's own count of visible text. Smallest type is 18 pt (graph step badges); body text is 20–25 pt.
 
 ## Files
 
-- `poster.html` → `poster.pdf`: one page, **36 × 36 in / 2592 × 2592 pt**, `1,011,107` bytes (< 1 MiB). Print-ready actual size for FedEx Office matte paper.
-- `poster-preview.png`: `1100 × 1100` PNG rasterized directly from `poster.pdf` (`942,258` bytes).
-- `handout.html` → `handout.pdf`: one page, **US Letter / 612 × 792 pt**, `73,626` bytes, styled as a matched companion to the poster.
-- `assets/fonts/`: OFL-licensed `Montserrat-700.ttf`, `Montserrat-800.ttf`, `Inter-400.ttf`, `Inter-600.ttf` (with `OFL-Montserrat.txt` and `OFL-Inter.txt`).
-- Build command: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium`.
-- `assets.json`: exact JIMINU master paths, SHA-256 hashes, native decoded dimensions, exported print dimensions, and approval records for all 11 JPEGs. Zero cropping, grading, retouching, or new AI inference (only Lanczos sizing from verified masters, plus the diagnostic `#C93B2B` repair-support tint on `fdo-mask-1962.jpg`).
+- `poster.html` → `poster-print.pdf` and `poster.pdf`: one page, 36 × 36 in (2592 × 2592 pt).
+  - `poster-print.pdf` keeps the stills as exported. It is over the repo's 1 MiB guard, so it is ignored by Git and stays local.
+  - `poster.pdf` is the committed review copy: the same page with stills resampled to 140 ppi.
+- `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
+- `handout.html` → `handout.pdf`: unchanged. It still says "Four cases" and needs the same restructure once the poster is approved.
+- Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
+- `assets.json`: source path, SHA-256 and approval or publication record for every still.
 
-## Four cases (27 Nov 2026, second revision)
+## Stills
 
-Fabio asked to drop *Wong Rengifo* (not finished) and to avoid two faded-colour cases. He confirmed that everything cleared for FIAT/IFTA is cleared for AMIA, including the StudioCanal clips (permission email 28 Sep 2026; credit "Footage courtesy of STUDIOCANAL" required).
+Cases 01–04 use the stills exported from the approved masters on JIMINU (see `assets.json`). The stills added on 28 Nov come from this repository's own `docs/` folder, already public on the website, with no new inference:
 
-1. **01 Faded Color:** *Counter Attack* (1976), frame 74 — T182, approved 30 Sep 2026.
-2. **02 Missing Frames:** *Poison Pen* (1939, StudioCanal) — PP-SYNTH-013 B (the talk's "PP013B"), gap-only Wan VACE fill on the UHD final-master-derived base, approved 22 Sep 2026 (Hub `d19e4028`). 63-frame window (DPX 20832–20894); gap = window frames 24–38 (15 frames), covered by holds in the restored master. The card shows frame 31 three ways: the restored master (frozen; identical to frame 23), the approved scan-coordinate pose skeleton actually given to the model (PP-MOTION-001 v3, `~/pp013_b/inputs/approved_pose.mp4`, mapped with the recorded inverse place-in `crop=768:432:0:72`, scale ×5), and the placed-in result (`~/pp013_b/out/place_in_B/PP013_place_in_B_R03_20832-20894_inverse.mov`, 3840 × 2160). Below them, a 63-cell timeline marks frames 24–38. Research test, not the StudioCanal master.
-3. **03 Nitrate Damage:** *Fatty's Day Off* (1913, LAC / Dawson City) — FDO-HEAL-002 q1 r6, approved 24 Nov 2026: frame 1962 bloom + mask, frame 1946 rebuilt from 1944 and 1949, with intact frame 1944 shown beside it (from `plates_native.zip::plate_1944.png`).
-4. **04 Rebuilding a Lost Picture:** *El Tinterillo* stairs — Q47, approved 26 Sep 2026, 624 frames at 768 × 432. Frame 80, shown as one large pair (frame 280 exported but not used). Source: `stairs_SOURCE_FG01_624f_768x432.mp4` (talk handoff) and the approved FFV1 master (`tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv`, SHA-256 matches the approval record), collected from RESTORE3 onto JIMINU. Look references from ChatGPT Images, disclosed on the poster and handout.
+- *The General*: `docs/images_kebab/examples/the-general-garden-b-{source,result}.jpg`, black pillarbox bars removed.
+- *Candy Candy*: `docs/images_kebab/examples/candy-candy-f{0600,1200}-{source,reference,result}.jpg`, copied unchanged.
+- Steps: `docs/images_kebab/seapavaa2026/originals/fanji_garden/01–05`, resized to 940 px wide.
 
-*Unman, Wittering and Zigo* and *Wong Rengifo* were removed. Their JPEGs stay in `assets/` until Fabio approves the final poster.
+The graph screenshot is the one made on 27 Nov: a CPU-only ComfyUI 0.46.0 with no models loaded opened `docs/downloads/colour-recovery-single-frame/graphs/colour-recovery-single-frame-fp8mixed.json`; nothing was run. The numbered badges are HTML overlays.
 
-## Effective print resolution (from validation.json)
+## Effective print resolution (print copy)
 
-| Asset | Exported px | Print size (in) | Effective PPI |
+| Still | Pixels | Print size (in) | ppi |
 | --- | --- | --- | --- |
-| `counter-source-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
-| `counter-result-074.jpg` | `1360 × 1020` | `8.31 × 6.24` | **163.6 ppi** |
-| `pp-held-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
-| `pp-pose-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
-| `pp-rebuilt-031.jpg` | `1100 × 803` | `5.50 × 4.02` | **199.9 ppi** |
-| `fdo-source-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-healed-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-mask-1962.jpg` | `1024 × 745` | `5.50 × 4.00` | **186.1 ppi** |
-| `fdo-source-1944.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
-| `fdo-source-1946.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
-| `fdo-rebuilt-1946.jpg` | `880 × 640` | `5.50 × 4.00` | **159.9 ppi** |
-| `tint-source-080.jpg` | `598 × 432` | `8.31 × 6.01` | **71.9 ppi** |
-| `tint-rebuilt-080.jpg` | `598 × 432` | `8.31 × 6.01` | **71.9 ppi** |
+| `counter-source-074`, `counter-result-074` | 1360 × 1020 | 8.30 × 6.23 | 164 |
+| `tint-source-080`, `tint-rebuilt-080` | 598 × 432 | 8.30 × 6.00 | **72** |
+| `fdo-source-1962`, `fdo-healed-1962`, `fdo-mask-1962` | 1024 × 745 | 5.50 × 4.00 | 186 |
+| `pp-held-031`, `pp-pose-031`, `pp-rebuilt-031` | 1100 × 803 | 5.50 × 4.01 | 200 |
+| `general-source`, `general-result` | 949 × 720 | 5.60 × 4.25 | 170 |
+| `candy-*` (six) | about 550 × 425 | about 2.6 × 2.0 | 208–213 |
+| `step-1` to `step-4` | 940 × 705 | 4.08 × 3.06 | 230 |
+| `graph-colour-single` | 1500 × 934 | 5.60 × 3.49 | 268 |
 
-- **Below 150 ppi:** `tint-source-080.jpg` and `tint-rebuilt-080.jpg` at **71.9 ppi**. Fabio asked (27 Nov) for *El Tinterillo* to fill the card like *Counter Attack*; the approved result only exists at 768 × 432 (598 px wide after removing the film border), so it prints soft at this size by design. Everything else is 159.9 ppi or more.
+**Below 150 ppi:** only the *El Tinterillo* pair, at 72 ppi. Fabio asked on 27 Nov for it to fill its card like *Counter Attack*; the approved result exists only at 768 × 432. At 4 in wide it would reach 150 ppi.
 
-## Open questions for Fabio before printing
+For the FedEx copy, `fdo-*`, `pp-*` and the graph are still the q64–72 files made on 27 Nov to fit the old size limit. Re-export them from the masters before printing.
 
-1. *El Tinterillo*: year, director or credit line for the footer.
+## Open questions for Fabio
 
-Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the three handout QR links (repository, downloads, FIAT/IFTA talk page) are final.
+1. Is the new structure right: six examples, one step-by-step strip, one graph?
+2. *Candy Candy* and *The General* are new on the poster. Both are on the public site. Are they cleared for AMIA, including AMIA's online posting?
+3. The "masking" line was dropped to save words. Bring it back?
+4. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
+5. The handout still follows the four-case layout. Restructure it to match?
 
-## ComfyUI graph screenshots (27 Nov 2026)
-
-The lower section shows two published graphs, unedited, as ComfyUI draws them: `docs/downloads/colour-recovery-single-frame/graphs/colour-recovery-single-frame-fp8mixed.json` (case 01) and `docs/downloads/upscaling-stairs/graphs/stairs_w1_h3_ref2va_ui.json` (case 04). There is no published *Poison Pen* graph, so none is shown for case 02.
-
-How they were captured: a throwaway CPU-only ComfyUI 0.46.0 (commit `c450ed2`) in `~/agent-work/amia-comfy-render`, bound to 127.0.0.1:8199, opened each graph in Chromium at 2× scale. No models were loaded and nothing was run. Empty placeholder files with the exact model names, plus the kits' own inputs (`source.png`, `chart.png`, `control.png`, `w1_reference_*.png`, and `w1_source.mp4` from the `examples-2026-10` release), stopped ComfyUI from flagging missing files. Menus, the minimap and dialogs were hidden with CSS; the graph was fitted to the view, then cropped to its content. The numbered badges are HTML overlays, placed from ComfyUI's own group and node coordinates. Scripts: scratchpad `shoot2.py` and `labels.json` (not committed).
-
-To keep `poster.pdf` under the repo's 1 MiB guard, graph and *Poison Pen* JPEGs are at q64–72 and `fdo-source-1944.jpg` at q66. For a FedEx print copy, rebuild outside Git from higher-quality exports.
+Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the handout's QR links are final.

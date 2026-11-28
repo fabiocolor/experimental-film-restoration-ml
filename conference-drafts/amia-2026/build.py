@@ -7,15 +7,19 @@ python build.py --chromium /usr/bin/chromium
 from __future__ import annotations
 import argparse
 import hashlib
+import io
 import json
 import shutil
 from pathlib import Path
 import pymupdf as fitz
 import qrcode
 import qrcode.image.svg
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
+REVIEW_PPI = 140      # review copy only; poster-print.pdf keeps the stills as exported
+REVIEW_QUALITY = 72
 
 
 def main():
@@ -69,6 +73,8 @@ def main():
                 scrollHeight: page.scrollHeight,
                 outside,
                 minTextPt: Math.min(...text.map(e => parseFloat(getComputedStyle(e).fontSize) * .75)),
+                words: (page.innerText.match(/[\\p{L}\\p{N}][\\p{L}\\p{N}’'.×%-]*/gu) || []).length,
+                imageAreaShare: Math.round(images.reduce((a, i) => a + i.renderedInches[0] * i.renderedInches[1], 0) / (r.width * r.height / 9216) * 1000) / 10,
                 images
               };
             }''')
@@ -78,6 +84,30 @@ def main():
                 raise RuntimeError(f'{stem}: overflow or missing image; see validation.json')
             page.pdf(path=str(HERE / f'{stem}.pdf'), prefer_css_page_size=True, print_background=True, display_header_footer=False, scale=1)
             page.close()
+            if stem == 'poster':
+                # poster-print.pdf keeps the stills as exported (not committed: over the repo's 1 MiB guard).
+                # poster.pdf is the review copy: same page, stills resampled to 140 ppi so it stays under 1 MiB.
+                shutil.move(HERE / 'poster.pdf', HERE / 'poster-print.pdf')
+                review = fitz.open(HERE / 'poster-print.pdf')
+                for item in review[0].get_images(full=True):
+                    xref = item[0]
+                    rects = review[0].get_image_rects(xref)
+                    if not rects:
+                        continue
+                    image = Image.open(io.BytesIO(review.extract_image(xref)['image']))
+                    target = round(max(r.width for r in rects) / 72 * REVIEW_PPI)
+                    if image.width > target:
+                        image = image.resize((target, round(image.height * target / image.width)), Image.LANCZOS)
+                    out = io.BytesIO()
+                    image.convert('L' if image.mode == 'L' else 'RGB').save(out, 'JPEG', quality=REVIEW_QUALITY, optimize=True)
+                    review.update_stream(xref, out.getvalue(), new=True, compress=False)
+                    review.xref_set_key(xref, 'Width', str(image.width))
+                    review.xref_set_key(xref, 'Height', str(image.height))
+                    review.xref_set_key(xref, 'Filter', '/DCTDecode')
+                    review.xref_set_key(xref, 'DecodeParms', 'null')
+                review.save(HERE / 'poster.pdf', garbage=4, deflate=True)
+                review.close()
+                layout['print_pdf_bytes'] = (HERE / 'poster-print.pdf').stat().st_size
             doc = fitz.open(HERE / f'{stem}.pdf')
             assert len(doc) == 1, f'{stem}: expected one page, got {len(doc)}'
             dims = [round(doc[0].rect.width, 3), round(doc[0].rect.height, 3)]
@@ -101,6 +131,9 @@ def main():
             'pdf_pages': v['pdf_pages'],
             'pdf_bytes': v['pdf_bytes'],
             'minTextPt': round(v['minTextPt'], 2),
+            'words': v['words'],
+            'imageAreaSharePct': v['imageAreaShare'],
+            'print_pdf_bytes': v.get('print_pdf_bytes'),
             'minEffectivePpi': min(ppis) if ppis else None,
             'outside': len(v['outside']),
         }

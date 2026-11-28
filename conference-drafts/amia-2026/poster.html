@@ -17,576 +17,147 @@
   --muted: #4E5863;
   --slate: #234B6E;
   --crimson: #C93B2B;
-  --crimson-tint: #F8EAE7;
   --rule: #CBD2D9;
 }
-
 @page { size: 36in 36in; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: var(--paper); }
 body {
-  width: 36in;
-  height: 36in;
-  color: var(--ink);
-  font-family: "Inter", sans-serif;
-  font-weight: 400;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
-  font-kerning: normal;
-  text-rendering: geometricPrecision;
-  overflow: hidden;
+  width: 36in; height: 36in; color: var(--ink);
+  font-family: "Inter", sans-serif; font-weight: 400;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  font-kerning: normal; text-rendering: geometricPrecision; overflow: hidden;
 }
 b, strong { font-weight: 600; }
-em { font-style: italic; }
-
 .poster {
-  width: 36in;
-  height: 36in;
-  padding: 0.84in 0.88in 0.68in;
-  display: flex;
-  flex-direction: column;
-  gap: 0.36in;
+  width: 36in; height: 36in; padding: 0.72in 0.88in 0.56in;
+  display: flex; flex-direction: column; justify-content: space-between;
   background: var(--paper);
 }
 
-/* ---------- Top utility strip ---------- */
+/* ---------- Top strip and masthead ---------- */
 .meta-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 0.14in;
-  border-bottom: 2.5pt solid var(--ink);
-  font-size: 20pt;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-weight: 600;
-  color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+  padding-bottom: 0.14in; border-bottom: 2.5pt solid var(--ink);
+  font-size: 21pt; font-weight: 600; color: var(--muted);
 }
-.meta-bar b { color: var(--slate); font-weight: 600; }
-
-/* ---------- Asymmetric Editorial Masthead ---------- */
-.masthead {
-  display: grid;
-  grid-template-columns: 1fr 11.4in;
-  gap: 0.65in;
-  align-items: stretch;
-}
+.meta-bar b { color: var(--slate); }
+.masthead { display: grid; grid-template-columns: 1fr 11.0in; gap: 0.62in; align-items: stretch; }
 h1 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 76pt;
-  line-height: 1.03;
-  letter-spacing: -0.025em;
-  color: var(--ink);
+  font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 78pt;
+  line-height: 1.03; letter-spacing: -0.025em;
 }
-.byline {
-  font-size: 25pt;
-  line-height: 1.3;
-  color: var(--muted);
-  margin-top: 0.16in;
+.byline { font-size: 26pt; line-height: 1.3; color: var(--muted); margin-top: 0.18in; }
+.byline b { font-family: "Montserrat", sans-serif; font-weight: 700; color: var(--ink); }
+.lede { font-size: 25pt; line-height: 1.32; margin-top: 0.16in; max-width: 21.8in; }
+.rule-card {
+  background: var(--ink); color: #fff; border-left: 0.18in solid var(--crimson);
+  padding: 0.30in 0.36in; display: flex; flex-direction: column; justify-content: center;
 }
-.byline b {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  color: var(--ink);
-}
-.lede {
-  font-size: 22pt;
-  line-height: 1.32;
-  color: var(--ink);
-  margin-top: 0.14in;
-  max-width: 21.6in;
-}
+.rule-card .k { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 21pt; color: #F4907F; margin-bottom: 0.10in; }
+.rule-card .q { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 33pt; line-height: 1.18; }
+.rule-card .s { font-size: 22pt; line-height: 1.30; color: #D5DDE5; margin-top: 0.14in; }
 
-.manifesto {
-  background: var(--ink);
-  color: #ffffff;
-  border-left: 0.18in solid var(--crimson);
-  padding: 0.28in 0.34in;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+/* ---------- Section heads ---------- */
+.sec-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  border-top: 2.5pt solid var(--ink); padding-top: 0.15in;
 }
-.manifesto-kicker {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 18.5pt;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #F07C6E;
-  margin-bottom: 0.10in;
-}
-.manifesto-quote {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 31pt;
-  line-height: 1.18;
-  color: #ffffff;
-}
-.manifesto-sub {
-  font-size: 20.5pt;
-  line-height: 1.30;
-  color: #CFD8E0;
-  margin-top: 0.14in;
-}
+.sec-head h2 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 32pt; line-height: 1.1; }
+.sec-head .aside { font-size: 21pt; color: var(--muted); }
+.legend { display: flex; align-items: center; gap: 0.42in; font-size: 22pt; font-weight: 600; }
+.legend span { display: inline-flex; align-items: center; gap: 0.10in; }
+.dot { width: 0.24in; height: 0.24in; border-radius: 50%; background: var(--slate); }
+.dot.ai { background: var(--crimson); }
 
-/* ---------- Semantic key bar ---------- */
-.key-strip {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1pt solid var(--rule);
-  border-bottom: 1pt solid var(--rule);
-  padding: 0.11in 0;
-  font-size: 20.5pt;
-}
-.key-strip-title {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 21pt;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-.legend {
-  display: flex;
-  align-items: center;
-  gap: 0.42in;
-  font-weight: 600;
-}
-.legend-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.10in;
-}
-.swatch {
-  display: inline-block;
-  width: 0.22in;
-  height: 0.22in;
-  border-radius: 50%;
-}
-.swatch.film { background: var(--slate); }
-.swatch.ai { background: var(--crimson); }
-
-/* ---------- 2x2 Museum Gallery Grid ---------- */
-.gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 0.62in;
-  row-gap: 0.36in;
-}
-.card {
-  display: flex;
-  flex-direction: column;
-}
+/* ---------- Gallery: three rows of two ---------- */
+.gallery { display: flex; flex-direction: column; gap: 0.30in; }
+.row { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.62in; }
+.card { display: flex; flex-direction: column; min-width: 0; }
 .card-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.20in;
-  border-top: 3pt solid var(--slate);
-  padding-top: 0.12in;
-  margin-bottom: 0.12in;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 0.2in;
+  border-top: 3pt solid var(--slate); padding-top: 0.10in; margin-bottom: 0.08in;
 }
-.card.rebuild .card-head { border-top-color: var(--crimson); }
-.card-title-group {
-  display: flex;
-  align-items: baseline;
-  gap: 0.14in;
-}
-.num {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 28pt;
-  color: var(--slate);
-  line-height: 1;
-}
-.card.rebuild .num { color: var(--crimson); }
-.card h2 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 26pt;
-  line-height: 1.12;
-  color: var(--ink);
-}
-.film-tag {
-  font-size: 20pt;
-  color: var(--muted);
-  white-space: nowrap;
-}
+.card-head .t { display: flex; align-items: baseline; gap: 0.13in; }
+.num { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 27pt; color: var(--slate); }
+.card h3 { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 27pt; line-height: 1.12; }
+.film-tag { font-size: 20pt; color: var(--muted); white-space: nowrap; }
 .film-tag em { color: var(--ink); font-weight: 600; }
-
-/* 2-up big frames (Row 1) */
-.pair-big {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.18in;
-}
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.20in; }
+.pair.fix { grid-template-columns: 5.6in 5.6in; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.16in; }
+.sixup { display: grid; grid-template-columns: auto auto auto; gap: 0.20in 0.15in; align-items: end; }
+.sixup img { height: 2.02in; width: auto; }
 figure { min-width: 0; }
-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  background: #111;
-}
-.img-film { box-shadow: inset 0 0 0 1pt var(--ink), 0 4pt 0 0 var(--slate); }
-.img-ai { box-shadow: 0 4pt 0 0 var(--crimson); }
-.img-mask { box-shadow: 0 0 0 3.5pt var(--crimson); }
-figcaption {
-  font-size: 19.5pt;
-  line-height: 1.18;
-  margin-bottom: 0.07in;
-  color: var(--muted);
-  font-weight: 600;
-}
-figcaption.ai-cap { color: var(--crimson); }
-figcaption.film-cap { color: var(--slate); }
-
-/* Ledger below each showcase */
+figure img { display: block; width: 100%; height: auto; background: #111; }
+.film-img { box-shadow: 0 4pt 0 0 var(--slate); }
+.ai-img { box-shadow: 0 4pt 0 0 var(--crimson); }
+.mask-img { box-shadow: 0 0 0 3.5pt var(--crimson); }
+figcaption { font-size: 20pt; line-height: 1.18; margin-bottom: 0.07in; font-weight: 600; white-space: nowrap; }
+figcaption.f { color: var(--slate); }
+figcaption.a { color: var(--crimson); }
+.extra { margin-top: 0.18in; font-size: 20.5pt; font-weight: 600; color: var(--muted); }
+.share { display: flex; height: 0.32in; }
+.share .f { width: 60.5%; background: var(--slate); }
+.share .a { width: 39.5%; background: var(--crimson); }
+.tl { display: flex; gap: 1.5pt; height: 0.32in; }
+.tl span { flex: 1; background: var(--slate); }
+.tl span.gap { background: var(--crimson); }
+.tl-labels { display: flex; justify-content: space-between; margin-top: 0.05in; }
+.tl-labels .g { color: var(--crimson); }
+.tl-labels .s { color: var(--slate); }
 .ledger {
-  margin-top: 0.16in;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.24in;
-  background: var(--tint);
-  padding: 0.13in 0.18in;
-  font-size: 19.5pt;
-  line-height: 1.26;
+  margin-top: 0.16in; display: grid; grid-template-columns: 1fr 1fr; gap: 0.24in;
+  background: var(--tint); padding: 0.12in 0.18in; font-size: 21pt; line-height: 1.24;
 }
-.ledger-col { padding-left: 0.14in; border-left: 3pt solid var(--slate); }
-.ledger-col.ai { border-left-color: var(--crimson); }
-.ledger-col b {
-  display: block;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 18pt;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--slate);
-  margin-bottom: 0.03in;
-}
-.ledger-col.ai b { color: var(--crimson); }
+.ledger div { padding-left: 0.14in; border-left: 3pt solid var(--slate); }
+.ledger div.ai { border-left-color: var(--crimson); }
+.ledger b { display: block; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 20pt; color: var(--slate); margin-bottom: 0.02in; }
+.ledger .ai b { color: var(--crimson); }
+.ledger div.note { border-left-color: var(--ink); }
+.ledger .note b { color: var(--ink); }
+.side { display: grid; grid-template-columns: auto 1fr; gap: 0.30in; align-items: stretch; }
+.side .ledger { margin-top: 0.40in; grid-template-columns: 1fr; align-content: center; gap: 0.30in; padding: 0.2in 0.22in; }
 
-/* Card 02: missing-frame process strip and shot timeline */
-.pp-steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.15in;
+/* ---------- Lower band: how it's done + closing ---------- */
+.lower { display: grid; grid-template-columns: 1fr 10.5in; gap: 0.62in; align-items: stretch; }
+.lower h2 { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 32pt; line-height: 1.1; margin-bottom: 0.16in; }
+.lower h2 span { font-family: "Inter", sans-serif; font-weight: 400; font-size: 21pt; color: var(--muted); margin-left: 0.14in; }
+.how { display: grid; grid-template-columns: repeat(4, 4.08in) 1fr; gap: 0.30in; align-items: start; }
+.step .cap { display: flex; align-items: center; gap: 0.10in; font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 21pt; margin-bottom: 0.09in; white-space: nowrap; }
+.n {
+  font-style: normal; display: inline-grid; place-items: center; flex: none;
+  width: 0.38in; height: 0.38in; border-radius: 50%; background: var(--crimson); color: #fff;
+  font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 19pt;
 }
-.timeline { margin-top: 0.20in; }
-.card.pp .ledger { margin-top: auto; }
-.card.pp .timeline { margin-bottom: 0.16in; }
-.tl-cells { display: flex; gap: 1.5pt; height: 0.34in; }
-.tl-cells span { flex: 1; background: var(--slate); }
-.tl-cells span.gap { background: var(--crimson); }
-.tl-labels {
-  display: flex; justify-content: space-between;
-  font-size: 19pt; font-weight: 600; color: var(--muted); margin-top: 0.06in;
-}
-.tl-labels .tl-gap { color: var(--crimson); }
-.tl-sound {
-  margin-top: 0.06in; padding-top: 0.06in; border-top: 2.5pt dashed var(--muted);
-  font-size: 19pt; color: var(--muted);
-}
+.step p { font-size: 20pt; line-height: 1.25; margin-top: 0.11in; }
+.step .frame { position: relative; }
+.step .inset { position: absolute; right: 0.10in; bottom: 0.10in; width: 1.45in; box-shadow: 0 0 0 3pt #fff; }
+.graph .frame { box-shadow: 0 0 0 1pt var(--ink); }
+.graph .chip { position: absolute; transform: translate(-50%, -50%); display: flex; gap: 0.04in; }
+.graph .chip .n { box-shadow: 0 0 0 2.5pt #fff; width: 0.34in; height: 0.34in; font-size: 18pt; }
+.shot { margin-top: 0.16in; border-left: 3.5pt solid var(--slate); padding-left: 0.18in; font-size: 21pt; line-height: 1.27; }
+.closing { display: grid; grid-template-columns: 1fr 2.56in; column-gap: 0.34in; row-gap: 0.18in; align-content: start; }
+.closing .sec-head, .closing .links { grid-column: 1 / -1; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.2in; margin-bottom: 0.2in; }
+.stats div { font-size: 20pt; line-height: 1.2; color: var(--muted); }
+.stats b { display: block; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 52pt; line-height: 1; color: var(--slate); }
+.open { list-style: none; font-size: 21pt; line-height: 1.26; }
+.open li { padding-left: 0.18in; border-left: 3pt solid var(--slate); margin-bottom: 0.09in; }
+.open li:last-child { margin-bottom: 0; }
+.open-h { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 23pt; margin-bottom: 0.10in; }
+.qr-frame { background: #fff; padding: 0.10in; border: 1.5pt solid var(--ink); align-self: start; }
+.qr-frame img { width: 2.33in; height: 2.33in; display: block; }
+.links { background: var(--warm-card); padding: 0.13in 0.2in; font-size: 20.5pt; line-height: 1.3; }
+.links b { font-family: "Montserrat", sans-serif; font-weight: 700; }
+.links .url { color: var(--slate); font-weight: 600; }
 
-/* Quadrant 03: Healing 3-panel + Missing-frame gap row */
-.fdo-top {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.15in;
-}
-.fdo-row2 { margin-top: 0.16in; }
-.fdo-bottom {
-  margin-top: 0.16in;
-  display: grid;
-  grid-template-columns: 8.20in 1fr;
-  gap: 0.24in;
-  align-items: stretch;
-}
-.fdo-gap-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.14in;
-}
-.fdo-note {
-  background: var(--tint);
-  border-left: 3.5pt solid var(--slate);
-  padding: 0.18in 0.22in;
-  font-size: 20pt;
-  line-height: 1.32;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.fdo-note p { margin: 0; }
-.fdo-note b {
-  display: block;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 19.5pt;
-  color: var(--slate);
-  margin-bottom: 0.05in;
-}
-.fdo-note .ai-text { color: var(--crimson); font-weight: 600; }
-
-/* Quadrant 04: Full reconstruction 2-up (kept <= 6 in wide for >160 ppi) + editorial callout */
-.card .ledger + .ledger { margin-top: 0; }
-.wong-layout {
-  display: grid;
-  grid-template-columns: 8.0in 1fr;
-  gap: 0.24in;
-  align-items: stretch;
-}
-.wong-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.16in;
-  row-gap: 0.22in;
-}
-.wong-side {
-  background: var(--crimson-tint);
-  border-left: 3.5pt solid var(--crimson);
-  padding: 0.18in 0.20in;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.14in;
-  font-size: 20pt;
-  line-height: 1.30;
-}
-.wong-side h3 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 21pt;
-  color: var(--crimson);
-  line-height: 1.16;
-}
-.wong-bottom {
-  margin-top: 0.24in;
-  display: flex;
-  flex-direction: column;
-  gap: 0.18in;
-  flex: 1;
-}
-.wong-note {
-  background: var(--warm-card);
-  border-left: 3.5pt solid var(--ink);
-  padding: 0.18in 0.22in;
-  font-size: 20pt;
-  line-height: 1.32;
-  color: var(--ink);
-  margin-top: auto;
-}
-.wong-note b { color: var(--ink); }
-
-/* ---------- Bottom Architecture: 3-Column Editorial Section ---------- */
-.lower-grid {
-  margin-top: auto;
-  border-top: 2.5pt solid var(--ink);
-  padding-top: 0.36in;
-  display: grid;
-  grid-template-columns: 1fr 10.4in;
-  gap: 0.52in;
-  align-items: start;
-}
-.col-kicker {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 19pt;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--slate);
-  margin-bottom: 0.06in;
-}
-.lower-col h2 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 31pt;
-  line-height: 1.10;
-  margin-bottom: 0.18in;
-  color: var(--ink);
-}
-.lower-col.mid {
-  border-left: 1pt solid var(--rule);
-  border-right: 1pt solid var(--rule);
-  padding: 0 0.44in;
-}
-
-/* Column 1: Vertical 4-step pipeline */
-.steps {
-  display: flex;
-  flex-direction: column;
-  gap: 0.22in;
-}
-.step-row {
-  display: grid;
-  grid-template-columns: 0.62in 1fr;
-  gap: 0.14in;
-  align-items: start;
-  padding: 0.16in 0.18in;
-  background: var(--warm-card);
-  border-left: 3.5pt solid var(--slate);
-}
-.step-row.focus {
-  background: var(--crimson-tint);
-  border-left-color: var(--crimson);
-}
-.step-num {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 22pt;
-  color: var(--slate);
-  line-height: 1.1;
-}
-.step-row.focus .step-num { color: var(--crimson); }
-.step-row h3 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 21.5pt;
-  line-height: 1.15;
-  margin-bottom: 0.04in;
-}
-.step-row p {
-  font-size: 20pt;
-  line-height: 1.26;
-  color: var(--ink);
-}
-.spec-pill {
-  margin-top: 0.22in;
-  padding: 0.16in 0.20in;
-  background: var(--tint);
-  font-size: 20pt;
-  line-height: 1.30;
-  color: var(--ink);
-}
-.spec-pill b { color: var(--slate); }
-
-/* Column 2: Where this is going next */
-.roadmap {
-  display: flex;
-  flex-direction: column;
-  gap: 0.26in;
-}
-.road-item {
-  padding-left: 0.20in;
-  border-left: 3pt solid var(--slate);
-}
-.road-item.app {
-  border-left-color: var(--crimson);
-}
-.road-item h3 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 22pt;
-  line-height: 1.16;
-  margin-bottom: 0.05in;
-  color: var(--ink);
-}
-.road-item h3 span {
-  font-family: "Inter", sans-serif;
-  font-size: 18pt;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--crimson);
-  margin-left: 0.08in;
-}
-.road-item p {
-  font-size: 20pt;
-  line-height: 1.28;
-  color: var(--ink);
-}
-
-/* Column 3: Distinction card + QR */
-.distinction {
-  background: var(--ink);
-  color: #ffffff;
-  border-top: 5pt solid var(--crimson);
-  padding: 0.36in 0.34in;
-}
-.distinction h3 {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 800;
-  font-size: 28pt;
-  line-height: 1.16;
-  margin-bottom: 0.16in;
-}
-.distinction p {
-  font-size: 20.5pt;
-  line-height: 1.34;
-  color: #D5DDE5;
-}
-.distinction p + p { margin-top: 0.16in; }
-
-.qr-block {
-  margin-top: 0.38in;
-  display: grid;
-  grid-template-columns: 2.75in 1fr;
-  gap: 0.24in;
-  align-items: center;
-}
-.qr-frame {
-  background: #ffffff;
-  padding: 0.11in;
-  border: 1.5pt solid var(--ink);
-}
-.qr-frame img {
-  width: 2.50in;
-  height: 2.50in;
-  display: block;
-}
-.qr-copy {
-  font-size: 20pt;
-  line-height: 1.30;
-  color: var(--ink);
-}
-.qr-copy b {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 700;
-  font-size: 22pt;
-  display: block;
-  margin-bottom: 0.06in;
-}
-.qr-copy .url { color: var(--slate); font-weight: 600; overflow-wrap: anywhere; }
-.qr-copy .contact { display: block; margin-top: 0.10in; color: var(--muted); }
-.qr-copy .contact strong { color: var(--ink); }
-
-/* Lower section: published graphs */
-.graphs { display: grid; grid-template-columns: 7.9in 11.96in; gap: 0.24in; align-items: end; }
-.graphs figcaption { font-size: 19pt; line-height: 1.22; color: var(--ink); font-weight: 400; margin-bottom: 0.08in; }
-.graphs figcaption b { color: var(--slate); }
-.graph-shot { width: 100%; height: auto; display: block; box-shadow: 0 0 0 1pt var(--ink); background: #121212; }
-.graph-wrap { position: relative; }
-.chip { position: absolute; transform: translate(-50%, -50%); }
-.chip i, .graphs figcaption i {
-  font-style: normal; display: inline-grid; place-items: center;
-  width: 0.36in; height: 0.36in; border-radius: 50%;
-  background: var(--crimson); color: #fff; font-weight: 700;
-  font-family: "Montserrat", sans-serif; font-size: 18pt;
-  box-shadow: 0 0 0 2.5pt #fff;
-}
-.graphs figcaption i { width: 0.3in; height: 0.3in; box-shadow: none; margin: 0 0.04in 0 0.10in; vertical-align: 0.02in; }
-.graphs figcaption .step { white-space: nowrap; margin-right: 0.12in; }
-.graphs figcaption i { margin-left: 0 !important; }
-.lower-col.side { display: flex; flex-direction: column; gap: 0.22in; }
-.next-k { margin-bottom: -0.10in; }
-.next-list { list-style: none; font-size: 20pt; line-height: 1.26; }
-.next-list li { padding-left: 0.18in; border-left: 3pt solid var(--slate); margin-bottom: 0.08in; }
-.next-list li:first-child { border-left-color: var(--crimson); }
-.lower-col.side .qr-block { margin-top: 0; }
-
-/* ---------- Quiet Footer ---------- */
 .footer {
-  border-top: 1pt solid var(--rule);
-  padding-top: 0.12in;
-  font-size: 18.5pt;
-  line-height: 1.28;
-  color: var(--muted);
-  display: flex;
-  justify-content: space-between;
-  gap: 0.4in;
+  border-top: 1pt solid var(--rule); padding-top: 0.11in; font-size: 18.5pt; line-height: 1.28;
+  color: var(--muted); display: flex; justify-content: space-between; gap: 0.5in;
 }
 .footer b { color: var(--ink); }
+.footer span:last-child { flex: none; max-width: 9.2in; text-align: right; }
 </style>
 </head>
 <body>
@@ -594,237 +165,146 @@ figcaption.film-cap { color: var(--slate); }
 
   <div class="meta-bar">
     <span><b>AMIA 2026 Annual Conference</b> · Pittsburgh · Poster Session II</span>
-    <span>Fri 4 Dec · 12:00–2:00 PM · Omni William Penn</span>
+    <span>Fri 4 Dec · 12:00–2:00 pm · Omni William Penn</span>
   </div>
 
   <header class="masthead">
     <div>
       <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
-      <p class="lede">For many films, the only copy left is a faded or damaged print. Open AI models can now work on that scan on one local machine, with the same steps for every film and a record of which pixels were generated.</p>
+      <p class="lede">For many films, the only copy left is a faded or damaged print. This poster brings together a year of tests with open AI models on such scans: seven lines of research, run on one local machine.</p>
     </div>
-    <div class="manifesto">
-      <div class="manifesto-kicker">The rule</div>
-      <div class="manifesto-quote">Whatever survives in the film is evidence. The models only fill what is lost.</div>
-      <div class="manifesto-sub">How much of the picture survives decides what the model is allowed to do.</div>
+    <div class="rule-card">
+      <div class="k">The rule</div>
+      <div class="q">Whatever survives in the film is evidence. The models only fill what is lost.</div>
+      <div class="s">Every result records which pixels came from the film and which were generated.</div>
     </div>
   </header>
 
-  <div class="key-strip">
-    <span class="key-strip-title">Four cases, from faded color to lost picture</span>
-    <div class="legend">
-      <span class="legend-item"><span class="swatch film"></span>From the film</span>
-      <span class="legend-item"><span class="swatch ai"></span>Generated by the model</span>
-    </div>
-  </div>
-
   <section class="gallery">
+    <div class="sec-head">
+      <h2>A year of research, in six examples</h2>
+      <div class="legend"><span><i class="dot"></i>From the film</span><span><i class="dot ai"></i>Generated by the model</span></div>
+    </div>
 
-    <article class="card">
-      <div class="card-head">
-        <div class="card-title-group">
-          <span class="num">01</span>
-          <h2>Faded Color</h2>
+    <div class="row">
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">01</span><h3>Faded color</h3></div><span class="film-tag"><em>Counter Attack</em> (1976) · 35mm</span></div>
+        <div class="pair">
+          <figure><figcaption class="f">Faded scan</figcaption><img class="film-img" src="assets/counter-source-074.jpg" alt="Magenta-faded 35mm scan of a crowd in Counter Attack, frame 74"></figure>
+          <figure><figcaption class="a">New color on the scan’s brightness</figcaption><img class="ai-img" src="assets/counter-result-074.jpg" alt="The same frame with recovered color on the scan’s own brightness"></figure>
         </div>
-        <span class="film-tag"><em>Counter Attack</em> (1976) · 35mm</span>
-      </div>
-      <div class="pair-big">
-        <figure>
-          <figcaption class="film-cap">Faded scan · frame 74</figcaption>
-          <img class="img-film" src="assets/counter-source-074.jpg" alt="Magenta-faded 35mm scan of crowd pan in Counter Attack, frame 74">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">New color on the scan’s brightness</figcaption>
-          <img class="img-ai" src="assets/counter-result-074.jpg" alt="Restored color merged onto original scan brightness, frame 74">
-        </figure>
-      </div>
-      <div class="ledger">
-        <div class="ledger-col">
-          <b>From the film</b>
-          Brightness, grain, detail and the full scan resolution.
+        <div class="ledger">
+          <div><b>From the film</b>Brightness, grain and detail, at full scan size.</div>
+          <div class="ai"><b>Generated</b>Only the color. Without a reference, it is an interpretation.</div>
         </div>
-        <div class="ledger-col ai">
-          <b>Generated</b>
-          Only the color. Without a reference, it is an interpretation.
+      </article>
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">02</span><h3>A picture beyond repair</h3></div><span class="film-tag"><em>El Tinterillo</em> · 16mm</span></div>
+        <div class="pair">
+          <figure><figcaption class="f">Damaged 16mm print</figcaption><img class="film-img" src="assets/tint-source-080.jpg" alt="Washed-out, heavily damaged 16mm frame of two men walking past a wall, El Tinterillo"></figure>
+          <figure><figcaption class="a">Rebuilt · whole 624-frame shot</figcaption><img class="ai-img" src="assets/tint-rebuilt-080.jpg" alt="The same frame of the El Tinterillo stairs shot, rebuilt"></figure>
         </div>
-      </div>
-    </article>
+        <div class="ledger">
+          <div><b>From the film</b>Framing and movement, from the print and a soft telecine.</div>
+          <div class="ai"><b>Generated</b>The whole picture. Look references from ChatGPT Images; video made locally.</div>
+        </div>
+      </article>
+    </div>
 
-    <article class="card pp">
-      <div class="card-head">
-        <div class="card-title-group">
-          <span class="num">02</span>
-          <h2>Missing Frames</h2>
+    <div class="row">
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">03</span><h3>Nitrate damage</h3></div><span class="film-tag"><em>Fatty’s Day Off</em> (1913) · nitrate</span></div>
+        <div class="trio">
+          <figure><figcaption class="f">Damaged scan</figcaption><img class="film-img" src="assets/fdo-source-1962.jpg" alt="Nitrate decay wiping out both heads and the frame edges, frame 1962"></figure>
+          <figure><figcaption class="a">Repaired</figcaption><img class="ai-img" src="assets/fdo-healed-1962.jpg" alt="Frame 1962 repaired"></figure>
+          <figure><figcaption class="a">Repaired area, in red</figcaption><img class="mask-img" src="assets/fdo-mask-1962.jpg" alt="Overlay marking the 39.5 percent repaired area in red"></figure>
         </div>
-        <span class="film-tag"><em>Poison Pen</em> (1939) · Camera negative</span>
-      </div>
-      <div class="pp-steps">
-        <figure>
-          <figcaption class="film-cap">1 · Restored master: frozen</figcaption>
-          <img class="img-film" src="assets/pp-held-031.jpg" alt="Poison Pen restored master at frame 31 of the gap: an earlier frame repeated">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">2 · Movement tracked across the gap</figcaption>
-          <img class="img-ai" src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap, as given to the model for frame 31">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">3 · Rebuilt from that movement</figcaption>
-          <img class="img-ai" src="assets/pp-rebuilt-031.jpg" alt="Poison Pen frame 31 rebuilt inside the gap, following the tracked movement">
-        </figure>
-      </div>
-      <div class="timeline" aria-label="63-frame shot with frames 24 to 38 missing">
-        <div class="tl-cells"><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span><span class="film"></span></div>
-        <div class="tl-labels"><span>Frame 0</span><span class="tl-gap">Frames 24–38 · 15 missing, rebuilt</span><span>62</span></div>
-        <div class="tl-sound">The sound runs through the gap, so it can’t be cut</div>
-      </div>
-      <div class="ledger">
-        <div class="ledger-col">
-          <b>From the film</b>
-          Every other frame, and the sound.
+        <div class="extra"><div class="share" role="img" aria-label="60.5 percent of the frame from the film, 39.5 percent generated"><div class="f"></div><div class="a"></div></div><div class="tl-labels"><span class="s">60.5% from the film, exactly as scanned</span><span class="g">39.5% generated, from the frames around it</span></div></div>
+      </article>
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">04</span><h3>Missing frames</h3></div><span class="film-tag"><em>Poison Pen</em> (1939) · camera negative</span></div>
+        <div class="trio">
+          <figure><figcaption class="f">Restored master: frozen</figcaption><img class="film-img" src="assets/pp-held-031.jpg" alt="Poison Pen restored master inside the gap: an earlier frame repeated"></figure>
+          <figure><figcaption class="a">Movement tracked across the gap</figcaption><img class="ai-img" src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap, as given to the model"></figure>
+          <figure><figcaption class="a">Rebuilt from that movement</figcaption><img class="ai-img" src="assets/pp-rebuilt-031.jpg" alt="Poison Pen frame rebuilt inside the gap, following the tracked movement"></figure>
         </div>
-        <div class="ledger-col ai">
-          <b>Generated</b>
-          Only the 15 missing frames.
+        <div class="extra" aria-label="63-frame shot with frames 24 to 38 missing">
+          <div class="tl"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span class="gap"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="tl-labels"><span class="s">48 frames from the film</span><span class="g">15 missing frames, generated</span><span>The sound runs through the gap</span></div>
         </div>
-      </div>
-    </article>
+      </article>
+    </div>
 
-    <article class="card">
-      <div class="card-head">
-        <div class="card-title-group">
-          <span class="num">03</span>
-          <h2>Nitrate Damage</h2>
+    <div class="row">
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">05</span><h3>Black-and-white to color</h3></div><span class="film-tag"><em>The General</em> (1926)</span></div>
+        <div class="side">
+          <div class="pair fix">
+            <figure><figcaption class="f">Black-and-white source</figcaption><img class="film-img" src="assets/general-source.jpg" alt="Black-and-white frame from The General: a woman takes a book over a garden fence"></figure>
+            <figure><figcaption class="a">Color added</figcaption><img class="ai-img" src="assets/general-result.jpg" alt="The same frame with color added on the source brightness"></figure>
+          </div>
+          <div class="ledger">
+            <div><b>From the film</b>The brightness of every pixel, unchanged.</div>
+            <div class="ai"><b>Generated</b>All of the color. A gray value does not fix a color, so it is an interpretation.</div>
+          </div>
         </div>
-        <span class="film-tag"><em>Fatty’s Day Off</em> (1913) · Nitrate</span>
-      </div>
-      <div class="fdo-top">
-        <figure>
-          <figcaption class="film-cap">Damaged scan · frame 1962</figcaption>
-          <img class="img-film" src="assets/fdo-source-1962.jpg" alt="Nitrate bloom wiping out both heads and frame edges, frame 1962">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">Repaired · 60.5% untouched</figcaption>
-          <img class="img-ai" src="assets/fdo-healed-1962.jpg" alt="Repaired frame 1962 at full scan resolution">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">Repaired area · 39.5%</figcaption>
-          <img class="img-mask" src="assets/fdo-mask-1962.jpg" alt="Overlay marking the 39.5 percent repaired area in red">
-        </figure>
-      </div>
-      <div class="fdo-top fdo-row2">
-        <figure>
-          <figcaption class="film-cap">Frame 1944 · intact</figcaption>
-          <img class="img-film" src="assets/fdo-source-1944.jpg" alt="Intact nitrate frame 1944, just before the lost frame">
-        </figure>
-        <figure>
-          <figcaption class="film-cap">Frame 1946 · almost all lost</figcaption>
-          <img class="img-film" src="assets/fdo-source-1946.jpg" alt="Near-complete nitrate whiteout on frame 1946 during arm motion">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">1946 rebuilt from 1944 and 1949</figcaption>
-          <img class="img-ai" src="assets/fdo-rebuilt-1946.jpg" alt="Frame 1946 rebuilt from surrounding frames 1944 and 1949">
-        </figure>
-      </div>
-      <div class="ledger">
-        <div class="ledger-col">
-          <b>From the film</b>
-          Every undamaged pixel, exactly as scanned.
+      </article>
+      <article class="card">
+        <div class="card-head"><div class="t"><span class="num">06</span><h3>Faded color, with a second copy</h3></div><span class="film-tag"><em>Candy Candy</em> (1976) · 16mm</span></div>
+        <div class="side">
+          <div class="sixup">
+            <figure><figcaption class="f">Faded 16mm scan</figcaption><img class="film-img" src="assets/candy-source-0600.jpg" alt="Magenta-faded 16mm frame from the Candy Candy opening"></figure>
+            <figure><figcaption class="f">DVD, same title</figcaption><img class="film-img" src="assets/candy-reference-0600.jpg" alt="The matching frame from a PAL DVD, with its color"></figure>
+            <figure><figcaption class="a">Scan + DVD color</figcaption><img class="ai-img" src="assets/candy-result-0600.jpg" alt="The 16mm scan with color learned from the DVD"></figure>
+            <figure><img class="film-img" src="assets/candy-source-1200.jpg" alt="A second magenta-faded 16mm frame from the Candy Candy opening"></figure>
+            <figure><img class="film-img" src="assets/candy-reference-1200.jpg" alt="The matching PAL DVD frame"></figure>
+            <figure><img class="ai-img" src="assets/candy-result-1200.jpg" alt="The second 16mm frame with color learned from the DVD"></figure>
+          </div>
+          <div class="ledger">
+            <div><b>From the film</b>Brightness and detail from the scan. Color evidence from the DVD.</div>
+            <div class="ai"><b>Generated</b>The color on the scan, learned from matching frames of the two copies.</div>
+            <div class="note"><b>Where it works</b>Wherever a DVD, telecine or second print survives.</div>
+          </div>
         </div>
-        <div class="ledger-col ai">
-          <b>Generated</b>
-          Only the area in red, using the frames around it.
-        </div>
-      </div>
-    </article>
-
-    <article class="card rebuild">
-      <div class="card-head">
-        <div class="card-title-group">
-          <span class="num">04</span>
-          <h2>Rebuilding a Lost Picture</h2>
-        </div>
-        <span class="film-tag"><em>El Tinterillo</em> · 16mm</span>
-      </div>
-      <div class="pair-big">
-        <figure>
-          <figcaption class="film-cap">Damaged 16mm · frame 80</figcaption>
-          <img class="img-film" src="assets/tint-source-080.jpg" alt="Washed-out, heavily damaged 16mm frame of two men walking past a wall, El Tinterillo">
-        </figure>
-        <figure>
-          <figcaption class="ai-cap">Rebuilt · whole 624-frame shot</figcaption>
-          <img class="img-ai" src="assets/tint-rebuilt-080.jpg" alt="Rebuilt frame 80 of the El Tinterillo stairs shot">
-        </figure>
-      </div>
-      <div class="ledger">
-        <div class="ledger-col">
-          <b>From the film</b>
-          Framing and movement, from the 16mm print and a soft telecine.
-        </div>
-        <div class="ledger-col ai">
-          <b>Generated</b>
-          The whole picture. Look references from ChatGPT Images; video made locally.
-        </div>
-      </div>
-    </article>
-
+      </article>
+    </div>
   </section>
 
-  <section class="lower-grid">
-
-    <div class="lower-col">
-      <div class="col-kicker">How it’s done</div>
-      <h2>The actual ComfyUI graphs, as published</h2>
-      <div class="graphs">
-        <figure>
-          <figcaption><b>01 · Faded color, one frame</b><br><span class="step"><i>1</i> Scan, color chart, edges</span> <span class="step"><i>2</i> Qwen Image Edit</span> <span class="step"><i>3</i> 4-step sample</span> <span class="step"><i>4</i> Color onto the scan’s brightness</span></figcaption>
-          <div class="graph-wrap"><img class="graph-shot" src="assets/graph-colour-single.jpg" alt="ComfyUI graph for single-frame faded color recovery">
-            <span class="chip" style="left:8.1%;top:32.2%"><i>1</i></span>
-            <span class="chip" style="left:26.0%;top:6.8%"><i>2</i></span>
-            <span class="chip" style="left:60.5%;top:6.7%"><i>3</i></span>
-            <span class="chip" style="left:84.3%;top:9.6%"><i>4</i></span></div>
-        </figure>
-        <figure>
-          <figcaption><b>04 · <em>El Tinterillo</em>, one 10-second window</b><br><span class="step"><i>1</i> Damaged scan + telecine for movement</span> <span class="step"><i>2</i> Reference stills for look</span> <span class="step"><i>3</i> MiniMax H3, 20 steps</span> <span class="step"><i>4</i> Rebuilt window</span></figcaption>
-          <div class="graph-wrap"><img class="graph-shot" src="assets/graph-stairs.jpg" alt="ComfyUI graph for the El Tinterillo stairs reconstruction">
-            <span class="chip" style="left:21.0%;top:6.0%"><i>1</i></span>
-            <span class="chip" style="left:21.0%;top:73.4%"><i>2</i></span>
-            <span class="chip" style="left:62.9%;top:8.9%"><i>3</i></span>
-            <span class="chip" style="left:94.2%;top:8.3%"><i>4</i></span></div>
-        </figure>
+  <section class="lower">
+    <div>
+      <div class="sec-head" style="display:block"><h2 style="margin-bottom:0.16in">How it’s done: one faded frame, step by step</h2></div>
+      <div class="how">
+        <figure class="step"><div class="cap"><i class="n">1</i>The scan</div><div class="frame"><img class="film-img" src="assets/step-1-scan.jpg" alt="Faded magenta frame of Counter Attack: a crowd runs toward a building"></div><p>A faded frame of <em>Counter Attack</em>, as scanned.</p></figure>
+        <figure class="step"><div class="cap"><i class="n">2</i>Edges and a chart</div><div class="frame"><img class="film-img" src="assets/step-2-edges.jpg" alt="Outline map of the same frame"><img class="inset" src="assets/step-2-chart.jpg" alt="Softly blurred color chart"></div><p>Its own outlines hold the shapes. A blurred chart guides the color.</p></figure>
+        <figure class="step"><div class="cap"><i class="n">3</i>The model’s frame</div><div class="frame"><img class="ai-img" src="assets/step-3-model.jpg" alt="The image model’s output: the frame in color, smaller than the scan"></div><p>An open image model returns a smaller picture.</p></figure>
+        <figure class="step"><div class="cap"><i class="n">4</i>Color on the scan</div><div class="frame"><img class="ai-img" src="assets/step-4-result.jpg" alt="Final frame: the model’s color on the scan’s own brightness"></div><p>Only its color is kept, on the scan’s brightness.</p></figure>
+        <figure class="step graph"><div class="cap">The same steps as a ComfyUI graph</div><div class="frame" style="position:relative"><img src="assets/graph-colour-single.jpg" alt="ComfyUI graph for single-frame faded color recovery">
+          <span class="chip" style="left:8.1%;top:32.2%"><i class="n">1</i><i class="n">2</i></span>
+          <span class="chip" style="left:60.5%;top:6.7%"><i class="n">3</i></span>
+          <span class="chip" style="left:84.3%;top:9.6%"><i class="n">4</i></span></div><p>Published as it runs: models, prompt and seed are in the file.</p></figure>
       </div>
-      <div class="spec-pill">
-        <b>Runs today:</b> built-in ComfyUI nodes, exact models, prompts and seeds in each graph. 16–32 GB NVIDIA GPU (8 GB for stills).
-      </div>
+      <p class="shot"><b>Then the whole shot.</b> A video model carries the approved color through the shot, ten seconds at a time. A small model trained on the frames that pass review colors every frame. A restorer reviews each step.</p>
     </div>
 
-    <div class="lower-col side">
-      <div class="distinction">
-        <h3>Digital restoration was never about recovery. It was always about masking.</h3>
-        <p>Open models can fill much larger losses, so the record of what was filled matters more.</p>
+    <div class="closing">
+      <div class="sec-head" style="display:block"><h2 style="margin-bottom:0">Published openly</h2></div>
+      <div>
+        <div class="stats"><div><b>7</b>lines of research</div><div><b>19</b>examples, each with a record</div><div><b>4</b>kits to download and run</div></div>
+        <p class="open-h">Still open</p>
+        <ul class="open">
+          <li>Scratch repair is under review. Upscaling has no result yet.</li>
+          <li>Video works at about 768 × 576, ten seconds at a time. Lips still fail.</li>
+          <li>One local app for all of this is in development.</li>
+        </ul>
       </div>
-      <div class="col-kicker next-k">Next</div>
-      <ul class="next-list">
-        <li><b>Restoration Research Lab:</b> one local app for these workflows. In development.</li>
-        <li><b>Whole reels:</b> the same settings on new footage, judged on the first pass.</li>
-        <li><b>Longer repairs</b> at full resolution, and scratches.</li>
-        <li><b>Black-and-white:</b> 15 shots tested, including <em>The General</em>.</li>
-      </ul>
-      <div class="qr-block">
-        <div class="qr-frame">
-          <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
-        </div>
-        <div class="qr-copy">
-          <b>Workflows and examples</b>
-          <span class="url">fabiocolor.github.io/experimental-film-restoration-ml</span>
-          <span class="contact"><strong>Contact:</strong> info@fabiocolor.com</span>
-        </div>
-      </div>
+      <div class="qr-frame"><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows, kits and records"></a></div>
+      <p class="links"><b>Workflows, kits and records</b><br><span class="url">fabiocolor.github.io/experimental-film-restoration-ml</span> · info@fabiocolor.com</p>
     </div>
-
   </section>
 
   <footer class="footer">
-    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL; <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>El Tinterillo</em> (16mm print and telecine).</span>
+    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>El Tinterillo</em> (16mm print and telecine); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL; <em>The General</em> (1926, public domain); <em>Candy Candy</em> (1976, 16mm print and PAL DVD).</span>
     <span>Film frames belong to their rights holders. Research tests, not released restorations.</span>
   </footer>
 
