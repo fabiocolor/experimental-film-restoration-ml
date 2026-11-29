@@ -1,405 +1,592 @@
 {
-  "storage": "JIMINU result store; existing verified bytes read only. No JIMINX access. Zero cropping, grading, retouching, or new AI inference; high-resolution derivatives exported directly from approved masters (plus diagnostic #C93B2B support-mask tint on fdo-mask-1962.jpg).",
-  "assets": [
-    {
-      "asset": "assets/counter-source-074.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original faded 35mm scan (frame 74)",
-      "frame_index_zero_based": 74,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T181_COUNTERATTACK_PAN_DENSE_TEACHERS/t181_08b_original_frames/artifacts/original_f074.png",
-      "input_sha256": "13521dfdffbc1de246aeaeec7a60e31fcbb37e4f3858dee036314544e419a492",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1360,
-        1020
-      ],
-      "sha256": "aa2ee6b7aa1f13129b6b808a9fabd6b5f6dca9b246405d1ebb75ae5cd74d5853",
-      "approval": "T182 approved 2026-09-30; exact master only; 100% local",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
-    {
-      "asset": "assets/counter-result-074.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "original brightness plus inferred color across entire frame",
-      "frame_index_zero_based": 74,
-      "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
-      "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
-      "decoded_dimensions": [
-        1920,
-        1440
-      ],
-      "print_dimensions_px": [
-        1360,
-        1020
-      ],
-      "sha256": "566767cbf8a206f566cab2f0aa371ab1a5e680beec87f323fb112ab804585f3f",
-      "approval": "T182 approved 2026-09-30; exact master only; 100% local",
-      "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
-    },
-    {
-      "asset": "assets/fdo-source-1962.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "original nitrate scan (severe bloom over heads and decayed edges)",
-      "stream_frame_number": 1962,
-      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1962.png",
-      "input_sha256": "3e7d821041145c07259c232cef99a08f3db00e112af5387f5d368e9b746882fe",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        1024,
-        745
-      ],
-      "sha256": "9cab9315beafbd4c4cdb41d233f2a60d6af658058da8bc23970bf2d0dcbde957",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/fdo-healed-1962.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "selective local healing (60.5% original scan pixels bit-identical outside repair mask)",
-      "stream_frame_number": 1962,
-      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/3f3e95ec9ff24217a4f4170c88d6135c/final_1962.png",
-      "input_sha256": "8b8ab9323de2b031aa8e895a35df16ab3d474a4bbcdeffbf5cb8490aebb252da",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        1024,
-        745
-      ],
-      "sha256": "66e22ca30364d5489a59f6fdc1c1ac68bf9ce2d1121e702179d4d87cddeebc24",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/fdo-mask-1962.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "diagnostic provenance overlay showing exact repair support (39.5% generated pixels tinted crimson)",
-      "stream_frame_number": 1962,
-      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/4a8ff3f214fb4996a08bb63d95334257/support_1962.png",
-      "input_sha256": "9eeff88295aa051a85da204c1a57f798a2d70bb51742e6ccf3773aaea7e61bf2",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        1024,
-        745
-      ],
-      "sha256": "b5fa1bd4561adc58aafd00649977cc1698b4bc6aac24d2a64bcc07b04b511d22",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/tint-source-080.jpg",
-      "title": "El Tinterillo (16mm)",
-      "role": "damaged 16mm scan, frame 80",
-      "frame_index_zero_based": 80,
-      "input": "/home/fabiocolor/OBSIDIAN/Fabiocolor Obsidian/60_TALKS/Conferences/2026/FIAT 2026 Research Talk Handoff 2026-09-30/talk/media/03_upscaling_stairs/stairs_SOURCE_FG01_624f_768x432.mp4",
-      "input_sha256": "404756f6b24c2f183ad827d8d5a35c678fda8b6955bd44eaa2ec5d61b821df1e",
-      "decoded_dimensions": [
-        768,
-        432
-      ],
-      "crop_box": [
-        85,
-        0,
-        683,
-        432
-      ],
-      "print_dimensions_px": [
-        598,
-        432
-      ],
-      "sha256": "cf4a7001241a86586acd4e3b8ea6f6753a7a67fa90980cf4b1ce0f1f7ee65606",
-      "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
-      "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-      "jpeg_quality": 84
-    },
-    {
-      "asset": "assets/tint-rebuilt-080.jpg",
-      "title": "El Tinterillo (16mm)",
-      "role": "approved Q47 whole-shot reconstruction, frame 80",
-      "frame_index_zero_based": 80,
-      "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
-      "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
-      "decoded_dimensions": [
-        768,
-        432
-      ],
-      "crop_box": [
-        85,
-        0,
-        683,
-        432
-      ],
-      "print_dimensions_px": [
-        598,
-        432
-      ],
-      "sha256": "9966cb3b159a7b7b984e4e50f69cbe313f8f32e8496f03b06478705db7785ec7",
-      "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
-      "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-      "jpeg_quality": 84
-    },
-    {
-      "asset": "assets/tint-source-280.jpg",
-      "title": "El Tinterillo (16mm)",
-      "role": "damaged 16mm scan, frame 280",
-      "frame_index_zero_based": 280,
-      "input": "/home/fabiocolor/OBSIDIAN/Fabiocolor Obsidian/60_TALKS/Conferences/2026/FIAT 2026 Research Talk Handoff 2026-09-30/talk/media/03_upscaling_stairs/stairs_SOURCE_FG01_624f_768x432.mp4",
-      "input_sha256": "404756f6b24c2f183ad827d8d5a35c678fda8b6955bd44eaa2ec5d61b821df1e",
-      "decoded_dimensions": [
-        768,
-        432
-      ],
-      "crop_box": [
-        85,
-        0,
-        683,
-        432
-      ],
-      "print_dimensions_px": [
-        598,
-        432
-      ],
-      "sha256": "d8665c322e14785617ecf75d268cccf7c19f28268a9baa8bd69272c53adcd630",
-      "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
-      "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-      "jpeg_quality": 84
-    },
-    {
-      "asset": "assets/tint-rebuilt-280.jpg",
-      "title": "El Tinterillo (16mm)",
-      "role": "approved Q47 whole-shot reconstruction, frame 280",
-      "frame_index_zero_based": 280,
-      "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
-      "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
-      "decoded_dimensions": [
-        768,
-        432
-      ],
-      "crop_box": [
-        85,
-        0,
-        683,
-        432
-      ],
-      "print_dimensions_px": [
-        598,
-        432
-      ],
-      "sha256": "458542dc2a21ec551d80922295cf7e30aaab42f172615589460c93bd5c3d357f",
-      "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
-      "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
-      "jpeg_quality": 84
-    },
-    {
-      "asset": "assets/fdo-source-1946.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "original nitrate scan (99.9% whiteout during arm-and-hat gesture)",
-      "stream_frame_number": 1946,
-      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1946.png",
-      "input_sha256": "b460464dd0f2544af2f9b09de54b68a5cd123120932a8c8ad82a41bf6028aaa7",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        880,
-        640
-      ],
-      "sha256": "ceeffd6894bb6325116021033def301f70a9616190f7112ca8e3822635ff97fa",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/fdo-rebuilt-1946.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "missing exposure rebuilt locally from surrounding frames 1944 and 1949",
-      "stream_frame_number": 1946,
-      "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/9a10c5e6a22c4c3d842e6eac130513a3/final_1946.png",
-      "input_sha256": "f117418959af62ca55654a2e1c4e1d9afbbe0d81d0bbf5f86b2a19e925b7ba9b",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        880,
-        640
-      ],
-      "sha256": "6d5823371a1b75823d3313ee0cd84215c6178b0a7ffc6522cf0d661ec32c17e5",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/pp-held-031.jpg",
-      "title": "Poison Pen (1939)",
-      "role": "restored UHD master inside the gap (frame 23 held), window frame 31 = DPX 20863",
-      "frame_index_zero_based": 31,
-      "input": "JIMINU /home/fabiocolor/pp013_b/carrier/b_master_63f.mov",
-      "input_sha256": "ce357a3cfe9df78ef1a4e44c61ca9c24cc184c9f96353dbd4c74dd15a7112680",
-      "crop_box": [
-        441,
-        0,
-        3399,
-        2160
-      ],
-      "print_dimensions_px": [
-        1100,
-        803
-      ],
-      "sha256": "daca980072221d6c52ea2756947419f0fd7789b9733de373c785734bada5e2dc",
-      "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
-      "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
-    },
-    {
-      "asset": "assets/pp-pose-031.jpg",
-      "title": "Poison Pen (1939)",
-      "role": "approved scan-coordinate pose (PP-MOTION-001 v3) given to Wan VACE for window frame 31; inverse place-in crop=768:432:0:72, scale 5x",
-      "frame_index_zero_based": 31,
-      "input": "JIMINU /home/fabiocolor/pp013_b/inputs/approved_pose.mp4",
-      "input_sha256": "1b507a2aa5ab99e0f8b845cef9d71ad2d23a2f4da944b893ca013f5822eec141",
-      "crop_box": [
-        441,
-        0,
-        3399,
-        2160
-      ],
-      "print_dimensions_px": [
-        1100,
-        803
-      ],
-      "sha256": "5d848189fef57e7284a0ff928131588f0a1a2d57769ba180477763a46df6dd59",
-      "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
-      "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
-    },
-    {
-      "asset": "assets/pp-rebuilt-031.jpg",
-      "title": "Poison Pen (1939)",
-      "role": "PP-SYNTH-013 B gap-only fill placed in, window frame 31",
-      "frame_index_zero_based": 31,
-      "input": "JIMINU /home/fabiocolor/pp013_b/out/place_in_B/PP013_place_in_B_R03_20832-20894_inverse.mov",
-      "input_sha256": "8d8bcc6e796b92a15aaa7d36b8b6196436f0bb00f547b47bd41417421b64f72a",
-      "crop_box": [
-        441,
-        0,
-        3399,
-        2160
-      ],
-      "print_dimensions_px": [
-        1100,
-        803
-      ],
-      "sha256": "6d78884eac67c43ebecd3d21e146a5a6b9b3603cd9b59db66d807e326ac030d9",
-      "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
-      "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
-    },
-    {
-      "asset": "assets/fdo-source-1944.jpg",
-      "title": "Fatty's Day Off (Keystone, 1913)",
-      "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-      "role": "original nitrate scan, intact neighbor used for the 1946 rebuild",
-      "stream_frame_number": 1944,
-      "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1944.png",
-      "input_sha256": "ace176aa6d53fd6ae2717ba5ace8341908644070b86aca48e195521e4e4fb060",
-      "decoded_dimensions": [
-        1408,
-        1024
-      ],
-      "print_dimensions_px": [
-        880,
-        640
-      ],
-      "sha256": "c48a75a0ae51bcfd24feaee1b79f63ecd595ad1b07ffd39a86489b566e43cd13",
-      "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-      "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
-    },
-    {
-      "asset": "assets/step-1-scan.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "garden shot, faded source",
-      "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/01_source_fanji_film_copy_000015-db56f6f7.png",
-      "input_sha256": "2fd9467fd5425165d2882476bfd9f33fa6eafe85df41d5db981ed73823283a15",
-      "derivation": "resized to 940 px wide; JPEG q76",
-      "print_dimensions_px": [
-        940,
-        705
-      ],
-      "sha256": "e56c7d09eb1dc26f65246f72276555b1257e0ca079f57555296a8319d8790f8e",
-      "approval": "Published on the project website (this repository, docs/); no new inference",
-      "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
-    },
-    {
-      "asset": "assets/step-2-edges.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "garden shot, edge map given to the image model",
-      "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/02_control_fanji_film_copy_r4_v1_03_garden_buil-dd5a1638.png",
-      "input_sha256": "37a59804718371dde973e60313ce596f64a3a6e0cf5b2b8173f69b3149eac535",
-      "derivation": "resized to 940 px wide; JPEG q80",
-      "print_dimensions_px": [
-        940,
-        705
-      ],
-      "sha256": "ca65bdf72f3a9354d5cb64d70cb3ab4f6244756083713898b8c540c68bea89fc",
-      "approval": "Published on the project website (this repository, docs/); no new inference",
-      "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
-    },
-    {
-      "asset": "assets/step-2-chart.jpg",
-      "title": "Color chart",
-      "role": "softly blurred color chart given to the image model",
-      "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/03_reference_Belak_Color_Patch_Chart_softblur_32-9142a789.png",
-      "input_sha256": "d1718cfe9837039a5ef38d2e0db2de030986345ffed85b0f338eeee62edd24cd",
-      "derivation": "JPEG q85, native size",
-      "print_dimensions_px": [
-        333,
-        238
-      ],
-      "sha256": "225f57b2d2337b931ade0a41a3727b7ff8ac93ad3d3ebeab75ad1516a2b69c4f",
-      "approval": "Published on the project website (this repository, docs/); no new inference",
-      "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
-    },
-    {
-      "asset": "assets/step-3-model.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "garden shot, Qwen Image Edit output (synthetic reference)",
-      "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/04_inference_frame_000000_test-7b87dbc0.png",
-      "input_sha256": "e4cbf9fd48be4d137e8c59694639e3f7a783f21b3b3feb5b3f873028ec9c539f",
-      "derivation": "resized to 940 px wide; JPEG q76",
-      "print_dimensions_px": [
-        940,
-        699
-      ],
-      "sha256": "2be478c8c3921068590476b856ec2366f03126af9a751e3f7952a8c992847d88",
-      "approval": "Published on the project website (this repository, docs/); no new inference",
-      "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
-    },
-    {
-      "asset": "assets/step-4-result.jpg",
-      "title": "Counter Attack (1976)",
-      "role": "garden shot, model color on the scan brightness",
-      "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/05_final_composite_fanji_film_copy_r4_v1_03_garden_buil-1622230d.png",
-      "input_sha256": "36f21f0134916fa458f6fda166d398299228085315963f871472dc7912e59029",
-      "derivation": "resized to 940 px wide; JPEG q76",
-      "print_dimensions_px": [
-        940,
-        705
-      ],
-      "sha256": "c436cd760c64ae2ebd2a4b1f4a7d75ea10ac9c584d363e8cd0f86c468085e37b",
-      "approval": "Published on the project website (this repository, docs/); no new inference",
-      "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
-    }
-  ]
+ "storage": "JIMINU result store; existing verified bytes read only. No JIMINX access. Zero cropping, grading, retouching, or new AI inference; high-resolution derivatives exported directly from approved masters (plus diagnostic #C93B2B support-mask tint on fdo-mask-1962.jpg).",
+ "assets": [
+  {
+   "asset": "assets/counter-source-074.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "original faded 35mm scan (frame 74)",
+   "frame_index_zero_based": 74,
+   "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T181_COUNTERATTACK_PAN_DENSE_TEACHERS/t181_08b_original_frames/artifacts/original_f074.png",
+   "input_sha256": "13521dfdffbc1de246aeaeec7a60e31fcbb37e4f3858dee036314544e419a492",
+   "decoded_dimensions": [
+    1920,
+    1440
+   ],
+   "print_dimensions_px": [
+    1360,
+    1020
+   ],
+   "sha256": "aa2ee6b7aa1f13129b6b808a9fabd6b5f6dca9b246405d1ebb75ae5cd74d5853",
+   "approval": "T182 approved 2026-09-30; exact master only; 100% local",
+   "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
+  },
+  {
+   "asset": "assets/counter-result-074.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "original brightness plus inferred color across entire frame",
+   "frame_index_zero_based": 74,
+   "input": "FADED COLOR LORA RECOVERY/results/temporal_tests/T182_COUNTERATTACK_CONTAMINATION_AUDIT/t182_21_quality/artifacts/t182_counterattack_sourceY_final.mkv",
+   "input_sha256": "30263b8566683403d8c3a42e1c29d332b3b8345ed94b7aedad63b9d2c92d17f0",
+   "decoded_dimensions": [
+    1920,
+    1440
+   ],
+   "print_dimensions_px": [
+    1360,
+    1020
+   ],
+   "sha256": "566767cbf8a206f566cab2f0aa371ab1a5e680beec87f323fb112ab804585f3f",
+   "approval": "T182 approved 2026-09-30; exact master only; 100% local",
+   "publication": "Fabio: Counter Attack OK, 2026-11-15 task; owner public-use ruling 2026-11-11"
+  },
+  {
+   "asset": "assets/fdo-source-1962.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "original nitrate scan (severe bloom over heads and decayed edges)",
+   "stream_frame_number": 1962,
+   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1962.png",
+   "input_sha256": "3e7d821041145c07259c232cef99a08f3db00e112af5387f5d368e9b746882fe",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    1024,
+    745
+   ],
+   "sha256": "9cab9315beafbd4c4cdb41d233f2a60d6af658058da8bc23970bf2d0dcbde957",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/fdo-healed-1962.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "selective local healing (60.5% original scan pixels bit-identical outside repair mask)",
+   "stream_frame_number": 1962,
+   "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/3f3e95ec9ff24217a4f4170c88d6135c/final_1962.png",
+   "input_sha256": "8b8ab9323de2b031aa8e895a35df16ab3d474a4bbcdeffbf5cb8490aebb252da",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    1024,
+    745
+   ],
+   "sha256": "66e22ca30364d5489a59f6fdc1c1ac68bf9ce2d1121e702179d4d87cddeebc24",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/fdo-mask-1962.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "diagnostic provenance overlay showing exact repair support (39.5% generated pixels tinted crimson)",
+   "stream_frame_number": 1962,
+   "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/4a8ff3f214fb4996a08bb63d95334257/support_1962.png",
+   "input_sha256": "9eeff88295aa051a85da204c1a57f798a2d70bb51742e6ccf3773aaea7e61bf2",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    1024,
+    745
+   ],
+   "sha256": "b5fa1bd4561adc58aafd00649977cc1698b4bc6aac24d2a64bcc07b04b511d22",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/tint-source-080.jpg",
+   "title": "El Tinterillo (16mm)",
+   "role": "damaged 16mm scan, frame 80",
+   "frame_index_zero_based": 80,
+   "input": "/home/fabiocolor/OBSIDIAN/Fabiocolor Obsidian/60_TALKS/Conferences/2026/FIAT 2026 Research Talk Handoff 2026-09-30/talk/media/03_upscaling_stairs/stairs_SOURCE_FG01_624f_768x432.mp4",
+   "input_sha256": "404756f6b24c2f183ad827d8d5a35c678fda8b6955bd44eaa2ec5d61b821df1e",
+   "decoded_dimensions": [
+    768,
+    432
+   ],
+   "crop_box": [
+    85,
+    0,
+    683,
+    432
+   ],
+   "print_dimensions_px": [
+    598,
+    432
+   ],
+   "sha256": "cf4a7001241a86586acd4e3b8ea6f6753a7a67fa90980cf4b1ce0f1f7ee65606",
+   "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
+   "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
+   "jpeg_quality": 84
+  },
+  {
+   "asset": "assets/tint-rebuilt-080.jpg",
+   "title": "El Tinterillo (16mm)",
+   "role": "approved Q47 whole-shot reconstruction, frame 80",
+   "frame_index_zero_based": 80,
+   "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
+   "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
+   "decoded_dimensions": [
+    768,
+    432
+   ],
+   "crop_box": [
+    85,
+    0,
+    683,
+    432
+   ],
+   "print_dimensions_px": [
+    598,
+    432
+   ],
+   "sha256": "9966cb3b159a7b7b984e4e50f69cbe313f8f32e8496f03b06478705db7785ec7",
+   "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
+   "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
+   "jpeg_quality": 84
+  },
+  {
+   "asset": "assets/tint-source-280.jpg",
+   "title": "El Tinterillo (16mm)",
+   "role": "damaged 16mm scan, frame 280",
+   "frame_index_zero_based": 280,
+   "input": "/home/fabiocolor/OBSIDIAN/Fabiocolor Obsidian/60_TALKS/Conferences/2026/FIAT 2026 Research Talk Handoff 2026-09-30/talk/media/03_upscaling_stairs/stairs_SOURCE_FG01_624f_768x432.mp4",
+   "input_sha256": "404756f6b24c2f183ad827d8d5a35c678fda8b6955bd44eaa2ec5d61b821df1e",
+   "decoded_dimensions": [
+    768,
+    432
+   ],
+   "crop_box": [
+    85,
+    0,
+    683,
+    432
+   ],
+   "print_dimensions_px": [
+    598,
+    432
+   ],
+   "sha256": "d8665c322e14785617ecf75d268cccf7c19f28268a9baa8bd69272c53adcd630",
+   "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
+   "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
+   "jpeg_quality": 84
+  },
+  {
+   "asset": "assets/tint-rebuilt-280.jpg",
+   "title": "El Tinterillo (16mm)",
+   "role": "approved Q47 whole-shot reconstruction, frame 280",
+   "frame_index_zero_based": 280,
+   "input": "JIMINU /srv/london10tb/SYNC/RESEARCH/EXPERIMENT_RESULTS/DIFFUSION UPSCALING/runs/outputs/tinterillo_stairs_seam_blend_q47_20260926/tinterillo_stairs_q47_seamblend_f0001_f0624_24fps_768x432_ffv1.mkv (FFV1 master, produced on RESTORE3)",
+   "input_sha256": "d97854362aea6e8218c559b94f528fb2fe15b262adfc3b200a85d7f381d886f6",
+   "decoded_dimensions": [
+    768,
+    432
+   ],
+   "crop_box": [
+    85,
+    0,
+    683,
+    432
+   ],
+   "print_dimensions_px": [
+    598,
+    432
+   ],
+   "sha256": "458542dc2a21ec551d80922295cf7e30aaab42f172615589460c93bd5c3d357f",
+   "approval": "Q47 stairs approved 2026-09-26 at 768x432; look references made with ChatGPT Images, video generated locally (MiniMax H3)",
+   "publication": "Shown at FIAT/IFTA 2026; Fabio extended FIAT/IFTA-approved material to AMIA 2026-11-27",
+   "jpeg_quality": 84
+  },
+  {
+   "asset": "assets/fdo-source-1946.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "original nitrate scan (99.9% whiteout during arm-and-hat gesture)",
+   "stream_frame_number": 1946,
+   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1946.png",
+   "input_sha256": "b460464dd0f2544af2f9b09de54b68a5cd123120932a8c8ad82a41bf6028aaa7",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    880,
+    640
+   ],
+   "sha256": "ceeffd6894bb6325116021033def301f70a9616190f7112ca8e3822635ff97fa",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/fdo-rebuilt-1946.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "missing exposure rebuilt locally from surrounding frames 1944 and 1949",
+   "stream_frame_number": 1946,
+   "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/9a10c5e6a22c4c3d842e6eac130513a3/final_1946.png",
+   "input_sha256": "f117418959af62ca55654a2e1c4e1d9afbbe0d81d0bbf5f86b2a19e925b7ba9b",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    880,
+    640
+   ],
+   "sha256": "6d5823371a1b75823d3313ee0cd84215c6178b0a7ffc6522cf0d661ec32c17e5",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/pp-held-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "restored UHD master inside the gap (frame 23 held), window frame 31 = DPX 20863",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/carrier/b_master_63f.mov",
+   "input_sha256": "ce357a3cfe9df78ef1a4e44c61ca9c24cc184c9f96353dbd4c74dd15a7112680",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "daca980072221d6c52ea2756947419f0fd7789b9733de373c785734bada5e2dc",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/pp-pose-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "approved scan-coordinate pose (PP-MOTION-001 v3) given to Wan VACE for window frame 31; inverse place-in crop=768:432:0:72, scale 5x",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/inputs/approved_pose.mp4",
+   "input_sha256": "1b507a2aa5ab99e0f8b845cef9d71ad2d23a2f4da944b893ca013f5822eec141",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "5d848189fef57e7284a0ff928131588f0a1a2d57769ba180477763a46df6dd59",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/pp-rebuilt-031.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "PP-SYNTH-013 B gap-only fill placed in, window frame 31",
+   "frame_index_zero_based": 31,
+   "input": "JIMINU /home/fabiocolor/pp013_b/out/place_in_B/PP013_place_in_B_R03_20832-20894_inverse.mov",
+   "input_sha256": "8d8bcc6e796b92a15aaa7d36b8b6196436f0bb00f547b47bd41417421b64f72a",
+   "crop_box": [
+    441,
+    0,
+    3399,
+    2160
+   ],
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "6d78884eac67c43ebecd3d21e146a5a6b9b3603cd9b59db66d807e326ac030d9",
+   "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+  },
+  {
+   "asset": "assets/fdo-source-1944.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "original nitrate scan, intact neighbor used for the 1946 rebuild",
+   "stream_frame_number": 1944,
+   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1944.png",
+   "input_sha256": "ace176aa6d53fd6ae2717ba5ace8341908644070b86aca48e195521e4e4fb060",
+   "decoded_dimensions": [
+    1408,
+    1024
+   ],
+   "print_dimensions_px": [
+    880,
+    640
+   ],
+   "sha256": "c48a75a0ae51bcfd24feaee1b79f63ecd595ad1b07ffd39a86489b566e43cd13",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+  },
+  {
+   "asset": "assets/step-1-scan.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "garden shot, faded source",
+   "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/01_source_fanji_film_copy_000015-db56f6f7.png",
+   "input_sha256": "2fd9467fd5425165d2882476bfd9f33fa6eafe85df41d5db981ed73823283a15",
+   "derivation": "resized to 940 px wide; JPEG q76",
+   "print_dimensions_px": [
+    940,
+    705
+   ],
+   "sha256": "e56c7d09eb1dc26f65246f72276555b1257e0ca079f57555296a8319d8790f8e",
+   "approval": "Published on the project website (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
+  },
+  {
+   "asset": "assets/step-2-edges.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "garden shot, edge map given to the image model",
+   "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/02_control_fanji_film_copy_r4_v1_03_garden_buil-dd5a1638.png",
+   "input_sha256": "37a59804718371dde973e60313ce596f64a3a6e0cf5b2b8173f69b3149eac535",
+   "derivation": "resized to 940 px wide; JPEG q80",
+   "print_dimensions_px": [
+    940,
+    705
+   ],
+   "sha256": "ca65bdf72f3a9354d5cb64d70cb3ab4f6244756083713898b8c540c68bea89fc",
+   "approval": "Published on the project website (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
+  },
+  {
+   "asset": "assets/step-2-chart.jpg",
+   "title": "Color chart",
+   "role": "softly blurred color chart given to the image model",
+   "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/03_reference_Belak_Color_Patch_Chart_softblur_32-9142a789.png",
+   "input_sha256": "d1718cfe9837039a5ef38d2e0db2de030986345ffed85b0f338eeee62edd24cd",
+   "derivation": "JPEG q85, native size",
+   "print_dimensions_px": [
+    333,
+    238
+   ],
+   "sha256": "225f57b2d2337b931ade0a41a3727b7ff8ac93ad3d3ebeab75ad1516a2b69c4f",
+   "approval": "Published on the project website (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
+  },
+  {
+   "asset": "assets/step-3-model.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "garden shot, Qwen Image Edit output (synthetic reference)",
+   "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/04_inference_frame_000000_test-7b87dbc0.png",
+   "input_sha256": "e4cbf9fd48be4d137e8c59694639e3f7a783f21b3b3feb5b3f873028ec9c539f",
+   "derivation": "resized to 940 px wide; JPEG q76",
+   "print_dimensions_px": [
+    940,
+    699
+   ],
+   "sha256": "2be478c8c3921068590476b856ec2366f03126af9a751e3f7952a8c992847d88",
+   "approval": "Published on the project website (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
+  },
+  {
+   "asset": "assets/step-4-result.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "garden shot, model color on the scan brightness",
+   "input": "docs/images_kebab/seapavaa2026/originals/fanji_garden/05_final_composite_fanji_film_copy_r4_v1_03_garden_buil-1622230d.png",
+   "input_sha256": "36f21f0134916fa458f6fda166d398299228085315963f871472dc7912e59029",
+   "derivation": "resized to 940 px wide; JPEG q76",
+   "print_dimensions_px": [
+    940,
+    705
+   ],
+   "sha256": "c436cd760c64ae2ebd2a4b1f4a7d75ea10ac9c584d363e8cd0f86c468085e37b",
+   "approval": "Published on the project website (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-28, pending Fabio's review"
+  },
+  {
+   "asset": "assets/shot-scan.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "faded 35mm scan, crowd shot, source frame 76 (T182)",
+   "input": "FIAT 2026 deck-v2/media_src/h3_t182/faded_076.png",
+   "input_sha256": "8f64497957b72b984b773f5ca6b9088e25e3c5edd3faa074fff713466360ec0f",
+   "derivation": "resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "8ececde24df4c49a7015a1db8287219ed9e3447f3cb3bbb9deeffc75bef6fd2d",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/shot-reference.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "approved synthetic color reference for the shot (T182 main palette, Qwen Image Edit still on the scan's brightness)",
+   "input": "FIAT 2026 deck-v2/media_src/h3_t182/approved_main_palette.png",
+   "input_sha256": "d758b2e7ce1ae671e4ca56c5a389ca457f40e4f4e6c6b2af8e846cee3f88239b",
+   "derivation": "resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "f687980bc7ee14dfabba6dfd58504bf6f3671eef1be9fa525d944223c2d7b8a2",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/shot-edges.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "Canny edge control for local frame 62, as given to the ControlNet",
+   "input": "FIAT 2026 deck-v2/media_src/h3_t182/control_062.png",
+   "input_sha256": "aeb915276af51f4d5f92d0eb4580fb2fb69dc21d018002c44cf42cc4f0827935",
+   "derivation": "right half of the control frame (768 x 576), JPEG q95",
+   "print_dimensions_px": [
+    768,
+    576
+   ],
+   "sha256": "18968b82770c93e9fbf12f441e88364d134709a0ca7a8d527e03cb3e38b02c77",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/shot-model.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "MiniMax H3 + Fun ControlNet raw output, local frame 62",
+   "input": "FIAT 2026 deck-v2/media_src/h3_t182/h3raw_062.png",
+   "input_sha256": "655f40eca4995f2c9d053da0ba7392071b197d733d75f7435e2863eda76e4f10",
+   "derivation": "native 768 x 576, JPEG q92",
+   "print_dimensions_px": [
+    768,
+    576
+   ],
+   "sha256": "427ad5538e748fac01be326568a673fd90f6642d099ee9b746f88203dc4c4e19",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/shot-color.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "color only, on the scan's brightness: Y of the source carrier with CbCr of the registered H3 output (same arithmetic as the FIAT slide)",
+   "input": [
+    "FIAT 2026 deck-v2/media_src/h3_t182/carrier_062.png",
+    "FIAT 2026 deck-v2/media_src/h3_t182/h3reg_062.png"
+   ],
+   "input_sha256": [
+    "38cf4632a13e2f358ad87f9078116e19ce39133e1e9aae2c9830c855e4a6843e",
+    "b18b84c50a9f51dbdf4f5a48acd384718334859245310dc9090ecd2850147ec7"
+   ],
+   "derivation": "YCbCr merge, native 768 x 576, JPEG q92",
+   "print_dimensions_px": [
+    768,
+    576
+   ],
+   "sha256": "fdd39f728f27daa9463d667f93b69e960141fcfcc1986c39caf0a1e77363ac9e",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/stairs-16mm.jpg",
+   "title": "El Tinterillo",
+   "role": "surviving 16mm print, stairs shot frame 400",
+   "input": "FIAT 2026 deck-v2/media_src/stairs_f400/FG_01.00000400.png",
+   "input_sha256": "06d2149db66e8954c258ed0936ebc28b4d73717ca1c3c799d71cfb9004a5ba6c",
+   "derivation": "crop x 240-1680 of 1920 x 1080, resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "700a68c786d4932b0ccf06706af88fb92ca91dd80e467c94e9231ca3283825e2",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/stairs-telecine.jpg",
+   "title": "El Tinterillo",
+   "role": "surviving telecine, same frame",
+   "input": "FIAT 2026 deck-v2/media_src/stairs_f400/BG_01.00000400.png",
+   "input_sha256": "d52a5966d5f3d0ca6f3c83214d43d49f09894db1a7efec534209e78b51d9d281",
+   "derivation": "crop x 240-1680 of 1920 x 1080, resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "edd52a85c3dcfed29aee53a8e11c3e90e88310ec9668d4cec2fec48e67cf5347",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/stairs-hybrid.jpg",
+   "title": "El Tinterillo",
+   "role": "hybrid of both: telecine inside, 16mm around it, cleaned with a median",
+   "input": "FIAT 2026 deck-v2/media_src/stairs_f400/f000400_hybrid_1920.png",
+   "input_sha256": "2f712b1428c6c75bc1fcb3e941561cb8ccf1c15305118c809b785790f9da8769",
+   "derivation": "crop x 240-1680 of 1920 x 1080, resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "d0e3c79115e19cba5fa075d66266bcadba9f13632b7a38660ade63632ee27228",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/stairs-reference.jpg",
+   "title": "El Tinterillo",
+   "role": "synthetic reference still for MiniMax H3 (Q40 reference, made with ChatGPT Images)",
+   "input": "FIAT 2026 deck-v2/media_src/stairs_f400/f000400_q40_reference.png",
+   "input_sha256": "809ad95aaa37bb1d7a18cd9a433a6e23d717188fedbdd3abe41cb758f9a8e83d",
+   "derivation": "same crop window, native pixels, JPEG q92",
+   "print_dimensions_px": [
+    576,
+    432
+   ],
+   "sha256": "8fa79ed56fc4eee8cc4941b88db6c956e1851d5339d24a1e1b213fddcde0e9ce",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/stairs-result.jpg",
+   "title": "El Tinterillo",
+   "role": "approved Q47 result, frame 400 (zero-based) of the 624-frame review file",
+   "input": "FIAT 2026 deck-v2/media_src/q47_stairs_approved_20260926.mp4",
+   "input_sha256": "9f5d964810d01687b3507fb363e578ac87bb7440f8d03a5d7adb8e653b5e6ab0",
+   "derivation": "ffmpeg frame select, same crop window, native pixels, JPEG q92",
+   "print_dimensions_px": [
+    576,
+    432
+   ],
+   "sha256": "793c5469a08f4d93a85637d2f13ba822f2f133baa630392eb8c60eb195866550",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/gap-before.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "last surviving frame before the gap (window frame 24 boundary), from the FIAT slide",
+   "input": "FIAT 2026 deck-v2/media_src/poison_pen_gap/PP013B_SOURCE_f24.jpg",
+   "input_sha256": "bb487090a6efef993e16f13e03ce16745df88bc1b3bce92274377314e5390326",
+   "derivation": "pillarbox removed, resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "8ae6d40e58d935c3103746aee44fa73a2e76627f55dcaae75f271ca9237ef8d0",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/comfyui-after-run.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "Fabio's ComfyUI screenshot after a run of the single-frame color workflow (Qwen Image Edit on a Mac), as shown at FIAT/IFTA 2026",
+   "input": "FIAT 2026 deck-v2/media_src/comfyui/fiat_counter_attack_garden_workflow_after_run.png",
+   "input_sha256": "16274d988d581a80a0b30eb5c59647506172cfa84ba45596dd66946332a52120",
+   "derivation": "native 1627 x 1029, JPEG q92",
+   "print_dimensions_px": [
+    1627,
+    1029
+   ],
+   "sha256": "22c0b9f3615e544c8c9485d948b208c813f88b0f240498d3fcde1f3e9719f328",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  }
+ ],
+ "process_layout_2026-11-29": "Poster uses: step-1-scan, step-2-chart, step-2-edges, step-3-model, step-4-result, shot-*, stairs-*, fdo-source/mask/healed-1962, gap-before, pp-pose-031, pp-rebuilt-031, comfyui-after-run. Other files in assets/ are from earlier layouts and are not on the poster."
 }

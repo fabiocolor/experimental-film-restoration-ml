@@ -1,83 +1,103 @@
-# AMIA 2026 poster: review draft (year-of-research layout)
+# AMIA 2026 poster: review draft (process layout)
 
-**Updated 28 Nov 2026.** Restructured after Fabio's review of `fc438dc`: the two ComfyUI graph screenshots had taken over the lower third, and the poster showed four cases rather than the year's research. Nothing printed, sent, published or merged. No GitHub Actions.
+**Updated 29 Nov 2026.** Rebuilt after Fabio's review of `68937a3`. Nothing printed, sent, published or merged. No GitHub Actions.
 
 **Repo and branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
+
+## What changed on 29 Nov, and why
+
+Fabio's notes on `68937a3`:
+
+1. The session and venue line at the top is useless information. **Removed.**
+2. The "From the film / Generated" legend and the color-coded captions over-explain. **Removed.**
+3. The color chart was so small it looked like a mistake. **It is now a full tile.**
+4. The "whole shot" text box and the small graph did not represent the real work in ComfyUI. **Replaced** by the real whole-shot steps and by his own ComfyUI screenshot taken after a run.
+5. The design felt "overly AI". **Restyled** on his FIAT/IFTA deck: white page, blue heading tabs and rules, stills on black, one sans-serif (Inter). The dark cards, numbered badges, crimson accents and Montserrat are gone.
+6. The wording should follow his talks and the `fabio-voice` skill. **The copy is his slide and abstract lines**, shortened, with US spelling.
+7. Since the laptop will play the before and after, the poster should show the processes instead. **The four before/after examples became five process rows.**
+
+**First person.** The brief of 27 Nov said no first person. His slides and the submitted abstract use "I" and "my", and he asked for his talk language, so three lines keep it ("I create one", "a year of my tests", "give us a way"). Easy to turn back if he prefers.
 
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
-- **Display:** boards are provided, two posters per board, one shared six-foot table, no electricity. Posters come down the same day.
+- **Display:** boards are provided, two posters per board, one shared six-foot table, no electricity. Posters come down the same day. Handouts and a laptop demo are welcome.
 - **Content:** AMIA gives no rules on sections, word count or type size. The call says only that "information is summarized using texts and images", and the FAQ that "well-designed posters convey important points and ideas quickly". Its accessibility guidance for presenters asks for larger type, high contrast, no all-caps and little jargon.
-- **Used here as a yardstick (not AMIA's):** 300–800 words, and roughly 40% figures, 20% text, 40% space (NYU Libraries, UC Davis poster guides).
 
 ## Layout
 
-Fabio, 28 Nov: black-and-white colorization (*The General*) and faded color with a second copy (*Candy Candy*) are not used. Both were removed, with their stills.
+- **Header:** title, name line, the rule ("Whatever survives in the film is evidence. The models only fill what is lost."), and one paragraph.
+- **The processes:** five rows. Each has a short text on the left and its real step stills on the right, joined by "+" and "→".
+  1. Color recovery, one frame (*Counter Attack*, garden): scan + color chart + edges → the model's frame → color only, on the original scan.
+  2. Color recovery, the whole shot (*Counter Attack*, crowd, T182): scan + approved color frame + edges of every frame → the video model's output → color only, on the original scan.
+  3. Diffusion upscaling (*El Tinterillo*, stairs frame 400): 16mm print + telecine → hybrid of both + synthetic reference → result (Q47).
+  4. Reconstruction of nitrate damage (*Fatty's Day Off*, frame 1962): scan + damage marked in red → result.
+  5. Reconstruction of a 15-frame gap (*Poison Pen*): last frame before the gap → movement carried through → generated frame.
+- **ComfyUI:** his screenshot of the single-frame color workflow after a run, 10.7 in wide, beside rows 4 and 5.
+- **Closing:** what worked, what still needs to improve, next, published openly with the QR.
 
-- Header: title, name line, one-sentence summary that says this is a year of tests, and the rule.
-- **A year of research, in four examples** (two rows of two):
-  1. Faded color: *Counter Attack*, frame 74 (T182).
-  2. A picture beyond repair: *El Tinterillo* stairs, frame 80 (Q47).
-  3. Nitrate damage: *Fatty's Day Off*, frame 1962, with a bar for the 60.5% / 39.5% split.
-  4. Missing frames: *Poison Pen*, window frame 31, with the 63-frame timeline.
-- **How it's done** (full width): one *Counter Attack* frame in four real stills (scan, edge map with the chart, the model's frame, color on the scan), a text card for the whole-shot steps, then the single-frame ComfyUI graph at 6.2 in wide.
-- **Closing band:** published openly (19 example records, 4 kits), what it takes, what is still open, QR and contact.
-
-Dropped from `fc438dc`: the *El Tinterillo* graph screenshot, the second *Fatty's Day Off* row (frames 1944/1946), the separate "Next" list, and all-caps labels.
-
-## Wording (28 Nov, second pass)
-
-Fabio: the copy over-explained and did not sound like him. The "From the film / Generated" two-column boxes, the 60.5% / 39.5% bar, frame counts and the hardware list are gone. Each example now has one short paragraph, and the lines are his own where one exists:
-
-- FIAT/IFTA slides: "Digital restoration was never about recovery. It was always about masking."; "working with the scan as it is"; "One good frame is a thumbnail. A restoration needs the whole shot to agree with itself."; "There is no free compute, even if you own the computer."; "none of it is one click. It takes patience, and a restorer to decide what is acceptable"; "what is generated is declared"; "The edges keep the model on the film".
-- Abstract v3: "Whatever survives in the film is evidence. The models only fill what is lost."; "small archives and nonprofits can use them themselves".
-
-Still impersonal, no first person, US spelling.
+The section head says "The before and after of each shot plays on the laptop."
 
 ## Text and image balance (from `validation.json`)
 
-| | `19d11845` | `fc438dc` | now |
+| | `fc438dc` | `68937a3` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 378 | 515 | about 559 |
-| Image area | n/a | 39% | 34% |
+| Words on the poster | 515 | about 559 | about 604 |
+| Image area | 39% | 34% | 39% |
 
-The first two word counts are a plain HTML count; the current one is the build's own count of visible text. Smallest type is 18 pt (graph step badges); body text is 20–25 pt.
+Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 
 ## Files
 
 - `poster.html` → `poster-print.pdf` and `poster.pdf`: one page, 36 × 36 in (2592 × 2592 pt).
   - `poster-print.pdf` keeps the stills as exported. It is over the repo's 1 MiB guard, so it is ignored by Git and stays local.
-  - `poster.pdf` is the committed review copy: the same page with stills resampled to 140 ppi.
+  - `poster.pdf` is the committed review copy: the same page with stills resampled to 110 ppi.
 - `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
-- `handout.html` → `handout.pdf`: unchanged. It still says "Four cases" and needs the same restructure once the poster is approved.
+- `handout.html` → `handout.pdf`: unchanged. It still follows the 27 Nov layout and wording.
 - Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
 - `assets.json`: source path, SHA-256 and approval or publication record for every still.
 
 ## Stills
 
-Cases 01–04 use the stills exported from the approved masters on JIMINU (see `assets.json`). The step stills come from this repository's own `docs/images_kebab/seapavaa2026/originals/fanji_garden/01–05`, already public on the website, resized to 940 px wide, with no new inference.
+No new inference was run. The stills added on 29 Nov come from the sources of Fabio's FIAT/IFTA 2026 deck (`60_TALKS/Conferences/2026/FIAT 2026 Research Talk Handoff 2026-09-30/deck-v2`):
 
-The graph screenshot is the one made on 27 Nov: a CPU-only ComfyUI 0.46.0 with no models loaded opened `docs/downloads/colour-recovery-single-frame/graphs/colour-recovery-single-frame-fp8mixed.json`; nothing was run. The numbered badges are HTML overlays.
+- `shot-*`: the T182 *Counter Attack* crowd frames behind his "Optimizing the Process" slide. `shot-color.jpg` is the brightness of the scan with the color of the video model's registered output, the same arithmetic as the slide.
+- `stairs-*`: the four stills behind his "Diffusion Upscaling" slide (frame 400), cropped to the same 4:3 window, plus frame 400 of the approved Q47 result.
+- `gap-before.jpg`: the last surviving frame before the *Poison Pen* gap, from his "Diffusion Reconstruction" slide.
+- `comfyui-after-run.jpg`: his ComfyUI screenshot from the last slide of the talk.
+
+The `step-*` stills are the published SEAPAVAA garden frames in this repository. The *Fatty's Day Off* and *Poison Pen* pose and result stills are the 27 Nov exports from the approved masters.
+
+Not on the poster any more, but still in `assets/`: `counter-*-074`, `tint-*`, `pp-held-031`, `graph-*`, `unman-*`, `wong-*`, `fdo-*-1944/1946`.
 
 ## Effective print resolution (print copy)
 
-| Still | Pixels | Print size (in) | ppi |
-| --- | --- | --- | --- |
-| `counter-source-074`, `counter-result-074` | 1360 × 1020 | 8.30 × 6.23 | 164 |
-| `tint-source-080`, `tint-rebuilt-080` | 598 × 432 | 8.30 × 6.00 | **72** |
-| `fdo-source-1962`, `fdo-healed-1962`, `fdo-mask-1962` | 1024 × 745 | 5.50 × 4.00 | 186 |
-| `pp-held-031`, `pp-pose-031`, `pp-rebuilt-031` | 1100 × 803 | 5.50 × 4.01 | 200 |
-| `step-1` to `step-4` | 940 × 705 | 5.15 × 3.86 | 183 |
-| `graph-colour-single` | 1500 × 934 | 6.20 × 3.86 | 242 |
+Every tile prints at 5.18 × 3.89 in.
 
-**Below 150 ppi:** only the *El Tinterillo* pair, at 72 ppi. Fabio asked on 27 Nov for it to fill its card like *Counter Attack*; the approved result exists only at 768 × 432. At 4 in wide it would reach 150 ppi.
+| Still | Pixels wide | ppi |
+| --- | --- | --- |
+| `step-1`, `step-2-edges`, `step-3`, `step-4` | 940 | 181 |
+| `step-2-chart` | 333 | **64** |
+| `shot-scan`, `shot-reference` | 1100 | 212 |
+| `shot-edges`, `shot-model`, `shot-color` | 768 | **148** |
+| `stairs-16mm`, `stairs-telecine`, `stairs-hybrid` | 1100 | 212 |
+| `stairs-reference`, `stairs-result` | 576 | **111** |
+| `fdo-source-1962`, `fdo-mask-1962`, `fdo-healed-1962` | 1024 | 198 |
+| `gap-before`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
+| `comfyui-after-run` (10.72 in wide) | 1627 | 152 |
 
-For the FedEx copy, `fdo-*`, `pp-*` and the graph are still the q64–72 files made on 27 Nov to fit the old size limit. Re-export them from the masters before printing.
+**Below 150 ppi:**
+
+- The color chart, 64 ppi. It is a 333-pixel blur by design, so nothing is lost.
+- The video model's frames, 148 ppi. 768 × 576 is the size the model works at.
+- The *El Tinterillo* reference and result, 111 ppi. The approved result exists only at 768 × 432. It was 72 ppi in the last layout.
+
+For the FedEx copy, `fdo-*` and `pp-*` are still the q64–72 files made on 27 Nov. Re-export them from the masters before printing.
 
 ## Open questions for Fabio
 
-1. *El Tinterillo*: keep it large at 72 ppi, or smaller and sharp? And its year, director or credit line.
-2. The handout still follows the earlier layout and wording. Update it to match?
+1. *El Tinterillo*: its year, director or credit line.
+2. First person in three lines: keep or turn back to impersonal?
+3. Nitrate row: no model is named, because the public docs do not say which one made this result.
 
 Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the handout's QR links are final.

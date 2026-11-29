@@ -7,153 +7,21 @@
       "scrollWidth": 3456,
       "scrollHeight": 3456,
       "outside": [],
-      "minTextPt": 18,
-      "words": 559,
-      "imageAreaShare": 34.4,
+      "minTextPt": 18.500025,
+      "words": 604,
+      "imageAreaShare": 38.6,
       "images": [
-        {
-          "src": "assets/counter-source-074.jpg",
-          "loaded": true,
-          "naturalWidth": 1360,
-          "naturalHeight": 1020,
-          "renderedInches": [
-            8.305,
-            6.229
-          ],
-          "effectivePpiX": 163.8,
-          "effectivePpiY": 163.8
-        },
-        {
-          "src": "assets/counter-result-074.jpg",
-          "loaded": true,
-          "naturalWidth": 1360,
-          "naturalHeight": 1020,
-          "renderedInches": [
-            8.305,
-            6.229
-          ],
-          "effectivePpiX": 163.8,
-          "effectivePpiY": 163.8
-        },
-        {
-          "src": "assets/tint-source-080.jpg",
-          "loaded": true,
-          "naturalWidth": 598,
-          "naturalHeight": 432,
-          "renderedInches": [
-            8.305,
-            6
-          ],
-          "effectivePpiX": 72,
-          "effectivePpiY": 72
-        },
-        {
-          "src": "assets/tint-rebuilt-080.jpg",
-          "loaded": true,
-          "naturalWidth": 598,
-          "naturalHeight": 432,
-          "renderedInches": [
-            8.305,
-            6
-          ],
-          "effectivePpiX": 72,
-          "effectivePpiY": 72
-        },
-        {
-          "src": "assets/fdo-source-1962.jpg",
-          "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
-          "renderedInches": [
-            5.497,
-            3.999
-          ],
-          "effectivePpiX": 186.3,
-          "effectivePpiY": 186.3
-        },
-        {
-          "src": "assets/fdo-healed-1962.jpg",
-          "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
-          "renderedInches": [
-            5.497,
-            3.999
-          ],
-          "effectivePpiX": 186.3,
-          "effectivePpiY": 186.3
-        },
-        {
-          "src": "assets/fdo-mask-1962.jpg",
-          "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
-          "renderedInches": [
-            5.497,
-            3.999
-          ],
-          "effectivePpiX": 186.3,
-          "effectivePpiY": 186.3
-        },
-        {
-          "src": "assets/pp-held-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            5.497,
-            4.013
-          ],
-          "effectivePpiX": 200.1,
-          "effectivePpiY": 200.1
-        },
-        {
-          "src": "assets/pp-pose-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            5.497,
-            4.013
-          ],
-          "effectivePpiX": 200.1,
-          "effectivePpiY": 200.1
-        },
-        {
-          "src": "assets/pp-rebuilt-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            5.497,
-            4.013
-          ],
-          "effectivePpiX": 200.1,
-          "effectivePpiY": 200.1
-        },
         {
           "src": "assets/step-1-scan.jpg",
           "loaded": true,
           "naturalWidth": 940,
           "naturalHeight": 705,
           "renderedInches": [
-            5.15,
-            3.862
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 182.5,
-          "effectivePpiY": 182.5
-        },
-        {
-          "src": "assets/step-2-edges.jpg",
-          "loaded": true,
-          "naturalWidth": 940,
-          "naturalHeight": 705,
-          "renderedInches": [
-            5.15,
-            3.862
-          ],
-          "effectivePpiX": 182.5,
-          "effectivePpiY": 182.5
+          "effectivePpiX": 181.5,
+          "effectivePpiY": 181.5
         },
         {
           "src": "assets/step-2-chart.jpg",
@@ -161,11 +29,23 @@
           "naturalWidth": 333,
           "naturalHeight": 238,
           "renderedInches": [
-            1.8,
-            1.286
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 185,
-          "effectivePpiY": 185
+          "effectivePpiX": 64.3,
+          "effectivePpiY": 61.3
+        },
+        {
+          "src": "assets/step-2-edges.jpg",
+          "loaded": true,
+          "naturalWidth": 940,
+          "naturalHeight": 705,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 181.5,
+          "effectivePpiY": 181.5
         },
         {
           "src": "assets/step-3-model.jpg",
@@ -173,11 +53,11 @@
           "naturalWidth": 940,
           "naturalHeight": 699,
           "renderedInches": [
-            5.15,
-            3.829
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 182.5,
-          "effectivePpiY": 182.5
+          "effectivePpiX": 181.5,
+          "effectivePpiY": 179.9
         },
         {
           "src": "assets/step-4-result.jpg",
@@ -185,23 +65,215 @@
           "naturalWidth": 940,
           "naturalHeight": 705,
           "renderedInches": [
-            5.15,
-            3.862
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 182.5,
-          "effectivePpiY": 182.5
+          "effectivePpiX": 181.5,
+          "effectivePpiY": 181.5
         },
         {
-          "src": "assets/graph-colour-single.jpg",
+          "src": "assets/shot-scan.jpg",
           "loaded": true,
-          "naturalWidth": 1500,
-          "naturalHeight": 934,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
           "renderedInches": [
-            6.2,
-            3.86
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 241.9,
-          "effectivePpiY": 241.9
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
+        },
+        {
+          "src": "assets/shot-reference.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
+        },
+        {
+          "src": "assets/shot-edges.jpg",
+          "loaded": true,
+          "naturalWidth": 768,
+          "naturalHeight": 576,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 148.3,
+          "effectivePpiY": 148.3
+        },
+        {
+          "src": "assets/shot-model.jpg",
+          "loaded": true,
+          "naturalWidth": 768,
+          "naturalHeight": 576,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 148.3,
+          "effectivePpiY": 148.3
+        },
+        {
+          "src": "assets/shot-color.jpg",
+          "loaded": true,
+          "naturalWidth": 768,
+          "naturalHeight": 576,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 148.3,
+          "effectivePpiY": 148.3
+        },
+        {
+          "src": "assets/stairs-16mm.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
+        },
+        {
+          "src": "assets/stairs-telecine.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
+        },
+        {
+          "src": "assets/stairs-hybrid.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
+        },
+        {
+          "src": "assets/stairs-reference.jpg",
+          "loaded": true,
+          "naturalWidth": 576,
+          "naturalHeight": 432,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 111.2,
+          "effectivePpiY": 111.2
+        },
+        {
+          "src": "assets/stairs-result.jpg",
+          "loaded": true,
+          "naturalWidth": 576,
+          "naturalHeight": 432,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 111.2,
+          "effectivePpiY": 111.2
+        },
+        {
+          "src": "assets/fdo-source-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 745,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 197.7,
+          "effectivePpiY": 191.8
+        },
+        {
+          "src": "assets/fdo-mask-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 745,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 197.7,
+          "effectivePpiY": 191.8
+        },
+        {
+          "src": "assets/fdo-healed-1962.jpg",
+          "loaded": true,
+          "naturalWidth": 1024,
+          "naturalHeight": 745,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 197.7,
+          "effectivePpiY": 191.8
+        },
+        {
+          "src": "assets/comfyui-after-run.jpg",
+          "loaded": true,
+          "naturalWidth": 1627,
+          "naturalHeight": 1029,
+          "renderedInches": [
+            10.72,
+            6.78
+          ],
+          "effectivePpiX": 151.8,
+          "effectivePpiY": 151.8
+        },
+        {
+          "src": "assets/gap-before.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 206.7
+        },
+        {
+          "src": "assets/pp-pose-031.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 206.7
+        },
+        {
+          "src": "assets/pp-rebuilt-031.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 206.7
         },
         {
           "src": "assets/qr-site.svg",
@@ -209,21 +281,21 @@
           "naturalWidth": 155,
           "naturalHeight": 155,
           "renderedInches": [
-            2.2,
-            2.2
+            2.25,
+            2.25
           ],
           "effectivePpiX": null,
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 1069866,
+      "print_pdf_bytes": 2585718,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 760587,
-      "pdf_sha256": "c0d1fce6dc8bf41e51c01a6299ce4af2a7232538bb0529ee90cdd0a67859af08"
+      "pdf_bytes": 997260,
+      "pdf_sha256": "80ae4ea80d81c36264443d97c826ea15f0b608da7c8ef9b1d3dce74aa0d71fea"
     },
     "handout": {
       "width": 816,
@@ -278,7 +350,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "099370718769b8749a1e736375d4fd14a57f36be55b5a568826172e5f7a2e0d8"
+      "pdf_sha256": "ef684c42d02d84f38da32fdccd841c08e6fb1c6529709494a622a801d78afa24"
     }
   },
   "chromium_version": "155.0.8059.84"

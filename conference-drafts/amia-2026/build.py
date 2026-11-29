@@ -18,8 +18,8 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
-REVIEW_PPI = 140      # review copy only; poster-print.pdf keeps the stills as exported
-REVIEW_QUALITY = 72
+REVIEW_PPI = 110      # review copy only; poster-print.pdf keeps the stills as exported
+REVIEW_QUALITY = 66
 
 
 def main():
