@@ -319,7 +319,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 970270,
-      "pdf_sha256": "30a9df7fc98afc312a735a0fec44ef050bd24017e31de415809bf41138b0f854"
+      "pdf_sha256": "0844ec2562c3b013db1e87193654b49eae513d0d23c88c82b84a62a717a83a7f"
     },
     "handout": {
       "width": 816,
@@ -638,7 +638,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 507386,
-      "pdf_sha256": "bc87091919bc5f9540123fd3435f183b21863966ec7b395cb87856566f14cdad"
+      "pdf_sha256": "004980f1e529219537c4f2d9d63e0f005dfbee4be1fa82d074f1d503bf7aad36"
     },
     "brochure": {
       "width": 1056,
@@ -647,8 +647,8 @@
       "scrollHeight": 816,
       "outside": [],
       "minTextPt": 6.6000000000000005,
-      "words": 654,
-      "imageAreaShare": 27.7,
+      "words": 828,
+      "imageAreaShare": 30.3,
       "images": [
         {
           "src": "assets/ex-ballroom-source.jpg",
@@ -675,19 +675,67 @@
           "effectivePpiY": 210.4
         },
         {
+          "src": "assets/kit-source.jpg",
+          "loaded": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
+          "renderedInches": [
+            1.349,
+            1.012
+          ],
+          "effectivePpiX": 949,
+          "effectivePpiY": 949
+        },
+        {
+          "src": "assets/kit-chart.png",
+          "loaded": true,
+          "naturalWidth": 333,
+          "naturalHeight": 238,
+          "renderedInches": [
+            1.349,
+            1.012
+          ],
+          "effectivePpiX": 246.9,
+          "effectivePpiY": 235.3
+        },
+        {
+          "src": "assets/kit-edges.png",
+          "loaded": true,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
+          "renderedInches": [
+            1.349,
+            1.012
+          ],
+          "effectivePpiX": 711.7,
+          "effectivePpiY": 711.8
+        },
+        {
+          "src": "assets/kit-result.jpg",
+          "loaded": true,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
+          "renderedInches": [
+            1.349,
+            1.012
+          ],
+          "effectivePpiX": 949,
+          "effectivePpiY": 949
+        },
+        {
           "src": "assets/qr-site.svg",
           "loaded": true,
           "naturalWidth": 155,
           "naturalHeight": 155,
           "renderedInches": [
-            1.25,
-            1.25
+            0.95,
+            0.95
           ],
           "effectivePpiX": null,
           "effectivePpiY": null
         },
         {
-          "src": "assets/ex-waterfront-source.jpg",
+          "src": "assets/kit-source.jpg",
           "loaded": true,
           "naturalWidth": 1280,
           "naturalHeight": 960,
@@ -699,7 +747,7 @@
           "effectivePpiY": 420
         },
         {
-          "src": "assets/ex-waterfront-result.jpg",
+          "src": "assets/kit-result.jpg",
           "loaded": true,
           "naturalWidth": 1280,
           "naturalHeight": 960,
@@ -783,28 +831,28 @@
           "effectivePpiY": 372.2
         },
         {
-          "src": "assets/fdo-source-1948.jpg",
+          "src": "assets/ex-knights-826-source.jpg",
           "loaded": true,
-          "naturalWidth": 960,
-          "naturalHeight": 698,
+          "naturalWidth": 640,
+          "naturalHeight": 488,
           "renderedInches": [
             1.489,
-            1.082
+            1.135
           ],
-          "effectivePpiX": 644.8,
-          "effectivePpiY": 644.9
+          "effectivePpiX": 429.9,
+          "effectivePpiY": 429.9
         },
         {
-          "src": "assets/fdo-rebuilt-1948.jpg",
+          "src": "assets/ex-knights-826-result.jpg",
           "loaded": true,
-          "naturalWidth": 960,
-          "naturalHeight": 698,
+          "naturalWidth": 640,
+          "naturalHeight": 488,
           "renderedInches": [
             1.489,
-            1.082
+            1.135
           ],
-          "effectivePpiX": 644.8,
-          "effectivePpiY": 644.9
+          "effectivePpiX": 429.9,
+          "effectivePpiY": 429.9
         },
         {
           "src": "assets/ex-wong-source.jpg",
@@ -908,8 +956,8 @@
         612.0
       ],
       "pdf_pages": 2,
-      "pdf_bytes": 933569,
-      "pdf_sha256": "9a87829e7b588dd90c8fb591e7d15058ebb3bfd8dfd8589990092d4c85891223"
+      "pdf_bytes": 952163,
+      "pdf_sha256": "f301e64b314483a88f6bd303def67bd33ee008a3e85afc343db9e2fd18e0150e"
     }
   },
   "chromium_version": "155.0.8059.84"

@@ -8,7 +8,8 @@
 
 /* Letter, landscape, two sides, folded in three (the right outside panel is the cover).
    Outside folds at 3.625in and 7.3125in from the left; inside folds at 3.6875in and 7.375in.
-   The poster shows the processes. This shows results, with examples the poster does not use. */
+   The poster shows the processes. This shows results, with examples the poster does not use,
+   and how to run the first step. */
 :root {
   --paper: #FFFFFF; --ink: #111111; --text: #222222; --muted: #5A5F64;
   --accent: #CC3C20;      /* AMIA 2026 heading red-orange */
@@ -41,23 +42,30 @@ p + p { margin-top: 0.07in; }
 .pic { background: #000; aspect-ratio: var(--ar, 4 / 3); display: flex; }
 .pic img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.07in; margin-top: 0.1in; }
-.cap + .pair { margin-top: 0.12in; }
 .stack { display: grid; gap: 0.07in; }
 .cap { font-size: 7.3pt; line-height: 1.3; color: var(--muted); margin-top: 0.04in; }
 .cap em { color: var(--ink); font-weight: 600; }
 
 /* ---------- Outside: flap | back | cover ---------- */
-.flap p { font-size: 9.8pt; line-height: 1.4; }
-.flap p + p { margin-top: 0.1in; }
-.flap .stack { margin-top: auto; }
+.flap { justify-content: space-between; }
+.flap p { font-size: 9.6pt; line-height: 1.39; }
 .flap .cap { font-size: 7.3pt; line-height: 1.3; margin-top: 0; }
 .cover .cap { margin-top: 0; }
-.back .run p b { color: var(--ink); }
-.qr { display: grid; grid-template-columns: 1.25in 1fr; column-gap: 0.16in; align-items: center; margin-top: auto; }
-.qr img { width: 1.25in; height: 1.25in; display: block; }
+.back { justify-content: space-between; }
+.kit { display: grid; grid-template-columns: 1fr 1fr; gap: 0.06in 0.07in; margin: 0.1in 0.14in 0; }
+.kit figure { min-width: 0; }
+.kit figcaption { font-size: 7.3pt; line-height: 1.3; color: var(--muted); margin-top: 0.03in; }
+.kit figcaption b { color: var(--ink); }
+.steps { list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; position: relative; padding-left: 0.2in; font-size: 9.1pt; line-height: 1.37; }
+.steps li + li { margin-top: 0.05in; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; font-weight: 700; color: var(--accent); }
+.back p b { color: var(--ink); }
+.qr { display: grid; grid-template-columns: 0.95in 1fr; column-gap: 0.16in; align-items: center; }
+.qr img { width: 0.95in; height: 0.95in; display: block; }
 .qr p { font-size: 9.2pt; line-height: 1.45; }
 .url { color: var(--link); font-weight: 600; }
-.sources { margin-top: 0.3in; padding-top: 0.08in; border-top: 0.5pt solid var(--rule); font-size: 6.6pt; line-height: 1.32; color: var(--muted); }
+.sources { padding-top: 0.08in; border-top: 0.5pt solid var(--rule); font-size: 6.6pt; line-height: 1.32; color: var(--muted); }
 .sources b { color: var(--ink); }
 .cover h1 { font-weight: 800; font-size: 21pt; line-height: 1.07; letter-spacing: -0.02em; color: var(--ink); margin-top: 0.2in; }
 .byline { margin-top: 0.12in; color: var(--muted); font-size: 9.4pt; }
@@ -65,10 +73,14 @@ p + p { margin-top: 0.07in; }
 .rule { margin-top: 0.18in; padding-left: 0.09in; border-left: 0.05in solid var(--accent); font-weight: 700; font-size: 12pt; line-height: 1.22; color: var(--ink); }
 .cover .stack { margin-top: auto; }
 
-/* ---------- Inside: the research areas, two to a panel ---------- */
-.inside .panel { justify-content: space-between; gap: 0.2in; }
-.area + .area { padding-top: 0.2in; border-top: 0.5pt solid var(--rule); }
-.stand p + p { margin-top: 0.085in; }
+/* ---------- Inside: the research areas, two to a panel.
+   Each panel fills its height: spare space is shared between the blocks, never left as one gap. ---------- */
+.inside .panel { gap: 0.16in; }
+.area { display: flex; flex-direction: column; justify-content: space-between; flex: var(--g, 1) 1 auto; gap: 0.1in; }
+.area + .area { padding-top: 0.16in; border-top: 0.5pt solid var(--rule); }
+.area .pair { margin-top: 0; }
+.stand { gap: 0.06in; }
+.stand h3 { margin-bottom: 0; }
 </style>
 </head>
 <body>
@@ -76,29 +88,47 @@ p + p { margin-top: 0.07in; }
 <main class="page outside" data-page>
 
   <section class="panel flap">
-    <p>Independent research, done alongside commercial restoration work in London, into what open-weight AI models can do for film restoration, and how far those models can be trusted.</p>
-    <p>If you think about it, digital restoration was never really about recovery. The usual tools copy information from the frames around the damage and mask it. These models can put back what was actually lost, and that is new. It is also where the risk is.</p>
-    <p>So the rule is the same in every area: start from the scan, keep its picture, use a model only for what is missing, and write down what the model did.</p>
+    <div>
+      <h3>What is new</h3>
+      <p>Digital restoration tools work by copying. They take picture from the frames around the damage and mask it. Two or three frames is about the limit of what they can interpolate.</p>
+      <p>When the color has faded in every frame, or fifteen frames are gone, there is nothing left to copy. Open-weight image and video models can put back what was actually lost.</p>
+    </div>
     <div class="stack" style="--ar: 628 / 360">
       <div class="pic"><img src="assets/ex-ballroom-source.jpg" alt="Obsession trailer, a couple dancing in a ballroom, the scan faded to solid red"></div>
       <div class="pic"><img src="assets/ex-ballroom-result.jpg" alt="The same frame with its color recovered"></div>
       <p class="cap"><em>Obsession</em> (1976), the ballroom. A trailer faded to solid red, 254 frames of dancing and a moving camera.</p>
     </div>
+    <div>
+      <h3>The risk, and the rule</h3>
+      <p>When it works, a healed frame cannot be told from the film. So the rule is the same in every area. Start from the scan. Keep its picture. Use a model only for what is missing. Write down what the model did.</p>
+      <p>Nothing is automatic. Every result is reviewed at full size, and every example has a record of its source, models and settings.</p>
+    </div>
   </section>
 
   <section class="panel back">
-    <div class="run">
+    <div>
       <h3>Run it yourself</h3>
-      <p>Every workflow is published laid out with notes, so you can read it node by node and see what each step is supposed to do.</p>
-      <p><b>Still frames.</b> An NVIDIA card with 8 GB of VRAM or more. Under a minute a frame.</p>
-      <p><b>Whole shots.</b> 16 GB or more, and 24 or 32 GB for MiniMax H3. 20 to 45 minutes for 124 frames.</p>
-      <p><b>Software.</b> ComfyUI, with its built-in nodes only.</p>
+      <p>Start with one frame, the one on the cover. It is the first step of every color recovery shot.</p>
+      <div class="kit">
+        <figure><div class="pic"><img src="assets/kit-source.jpg" alt="The kit's test frame: Counter Attack, the waterfront, faded to red"></div><figcaption><b>1</b> Source frame</figcaption></figure>
+        <figure><div class="pic"><img src="assets/kit-chart.png" alt="A softly blurred color chart"></div><figcaption><b>2</b> Color chart</figcaption></figure>
+        <figure><div class="pic"><img src="assets/kit-edges.png" alt="The edge map of the test frame, white lines on black"></div><figcaption><b>3</b> Edge map</figcaption></figure>
+        <figure><div class="pic"><img src="assets/kit-result.jpg" alt="The result: the model's color on the scan's own brightness"></div><figcaption><b>Result</b>, the color on the scan’s own brightness</figcaption></figure>
+      </div>
     </div>
+    <ol class="steps">
+      <li>Install ComfyUI on a computer with an NVIDIA card, 8 GB of VRAM or more. No custom nodes are needed.</li>
+      <li>Download the single-frame kit from the site, and the four model files it lists, about 31 GB.</li>
+      <li>Open the graph, load the three images and run. A frame takes under a minute.</li>
+      <li>For your own frame, keep the chart and use the Detect edges node in the graph.</li>
+      <li>Compare the result with the scan at full size. Look for a changed face, an object that was not there, color crossing an edge.</li>
+    </ol>
+    <p><b>Whole shots</b> need 16 GB or more, 24 or 32 GB for MiniMax H3, and 20 to 45 minutes for 124 frames. Those kits are on the site too.</p>
     <div class="qr">
       <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
       <p><span class="url">fabiocolor.github.io/<br>experimental-film-<br>restoration-ml</span><br>info@fabiocolor.com</p>
     </div>
-    <p class="sources"><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Obsession</em> (1976) and <em>Juggernaut</em> (1974), trailers, archive.org; <em>Candy Candy</em> (1976); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); flute players, Wong Rengifo collection; <em>El Tinterillo</em> (16mm print); <em>The General</em> (1926).</p>
+    <p class="sources"><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Obsession</em> (1976) and <em>Juggernaut</em> (1974), trailers, archive.org; <em>Candy Candy</em> (1976); <em>Knights of the Trail</em>, courtesy of the George Eastman Museum; flute players, Wong Rengifo collection; <em>El Tinterillo</em> (16mm print); <em>The General</em> (1926).</p>
   </section>
 
   <section class="panel cover">
@@ -107,8 +137,8 @@ p + p { margin-top: 0.07in; }
     <p class="byline"><b>Fabio P. Bedoya Huerta</b>Independent research in film restoration</p>
     <p class="rule">Whatever survives in the film<br>is evidence. The models only<br>fill what is lost.</p>
     <div class="stack">
-      <div class="pic"><img src="assets/ex-waterfront-source.jpg" alt="Counter Attack, a group on the waterfront, the scan faded to red"></div>
-      <div class="pic"><img src="assets/ex-waterfront-result.jpg" alt="The same frame with its color recovered"></div>
+      <div class="pic"><img src="assets/kit-source.jpg" alt="Counter Attack, a group on the waterfront, the scan faded to red"></div>
+      <div class="pic"><img src="assets/kit-result.jpg" alt="The same frame with its color recovered"></div>
       <p class="cap"><em>Counter Attack</em> (1976), the waterfront.</p>
     </div>
   </section>
@@ -118,79 +148,106 @@ p + p { margin-top: 0.07in; }
 <main class="page inside" data-page>
 
   <section class="panel">
-    <div class="area">
-      <h3>Faded Color Recovery</h3>
-      <p>When the faded scan is all that survives. The color is rebuilt from the film itself and carried through whole shots, pans, crowds, dancing and all, while every frame keeps the scan’s own brightness, grain and resolution.</p>
-      <div class="pair">
-        <div class="pic"><img src="assets/ex-quarry-source.jpg" alt="Counter Attack, a rally at a quarry, the scan faded to red"></div>
-        <div class="pic"><img src="assets/ex-quarry-result.jpg" alt="The same frame with its color recovered"></div>
+    <div class="area" style="--g: 2">
+      <div>
+        <h3>Faded Color Recovery</h3>
+        <p>When the faded scan is all that survives. The color is rebuilt from the film itself and carried through whole shots, pans, crowds, dancing and all, while every frame keeps the scan’s own brightness, grain and resolution.</p>
       </div>
-      <p class="cap"><em>Counter Attack</em> (1976), the quarry. 681 frames, six sections, one color.</p>
-      <div class="pair" style="--ar: 1280 / 972">
-        <div class="pic"><img src="assets/ex-juggernaut-source.jpg" alt="Juggernaut trailer, a crowded auditorium, faded to magenta"></div>
-        <div class="pic"><img src="assets/ex-juggernaut-result.jpg" alt="The same frame with its color recovered"></div>
-      </div>
-      <p class="cap"><em>Juggernaut</em> (1974), trailer. One frame, the color on the scan’s own brightness and detail.</p>
+      <figure>
+        <div class="pair">
+          <div class="pic"><img src="assets/ex-quarry-source.jpg" alt="Counter Attack, a rally at a quarry, the scan faded to red"></div>
+          <div class="pic"><img src="assets/ex-quarry-result.jpg" alt="The same frame with its color recovered"></div>
+        </div>
+        <p class="cap"><em>Counter Attack</em> (1976), the quarry. 681 frames, six sections, one color.</p>
+      </figure>
+      <figure>
+        <div class="pair" style="--ar: 1280 / 972">
+          <div class="pic"><img src="assets/ex-juggernaut-source.jpg" alt="Juggernaut trailer, a crowded auditorium, faded to magenta"></div>
+          <div class="pic"><img src="assets/ex-juggernaut-result.jpg" alt="The same frame with its color recovered"></div>
+        </div>
+        <p class="cap"><em>Juggernaut</em> (1974), trailer. One frame, the color on the scan’s own brightness and detail.</p>
+      </figure>
     </div>
     <div class="area">
-      <h3>Temporal CbCr</h3>
-      <p>When something with the color still survives: a DVD, a telecine, an overlapping negative, or a set of reviewed frames. A small model learns the color of that one shot in about 90 seconds and carries it through every frame.</p>
-      <div class="pair" style="--ar: 554 / 430">
-        <div class="pic"><img src="assets/ex-candy-source.jpg" alt="Candy Candy opening titles, a 16mm print faded to pink"></div>
-        <div class="pic"><img src="assets/ex-candy-result.jpg" alt="The same frame with the color learned from a DVD"></div>
+      <div>
+        <h3>Temporal CbCr</h3>
+        <p>When something with the color still survives: a DVD, a telecine, an overlapping negative, or a set of reviewed frames. A small model learns the color of that one shot in about 90 seconds and carries it through every frame.</p>
       </div>
-      <p class="cap"><em>Candy Candy</em> (1976), a 16mm print faded to pink. The color learned from a PAL DVD, the detail the print’s.</p>
-    </div>
-  </section>
-
-  <section class="panel">
-    <div class="area">
-      <h3>Diffusion Healing</h3>
-      <p>Nitrate decay, a gap of fifteen frames, emulsion breaking up. Far beyond what Phoenix or DIAMANT can interpolate. Everything that survives is used first, a video model generates only the missing picture, and every generated pixel is on record.</p>
-      <div class="pair" style="--ar: 960 / 698">
-        <div class="pic"><img src="assets/fdo-source-1948.jpg" alt="Fatty's Day Off, a nitrate frame almost entirely lost to decay"></div>
-        <div class="pic"><img src="assets/fdo-rebuilt-1948.jpg" alt="The same frame healed: a man and a woman by a post on a beach"></div>
-      </div>
-      <p class="cap"><em>Fatty’s Day Off</em> (1913), nitrate. Decay took about 90% of this frame.</p>
-    </div>
-    <div class="area">
-      <h3>Diffusion Full Reconstruction</h3>
-      <p>For films where every frame is damaged and normal tools have nothing clean to borrow from. A video model rebuilds the picture from what survives, shot after shot. The result is called what it is: a reconstruction, with a synthetic quality the film never had.</p>
-      <div class="pair" style="--ar: 768 / 560">
-        <div class="pic"><img src="assets/ex-wong-source.jpg" alt="Flute players and a drummer, 16mm, the emulsion breaking up across the frame"></div>
-        <div class="pic"><img src="assets/ex-wong-result.jpg" alt="The same frame rebuilt"></div>
-      </div>
-      <p class="cap">Flute players, 16mm, Wong Rengifo collection. The emulsion breaking up across the whole frame.</p>
-      <div class="pair" style="--ar: 560 / 384">
-        <div class="pic"><img src="assets/ex-tinterillo-fg02-source.jpg" alt="El Tinterillo, a young man in a doorway, the damaged 16mm print"></div>
-        <div class="pic"><img src="assets/ex-tinterillo-fg02-result.jpg" alt="The same frame rebuilt"></div>
-      </div>
-      <p class="cap"><em>El Tinterillo</em>, 16mm. The damaged print, and the shot rebuilt.</p>
+      <figure>
+        <div class="pair" style="--ar: 554 / 430">
+          <div class="pic"><img src="assets/ex-candy-source.jpg" alt="Candy Candy opening titles, a 16mm print faded to pink"></div>
+          <div class="pic"><img src="assets/ex-candy-result.jpg" alt="The same frame with the color learned from a DVD"></div>
+        </div>
+        <p class="cap"><em>Candy Candy</em> (1976), a 16mm print faded to pink. The color learned from a PAL DVD, the detail the print’s.</p>
+      </figure>
     </div>
   </section>
 
   <section class="panel">
     <div class="area">
-      <h3>Black-and-White Colorization</h3>
-      <p>Color for films shot in black and white, fitted to the stock that recorded them, so that the grays on the film are exactly what that stock would have seen of the color. The picture is untouched. The palettes are an interpretation.</p>
-      <div class="pair">
-        <div class="pic"><img src="assets/ex-general-garden-source.jpg" alt="The General, a woman reading in a garden, black and white"></div>
-        <div class="pic"><img src="assets/ex-general-garden-result.jpg" alt="The same frame with color added"></div>
+      <div>
+        <h3>Diffusion Healing</h3>
+        <p>Nitrate decay, or a gap of fifteen frames: far beyond what Phoenix or DIAMANT can interpolate. Everything that survives is used first, a video model generates only the missing picture, and every generated pixel is on record.</p>
       </div>
-      <p class="cap"><em>The General</em> (1926), Annabelle in the garden.</p>
-      <div class="pair">
-        <div class="pic"><img src="assets/ex-general-train-source.jpg" alt="The General, a locomotive below pine trees, black and white"></div>
-        <div class="pic"><img src="assets/ex-general-train-result.jpg" alt="The same frame with color added"></div>
-      </div>
-      <p class="cap"><em>The General</em> (1926), the locomotive below the pines.</p>
+      <figure>
+        <div class="pair" style="--ar: 640 / 488">
+          <div class="pic"><img src="assets/ex-knights-826-source.jpg" alt="Knights of the Trail, a cowboy at a table, the right half of the nitrate frame lost to decay"></div>
+          <div class="pic"><img src="assets/ex-knights-826-result.jpg" alt="The same frame healed"></div>
+        </div>
+        <p class="cap"><em>Knights of the Trail</em>, nitrate, frame 826, the worst of the shot. The cowboy is the film’s. The wall, door and table are generated. Courtesy of the George Eastman Museum.</p>
+      </figure>
     </div>
-    <div class="area stand">
+    <div class="area" style="--g: 2">
+      <div>
+        <h3>Diffusion Full Reconstruction</h3>
+        <p>For films where every frame is damaged and normal tools have nothing clean to borrow from. A video model rebuilds the picture from what survives, shot after shot. The result is called what it is: a reconstruction, with a synthetic quality the film never had.</p>
+      </div>
+      <figure>
+        <div class="pair" style="--ar: 768 / 560">
+          <div class="pic"><img src="assets/ex-wong-source.jpg" alt="Flute players and a drummer, 16mm, the emulsion breaking up across the frame"></div>
+          <div class="pic"><img src="assets/ex-wong-result.jpg" alt="The same frame rebuilt"></div>
+        </div>
+        <p class="cap">Flute players, 16mm, Wong Rengifo collection. The emulsion breaking up across the whole frame.</p>
+      </figure>
+      <figure>
+        <div class="pair" style="--ar: 560 / 384">
+          <div class="pic"><img src="assets/ex-tinterillo-fg02-source.jpg" alt="El Tinterillo, a young man in a doorway, the damaged 16mm print"></div>
+          <div class="pic"><img src="assets/ex-tinterillo-fg02-result.jpg" alt="The same frame rebuilt"></div>
+        </div>
+        <p class="cap"><em>El Tinterillo</em>, 16mm. The damaged print, and the shot rebuilt.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="area" style="--g: 2">
+      <div>
+        <h3>Black-and-White Colorization</h3>
+        <p>There was never any color on these films, so nothing here is recovered. Every color is an informed guess. The film stock informs it: orthochromatic and panchromatic stocks turn colors into different grays, and that narrows which colors are plausible. The picture is untouched.</p>
+      </div>
+      <figure>
+        <div class="pair">
+          <div class="pic"><img src="assets/ex-general-garden-source.jpg" alt="The General, a woman reading in a garden, black and white"></div>
+          <div class="pic"><img src="assets/ex-general-garden-result.jpg" alt="The same frame with color added"></div>
+        </div>
+        <p class="cap"><em>The General</em> (1926), Annabelle in the garden.</p>
+      </figure>
+      <figure>
+        <div class="pair">
+          <div class="pic"><img src="assets/ex-general-train-source.jpg" alt="The General, a locomotive below pine trees, black and white"></div>
+          <div class="pic"><img src="assets/ex-general-train-result.jpg" alt="The same frame with color added"></div>
+        </div>
+        <p class="cap"><em>The General</em> (1926), the locomotive below the pines.</p>
+      </figure>
+    </div>
+    <div class="area stand" style="--g: 5">
       <h3>Where things stand</h3>
       <p>These are research results and open questions. A shot that works is not yet a default for new footage.</p>
-      <p>The video models see a reduced picture, about 768 × 576 and ten seconds at a time.</p>
+      <p>The video models see a reduced picture, about 768 × 576 and ten seconds at a time. The pass at the scan’s full resolution is a separate step.</p>
+      <p>In the reconstructed shots, small faces and lip movement are still unresolved.</p>
+      <p>Fast, thin movement, a hand or a drumstick, is still better kept from the film than generated.</p>
       <p>Color is an interpretation unless surviving evidence confirms it.</p>
-      <p>There is no free compute. A local card costs money up front and electricity after.</p>
-      <p>And none of it is one click.</p>
+      <p>None of it is one click. It is closer to a VFX job done case by case than to a filter.</p>
     </div>
   </section>
 

@@ -670,21 +670,6 @@
    "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
   },
   {
-   "asset": "assets/ex-waterfront-source.jpg",
-   "title": "Counter Attack (1976), the waterfront",
-   "role": "source, Faded Color Recovery",
-   "input": "docs/images_kebab/examples/counter-attack-waterfront-b-source.jpg",
-   "input_sha256": "a414e332a4318da261e437db039892be7d33e82c1a0fe2268159dbe477c7989b",
-   "derivation": "copied unchanged",
-   "print_dimensions_px": [
-    1280,
-    960
-   ],
-   "sha256": "a414e332a4318da261e437db039892be7d33e82c1a0fe2268159dbe477c7989b",
-   "approval": "Published on the research site (this repository, docs/); no new inference",
-   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
-  },
-  {
    "asset": "assets/ex-quarry-source.jpg",
    "title": "Counter Attack (1976), the quarry",
    "role": "source, Faded Color Recovery",
@@ -788,21 +773,6 @@
    "sha256": "54f2b51ebdbbecb474a2117f15b5d5a9f5bd694d999a6a9b87ad99d33f51b14d",
    "approval": "Published on the research site (this repository, docs/); no new inference",
    "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
-  },
-  {
-   "asset": "assets/ex-waterfront-result.jpg",
-   "title": "Counter Attack (1976), the waterfront",
-   "role": "result, Faded Color Recovery",
-   "input": "docs/images_kebab/examples/counter-attack-waterfront-b-result.jpg",
-   "input_sha256": "7249bc743cc22d6cbc6930281c5ce29e61f3f1dc18995e1f3d48c5db9384f844",
-   "derivation": "copied unchanged",
-   "print_dimensions_px": [
-    1280,
-    960
-   ],
-   "sha256": "7249bc743cc22d6cbc6930281c5ce29e61f3f1dc18995e1f3d48c5db9384f844",
-   "approval": "Published on the research site (this repository, docs/); no new inference",
-   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
   },
   {
    "asset": "assets/ex-quarry-result.jpg",
@@ -910,40 +880,6 @@
    "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
   },
   {
-   "asset": "assets/fdo-source-1948.jpg",
-   "title": "Fatty's Day Off (Keystone, 1913)",
-   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-   "role": "original nitrate scan; 91.1% of the frame is inside the repair support",
-   "stream_frame_number": 1948,
-   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1948.png",
-   "input_sha256": "7d4f4d5f8092c7110d8ef35b399d55cfef61f8200f1832c44ab9708653e3ab84",
-   "derivation": "grayscale, resized to 960 px wide, JPEG q92",
-   "print_dimensions_px": [
-    960,
-    698
-   ],
-   "sha256": "81ce7dc55443cfa6a56caca33dbfe2fca4cdacedd332b1128be32e29ba9cb6d9",
-   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37); same approved test as frames 1962 and 1946, a frame not shown before",
-   "publication": "US work published 1913 (public domain by date); Fabio 2026-11-27: no further clearance needed. Added to the tri-fold 2026-11-29, pending his review"
-  },
-  {
-   "asset": "assets/fdo-rebuilt-1948.jpg",
-   "title": "Fatty's Day Off (Keystone, 1913)",
-   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
-   "role": "healed frame",
-   "stream_frame_number": 1948,
-   "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/375c1225b4e54488ba779436f5176c7b/final_1948.png",
-   "input_sha256": "f275bd25bc4d179fef585c7870da587de672c68db9d7d01d55fddb1c3f34b075",
-   "derivation": "grayscale, resized to 960 px wide, JPEG q92",
-   "print_dimensions_px": [
-    960,
-    698
-   ],
-   "sha256": "da332cf03d7210bfad515ef29d808ec445654de5c3c55c19fb3e41d8afd05b37",
-   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37); same approved test as frames 1962 and 1946, a frame not shown before",
-   "publication": "US work published 1913 (public domain by date); Fabio 2026-11-27: no further clearance needed. Added to the tri-fold 2026-11-29, pending his review"
-  },
-  {
    "asset": "assets/ex-juggernaut-source.jpg",
    "title": "Juggernaut (1974) trailer, the auditorium",
    "role": "source, Faded Color Recovery (single frame)",
@@ -972,6 +908,98 @@
    "sha256": "44e9352ae3d842aa163185e842b1e570e19743264ddb0a09f7afb6a86c70e8f9",
    "approval": "Published on the research site (this repository, docs/); no new inference",
    "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; trailer reel scan from archive.org. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-knights-826-source.jpg",
+   "title": "Knights of the Trail, nitrate, frame 826",
+   "role": "source, Diffusion Healing",
+   "input": "docs/images_kebab/examples/knights-of-the-trail-gap826-source.jpg",
+   "input_sha256": "1fed8d8551040dea6e5579f56bfe9ee4087e57bc69e2979b6b6e1a96dc1a13ed",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    640,
+    488
+   ],
+   "sha256": "1fed8d8551040dea6e5579f56bfe9ee4087e57bc69e2979b6b6e1a96dc1a13ed",
+   "approval": "Published on the research site (this repository, docs/); no new inference. Fabio chose Knights of the Trail for the tri-fold on 2026-11-29, lifting the earlier exclusion for the tri-fold only",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review",
+   "credit": "Courtesy of the George Eastman Museum"
+  },
+  {
+   "asset": "assets/ex-knights-826-result.jpg",
+   "title": "Knights of the Trail, nitrate, frame 826",
+   "role": "result, Diffusion Healing",
+   "input": "docs/images_kebab/examples/knights-of-the-trail-gap826-result.jpg",
+   "input_sha256": "daa5667bf0106b2c3582e4e607d9ff09e8f5f19e38e813fc49eaf64b7aff2723",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    640,
+    488
+   ],
+   "sha256": "daa5667bf0106b2c3582e4e607d9ff09e8f5f19e38e813fc49eaf64b7aff2723",
+   "approval": "Published on the research site (this repository, docs/); no new inference. Fabio chose Knights of the Trail for the tri-fold on 2026-11-29, lifting the earlier exclusion for the tri-fold only",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review",
+   "credit": "Courtesy of the George Eastman Museum"
+  },
+  {
+   "asset": "assets/kit-source.jpg",
+   "title": "Counter Attack (1976), the waterfront, frame 7",
+   "role": "single-frame kit test frame; cover and back panel",
+   "input": "docs/images_kebab/examples/counter-attack-waterfront-f007-source.jpg",
+   "input_sha256": "4bc81cd97299e4c32554c0cec0456db449da4ee02ecd577162672942a6db493c",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "4bc81cd97299e4c32554c0cec0456db449da4ee02ecd577162672942a6db493c",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/kit-result.jpg",
+   "title": "Counter Attack (1976), the waterfront, frame 7",
+   "role": "single-frame kit published composite; cover and back panel",
+   "input": "docs/images_kebab/examples/counter-attack-waterfront-f007-result.jpg",
+   "input_sha256": "e2c790fc27a3915a3a045e56a9e5d26a5c8f4b04f9b72fa76f592684843fc282",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "e2c790fc27a3915a3a045e56a9e5d26a5c8f4b04f9b72fa76f592684843fc282",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/kit-chart.png",
+   "title": "Color chart",
+   "role": "single-frame kit input 2",
+   "input": "docs/downloads/colour-recovery-single-frame/example/chart.png",
+   "input_sha256": "d1718cfe9837039a5ef38d2e0db2de030986345ffed85b0f338eeee62edd24cd",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    333,
+    238
+   ],
+   "sha256": "d1718cfe9837039a5ef38d2e0db2de030986345ffed85b0f338eeee62edd24cd",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/kit-edges.png",
+   "title": "Edge map of the kit test frame",
+   "role": "single-frame kit input 3",
+   "input": "docs/downloads/colour-recovery-single-frame/example/control.png",
+   "input_sha256": "c0ab9ea03e17c0dbfd411dda7a75d3ee636e9c23f0f651c15d4151af00394b12",
+   "derivation": "grayscale, lines thickened (5 px maximum filter) so they survive print, resized to 960 x 720",
+   "print_dimensions_px": [
+    960,
+    720
+   ],
+   "sha256": "d136a6db9d1dd322bd8094b1bb6728a4acf240b9e6af474f4d14040a9a0a52f1",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
   }
  ],
  "process_layout_2026-11-29": "Poster uses: rep-*, step-2-chart, shot-*, stairs-*, fdo-source/mask/healed-1962, fdo-source-1946, fdo-rebuilt-1946, gap-before, gap-after, pp-pose-031, pp-rebuilt-031. Other files in assets/ are from earlier layouts and are not on the poster.",
