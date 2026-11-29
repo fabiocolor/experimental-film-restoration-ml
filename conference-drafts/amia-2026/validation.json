@@ -194,62 +194,62 @@
         {
           "src": "assets/fdo-source-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 197.7,
-          "effectivePpiY": 191.8
+          "effectivePpiX": 271.8,
+          "effectivePpiY": 263.6
         },
         {
           "src": "assets/fdo-mask-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 197.7,
-          "effectivePpiY": 191.8
+          "effectivePpiX": 271.8,
+          "effectivePpiY": 263.6
         },
         {
           "src": "assets/fdo-healed-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 197.7,
-          "effectivePpiY": 191.8
+          "effectivePpiX": 271.8,
+          "effectivePpiY": 263.6
         },
         {
           "src": "assets/fdo-source-1946.jpg",
           "loaded": true,
-          "naturalWidth": 880,
-          "naturalHeight": 640,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 169.9,
-          "effectivePpiY": 164.7
+          "effectivePpiX": 271.8,
+          "effectivePpiY": 263.6
         },
         {
           "src": "assets/fdo-rebuilt-1946.jpg",
           "loaded": true,
-          "naturalWidth": 880,
-          "naturalHeight": 640,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 169.9,
-          "effectivePpiY": 164.7
+          "effectivePpiX": 271.8,
+          "effectivePpiY": 263.6
         },
         {
           "src": "assets/gap-before.jpg",
@@ -278,26 +278,26 @@
         {
           "src": "assets/pp-pose-031.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
+          "naturalWidth": 1554,
+          "naturalHeight": 1135,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 212.3,
-          "effectivePpiY": 206.7
+          "effectivePpiX": 300,
+          "effectivePpiY": 292.1
         },
         {
           "src": "assets/pp-rebuilt-031.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
+          "naturalWidth": 1554,
+          "naturalHeight": 1135,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 212.3,
-          "effectivePpiY": 206.7
+          "effectivePpiX": 300,
+          "effectivePpiY": 292.1
         },
         {
           "src": "assets/qr-site.svg",
@@ -312,14 +312,14 @@
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 3000297,
+      "print_pdf_bytes": 4030300,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 970911,
-      "pdf_sha256": "1418ae56b6d9ad8d899991cda62fbb80e72d20abaced0e2ac6cec4bfe8be77c6"
+      "pdf_bytes": 970270,
+      "pdf_sha256": "78f75108eb0ff966486c181d73c4018f968750b8f972eca1e95a5fe9fb4fab50"
     },
     "handout": {
       "width": 816,
@@ -514,62 +514,62 @@
         {
           "src": "assets/fdo-source-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1176.9,
-          "effectivePpiY": 1141.8
+          "effectivePpiX": 1618.2,
+          "effectivePpiY": 1569.3
         },
         {
           "src": "assets/fdo-mask-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1176.9,
-          "effectivePpiY": 1141.8
+          "effectivePpiX": 1618.2,
+          "effectivePpiY": 1569.3
         },
         {
           "src": "assets/fdo-healed-1962.jpg",
           "loaded": true,
-          "naturalWidth": 1024,
-          "naturalHeight": 745,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1176.6,
-          "effectivePpiY": 1141.5
+          "effectivePpiX": 1617.9,
+          "effectivePpiY": 1568.9
         },
         {
           "src": "assets/fdo-source-1946.jpg",
           "loaded": true,
-          "naturalWidth": 880,
-          "naturalHeight": 640,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1011.4,
-          "effectivePpiY": 980.8
+          "effectivePpiX": 1618.2,
+          "effectivePpiY": 1569.3
         },
         {
           "src": "assets/fdo-rebuilt-1946.jpg",
           "loaded": true,
-          "naturalWidth": 880,
-          "naturalHeight": 640,
+          "naturalWidth": 1408,
+          "naturalHeight": 1024,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1011.4,
-          "effectivePpiY": 980.8
+          "effectivePpiX": 1618.2,
+          "effectivePpiY": 1569.3
         },
         {
           "src": "assets/gap-before.jpg",
@@ -598,26 +598,26 @@
         {
           "src": "assets/pp-pose-031.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
+          "naturalWidth": 1554,
+          "naturalHeight": 1135,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1264.2,
-          "effectivePpiY": 1230.6
+          "effectivePpiX": 1786,
+          "effectivePpiY": 1739.4
         },
         {
           "src": "assets/pp-rebuilt-031.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
+          "naturalWidth": 1554,
+          "naturalHeight": 1135,
           "renderedInches": [
             0.87,
             0.653
           ],
-          "effectivePpiX": 1264.2,
-          "effectivePpiY": 1230.6
+          "effectivePpiX": 1786,
+          "effectivePpiY": 1739.4
         },
         {
           "src": "assets/qr-kits.svg",
@@ -661,8 +661,8 @@
         792.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 546741,
-      "pdf_sha256": "0416e5d03a37c4778058896a18664846eeaf0c2b78fe4cd980b00dfa0d2637ea"
+      "pdf_bytes": 546539,
+      "pdf_sha256": "2ea414edab2ed11afb9b7e999f704b4f10cf53633e7f8d897c2d2da6311962cb"
     }
   },
   "chromium_version": "155.0.8059.84"

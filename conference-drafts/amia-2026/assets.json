@@ -52,12 +52,13 @@
     1024
    ],
    "print_dimensions_px": [
-    1024,
-    745
+    1408,
+    1024
    ],
-   "sha256": "9cab9315beafbd4c4cdb41d233f2a60d6af658058da8bc23970bf2d0dcbde957",
+   "sha256": "9876a03fbf9b9303bc1842afc013a31af68a26dcb7c8cc948218018089eb1ac0",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, native 1408 x 1024. Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/fdo-healed-1962.jpg",
@@ -72,12 +73,13 @@
     1024
    ],
    "print_dimensions_px": [
-    1024,
-    745
+    1408,
+    1024
    ],
-   "sha256": "66e22ca30364d5489a59f6fdc1c1ac68bf9ce2d1121e702179d4d87cddeebc24",
+   "sha256": "40458b65f2d49fd7dace110e45db00edfaae9179d31a928053f5a30d620fdad8",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, native 1408 x 1024. Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/fdo-mask-1962.jpg",
@@ -92,12 +94,13 @@
     1024
    ],
    "print_dimensions_px": [
-    1024,
-    745
+    1408,
+    1024
    ],
-   "sha256": "b5fa1bd4561adc58aafd00649977cc1698b4bc6aac24d2a64bcc07b04b511d22",
+   "sha256": "6d8a9d409952c3d46ea1aabaa1999def1e3e3e27f2eb85eaf9cb6fce57e4d02d",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, native 1408 x 1024; overlay rebuilt as the healed frame with 56% #C93B2B inside the repair mask, matching the 27 Nov still. Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/tint-source-080.jpg",
@@ -216,12 +219,13 @@
     1024
    ],
    "print_dimensions_px": [
-    880,
-    640
+    1408,
+    1024
    ],
-   "sha256": "ceeffd6894bb6325116021033def301f70a9616190f7112ca8e3822635ff97fa",
+   "sha256": "19659778c600b2bfe07363be08e984526fd47419c5e7bb49534305fce3cc6baa",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, native 1408 x 1024. Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/fdo-rebuilt-1946.jpg",
@@ -236,12 +240,13 @@
     1024
    ],
    "print_dimensions_px": [
-    880,
-    640
+    1408,
+    1024
    ],
-   "sha256": "6d5823371a1b75823d3313ee0cd84215c6178b0a7ffc6522cf0d661ec32c17e5",
+   "sha256": "6059d60453ce13b0e788bd3cb37fca073b27fb04f11da6e34bf136a24d8d1c34",
    "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37, rev 1, zero annotations); 100% local Qwen Image Edit 2511 + Wan 2.1 VACE 14B",
-   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation"
+   "publication": "US work published 1913 (public domain by date); LAC exhibition clearance flagged for Fabio's confirmation",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, native 1408 x 1024. Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/pp-held-031.jpg",
@@ -278,12 +283,13 @@
     2160
    ],
    "print_dimensions_px": [
-    1100,
-    803
+    1554,
+    1135
    ],
-   "sha256": "5d848189fef57e7284a0ff928131588f0a1a2d57769ba180477763a46df6dd59",
+   "sha256": "1462f33b20fd0ff56444735e1782c2ce75dca4364f00eb227e7232748c74b8ef",
    "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
-   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, 1554 px wide (300 ppi at the printed size). Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/pp-rebuilt-031.jpg",
@@ -299,12 +305,13 @@
     2160
    ],
    "print_dimensions_px": [
-    1100,
-    803
+    1554,
+    1135
    ],
-   "sha256": "6d78884eac67c43ebecd3d21e146a5a6b9b3603cd9b59db66d807e326ac030d9",
+   "sha256": "920c86df490f4f136166659fa944d31d8ed7cdcb495115fad02af7d2f2939e01",
    "approval": "PP-SYNTH-013 B approved 2026-09-22 (Hub d19e4028); gap = window frames 24-38 (15 frames); research test, not the StudioCanal master",
-   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27"
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio: no further clearance needed for AMIA, 2026-11-27",
+   "print_export": "Re-exported from the same master on 2026-11-29 for the print copy: JPEG q92, 1554 px wide (300 ppi at the printed size). Same frame and crop as the still Fabio approved."
   },
   {
    "asset": "assets/fdo-source-1944.jpg",

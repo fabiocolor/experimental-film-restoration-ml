@@ -128,9 +128,9 @@ Every tile prints at 5.18 × 3.89 in.
 | `shot-model`, `shot-color` | 768 | **148** |
 | `stairs-16mm`, `stairs-telecine`, `stairs-hybrid` | 1100 | 212 |
 | `stairs-reference`, `stairs-result` | 576 | **111** |
-| `fdo-source-1962`, `fdo-mask-1962`, `fdo-healed-1962` | 1024 | 198 |
-| `fdo-source-1946`, `fdo-rebuilt-1946` | 880 | 170 |
-| `gap-before`, `gap-after`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
+| `fdo-source-1962`, `fdo-mask-1962`, `fdo-healed-1962`, `fdo-source-1946`, `fdo-rebuilt-1946` | 1408 | 272 |
+| `gap-before`, `gap-after` | 1100 | 212 |
+| `pp-pose-031`, `pp-rebuilt-031` | 1554 | 300 |
 
 **Below 150 ppi:**
 
@@ -138,7 +138,7 @@ Every tile prints at 5.18 × 3.89 in.
 - The video model's frames, 148 ppi. 768 × 576 is the size the model works at.
 - The *El Tinterillo* reference and result, 111 ppi. The approved result exists only at 768 × 432. It was 72 ppi in the last layout.
 
-For the FedEx copy, `fdo-*` and `pp-*` are still the q64–72 files made on 27 Nov. Re-export them from the masters before printing.
+**Print stills, 29 Nov.** After the poster was approved, the *Fatty's Day Off* stills and the *Poison Pen* movement and generated frames were exported again from the same masters at JPEG q92 (they were q64–72). Same frames and crops; the rebuilt poster preview matches the approved one. `poster-print.pdf` is now about 4.0 MB.
 
 ## Open questions for Fabio
 
