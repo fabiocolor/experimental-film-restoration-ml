@@ -16,7 +16,7 @@ Fabio's notes on `68937a3`:
 6. The wording should follow his talks and the `fabio-voice` skill. **The copy is his slide and abstract lines**, shortened, with US spelling.
 7. Since the laptop will play the before and after, the poster should show the processes instead. **The four before/after examples became five process rows.**
 
-**First person.** The brief of 27 Nov said no first person. His slides and the submitted abstract use "I" and "my", and he asked for his talk language, so three lines keep it ("I create one", "a year of my tests", "give us a way"). Easy to turn back if he prefers.
+**First person.** Three lines kept "I", "my" and "us" from his slides until the fifth pass. He asked for a neutral voice on the poster, so they are gone (see below).
 
 ## Second pass, 29 Nov (his notes on `3eab998`)
 
@@ -46,6 +46,10 @@ Fabio's notes on `68937a3`:
 1. The line "The before and after of each shot plays on the laptop." is over-explanation. **Removed.**
 2. The gap tile showed the held frame from the restored master. To show the gap itself, **it is now a black frame**, labelled "The gap: 15 missing frames". `pp-held-031.jpg` is no longer on the poster.
 
+## Fifth pass, 29 Nov (his note on `23a4ab5`)
+
+The opening paragraph should sound neutral on a poster, not like him speaking, and "a year of my tests" does not belong there. **The poster now has no first person**: the paragraph ends "Open-weight models make it possible to approach problems that were not technically or financially feasible before. They work with the scan as it is, as one pipeline on a local machine.", and row 1 says "the first step is to create one".
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
@@ -67,7 +71,7 @@ Fabio's notes on `68937a3`:
 
 | | `fc438dc` | `68937a3` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 515 | about 559 | about 599 |
+| Words on the poster | 515 | about 559 | about 596 |
 | Image area | 39% | 34% | 38% |
 
 Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
@@ -124,7 +128,6 @@ For the FedEx copy, `fdo-*` and `pp-*` are still the q64–72 files made on 27 N
 ## Open questions for Fabio
 
 1. *El Tinterillo*: its year, director or credit line.
-2. First person in three lines: keep or turn back to impersonal?
-3. Nitrate row: no model is named, because the public docs do not say which one made this result.
+2. Nitrate row: no model is named, because the public docs do not say which one made this result.
 
 Resolved 27 Nov 2026 (Fabio): no further clearance needed for *Poison Pen* or *Fatty's Day Off*, including AMIA's online posting; the handout's QR links are final.
