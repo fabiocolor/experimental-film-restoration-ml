@@ -91,7 +91,7 @@ What the tri-fold is now:
 
 **Where the text comes from.** The area paragraphs are the ones on the site's home page (`docs/index.md`), with US spelling. "Where things stand" and the hardware lines are from `docs/research-status.md`. One clause was changed: the site says "for the archives that can't afford the commercial route"; the flap says "for film restoration", because of note 3.
 
-**Stills.** All `ex-*` files are copies of stills already published on the site (`docs/images_kebab/examples`); the two *The General* pairs have the black side bars cropped. `fdo-source-1948` and `fdo-rebuilt-1948` are a new frame from the same approved *Fatty's Day Off* test. *Poison Pen* is not on the tri-fold, so it carries no STUDIOCANAL credit. *Knights of the Trail* is not used.
+**Stills.** All `ex-*` files are copies of stills already published on the site (`docs/images_kebab/examples`); the two *The General* pairs have the black side bars cropped. `fdo-source-1948` and `fdo-rebuilt-1948` are a new frame from the same approved *Fatty's Day Off* test. *Poison Pen* is not on the tri-fold, so it carries no STUDIOCANAL credit. (Superseded by the fourth pass below: *Knights of the Trail* is now used, and the *Fatty's Day Off* frame is gone.)
 
 **Cost, checked 29 Nov.** FedEx's brochure page lists 50 brochures at about $47 to $53. Third-party guides put a single-sided color Letter copy at about $0.60 to $0.80. No official per-copy list was found, so confirm on the order page. FedEx prints uploaded brochure files with a small margin, not to the edge; both layouts keep 0.3 in or more clear on every side.
 
@@ -99,6 +99,33 @@ What the tri-fold is now:
 
 - The approved poster still says "so small archives and nonprofits can use them themselves".
 - The site's home page and "Where things stand" page still say the Comfy Cloud run is planned and not yet tested.
+
+## Handout, fourth pass 29 Nov: his second notes on the tri-fold, then a council review
+
+Fabio's notes on `e9fb5fb`, and what changed:
+
+1. **Flap opener** ("Independent research, done alongside commercial restoration work…") did not say anything a reader needs. **Replaced.** The flap now expands the poster's argument in two blocks, "What is new" and "The risk, and the rule", in the poster's neutral tone, with facts from the site.
+2. **"Run it yourself" wasted space and was boring.** **Rebuilt** as five numbered steps for the single-frame kit, with the kit's three inputs and its result as stills. The kit's test frame is now also the cover frame (*Counter Attack*, waterfront, frame 7).
+3. **Diffusion Healing needed a film that is not on the poster.** Fabio chose *Knights of the Trail* (frame 826, "Courtesy of the George Eastman Museum"), lifting his earlier exclusion for the tri-fold only. *Fatty's Day Off* is no longer on the tri-fold.
+4. **Colorization must read as an informed guess, not a recovery.** **Reworded:** nothing is recovered, every color is an informed guess, the stock narrows which colors are plausible.
+5. **"There is no free compute…"** works as a talking point, not in print. **Removed** from the tri-fold (the approved poster keeps its own version).
+6. **Blank areas inside the panels.** **Closed:** spare space is shared between the blocks of each panel, and "Where things stand" gained two points from the site (small faces and lips; fast, thin movement).
+
+**Council (one pass, on `265a243`).** Gemini 4 Neon and GPT-6.2 Astra each judged the tri-fold "mostly" a good representation of the research and "mostly" a good companion to the poster. Corrections applied after checking them against the site:
+
+- *Candy Candy* was learned in CopyCat in Nuke, not by the 90-second adapter; the caption now says so (both reviewers).
+- *El Tinterillo* FG02 was rebuilt from the print, the telecine and one look reference; caption and sources line now say so.
+- Back panel: 32 GB of RAM, "on a recent card", Python for whole shots, and "on an RTX 5090" for the 20 to 45 minutes.
+- Flap text is the same size as the other panels; the sources line is 7 pt and darker.
+
+Left for Fabio (judgment, not error):
+
+- "put back what was actually lost" on the flap (his own site sentence) reads to one reviewer as claiming generated picture is the original.
+- The cover rule and "None of it is one click" repeat the poster.
+- Balanced-source recovery (*Folgers*) is absent; *Juggernaut* prints dark. One reviewer would swap them.
+- Both colorization pairs are *The General*; one could be another 1920s title.
+- One reviewer wanted "The picture is untouched" cut from colorization. The record for *The General* says the source brightness was kept exactly, so it is true for the stills shown, though the site notes the stock-response route can change brightness.
+- The edge-map still is mostly black at this size.
 
 ## What AMIA asks for
 

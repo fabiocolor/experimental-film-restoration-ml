@@ -319,7 +319,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 970270,
-      "pdf_sha256": "0844ec2562c3b013db1e87193654b49eae513d0d23c88c82b84a62a717a83a7f"
+      "pdf_sha256": "018f25abda08ea3b7127585375b043567bfa71a0d6796cfcec518db84dd50b03"
     },
     "handout": {
       "width": 816,
@@ -638,7 +638,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 507386,
-      "pdf_sha256": "004980f1e529219537c4f2d9d63e0f005dfbee4be1fa82d074f1d503bf7aad36"
+      "pdf_sha256": "c617aae5f239f77b4cc6bc5afe22d5e53310943ed4d99ab16db892fd81c7bda1"
     },
     "brochure": {
       "width": 1056,
@@ -646,9 +646,9 @@
       "scrollWidth": 1056,
       "scrollHeight": 816,
       "outside": [],
-      "minTextPt": 6.6000000000000005,
-      "words": 828,
-      "imageAreaShare": 30.3,
+      "minTextPt": 6.9999975,
+      "words": 864,
+      "imageAreaShare": 29.6,
       "images": [
         {
           "src": "assets/ex-ballroom-source.jpg",
@@ -680,11 +680,11 @@
           "naturalWidth": 1280,
           "naturalHeight": 960,
           "renderedInches": [
-            1.349,
-            1.012
+            1.219,
+            0.914
           ],
-          "effectivePpiX": 949,
-          "effectivePpiY": 949
+          "effectivePpiX": 1050.1,
+          "effectivePpiY": 1050.3
         },
         {
           "src": "assets/kit-chart.png",
@@ -692,11 +692,11 @@
           "naturalWidth": 333,
           "naturalHeight": 238,
           "renderedInches": [
-            1.349,
-            1.012
+            1.219,
+            0.914
           ],
-          "effectivePpiX": 246.9,
-          "effectivePpiY": 235.3
+          "effectivePpiX": 273.2,
+          "effectivePpiY": 260.4
         },
         {
           "src": "assets/kit-edges.png",
@@ -704,11 +704,11 @@
           "naturalWidth": 960,
           "naturalHeight": 720,
           "renderedInches": [
-            1.349,
-            1.012
+            1.219,
+            0.914
           ],
-          "effectivePpiX": 711.7,
-          "effectivePpiY": 711.8
+          "effectivePpiX": 787.6,
+          "effectivePpiY": 787.7
         },
         {
           "src": "assets/kit-result.jpg",
@@ -716,11 +716,11 @@
           "naturalWidth": 1280,
           "naturalHeight": 960,
           "renderedInches": [
-            1.349,
-            1.012
+            1.219,
+            0.914
           ],
-          "effectivePpiX": 949,
-          "effectivePpiY": 949
+          "effectivePpiX": 1050.1,
+          "effectivePpiY": 1050.3
         },
         {
           "src": "assets/qr-site.svg",
@@ -728,8 +728,8 @@
           "naturalWidth": 155,
           "naturalHeight": 155,
           "renderedInches": [
-            0.95,
-            0.95
+            0.82,
+            0.82
           ],
           "effectivePpiX": null,
           "effectivePpiY": null
@@ -956,8 +956,8 @@
         612.0
       ],
       "pdf_pages": 2,
-      "pdf_bytes": 952163,
-      "pdf_sha256": "f301e64b314483a88f6bd303def67bd33ee008a3e85afc343db9e2fd18e0150e"
+      "pdf_bytes": 951681,
+      "pdf_sha256": "f5bfb89db8559064dcd38cde592b45853b7dbd3c961c7088f95c07eb7746e521"
     }
   },
   "chromium_version": "155.0.8059.84"

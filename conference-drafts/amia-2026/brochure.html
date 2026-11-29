@@ -48,11 +48,10 @@ p + p { margin-top: 0.07in; }
 
 /* ---------- Outside: flap | back | cover ---------- */
 .flap { justify-content: space-between; }
-.flap p { font-size: 9.6pt; line-height: 1.39; }
 .flap .cap { font-size: 7.3pt; line-height: 1.3; margin-top: 0; }
 .cover .cap { margin-top: 0; }
-.back { justify-content: space-between; }
-.kit { display: grid; grid-template-columns: 1fr 1fr; gap: 0.06in 0.07in; margin: 0.1in 0.14in 0; }
+.back { justify-content: space-between; gap: 0.07in; }
+.kit { display: grid; grid-template-columns: 1fr 1fr; gap: 0.06in 0.07in; margin: 0.1in 0.27in 0; }
 .kit figure { min-width: 0; }
 .kit figcaption { font-size: 7.3pt; line-height: 1.3; color: var(--muted); margin-top: 0.03in; }
 .kit figcaption b { color: var(--ink); }
@@ -61,11 +60,11 @@ p + p { margin-top: 0.07in; }
 .steps li + li { margin-top: 0.05in; }
 .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; font-weight: 700; color: var(--accent); }
 .back p b { color: var(--ink); }
-.qr { display: grid; grid-template-columns: 0.95in 1fr; column-gap: 0.16in; align-items: center; }
-.qr img { width: 0.95in; height: 0.95in; display: block; }
-.qr p { font-size: 9.2pt; line-height: 1.45; }
+.qr { display: grid; grid-template-columns: 0.82in 1fr; column-gap: 0.16in; align-items: center; }
+.qr img { width: 0.82in; height: 0.82in; display: block; }
+.qr p { font-size: 9pt; line-height: 1.32; }
 .url { color: var(--link); font-weight: 600; }
-.sources { padding-top: 0.08in; border-top: 0.5pt solid var(--rule); font-size: 6.6pt; line-height: 1.32; color: var(--muted); }
+.sources { padding-top: 0.08in; border-top: 0.5pt solid var(--rule); font-size: 7pt; line-height: 1.32; color: #44484C; }
 .sources b { color: var(--ink); }
 .cover h1 { font-weight: 800; font-size: 21pt; line-height: 1.07; letter-spacing: -0.02em; color: var(--ink); margin-top: 0.2in; }
 .byline { margin-top: 0.12in; color: var(--muted); font-size: 9.4pt; }
@@ -117,18 +116,18 @@ p + p { margin-top: 0.07in; }
       </div>
     </div>
     <ol class="steps">
-      <li>Install ComfyUI on a computer with an NVIDIA card, 8 GB of VRAM or more. No custom nodes are needed.</li>
+      <li>Install ComfyUI on a computer with an NVIDIA card, 8 GB of VRAM or more, and 32 GB of RAM. No custom nodes are needed.</li>
       <li>Download the single-frame kit from the site, and the four model files it lists, about 31 GB.</li>
-      <li>Open the graph, load the three images and run. A frame takes under a minute.</li>
+      <li>Open the graph, load the three images and run. A frame takes under a minute on a recent card.</li>
       <li>For your own frame, keep the chart and use the Detect edges node in the graph.</li>
-      <li>Compare the result with the scan at full size. Look for a changed face, an object that was not there, color crossing an edge.</li>
+      <li>Compare the result with the scan at full size. Look for a changed face, an added object, color crossing an edge.</li>
     </ol>
-    <p><b>Whole shots</b> need 16 GB or more, 24 or 32 GB for MiniMax H3, and 20 to 45 minutes for 124 frames. Those kits are on the site too.</p>
+    <p><b>Whole shots</b> need 16 GB of VRAM or more, 24 or 32 GB for MiniMax H3, and Python. A 124-frame section takes 20 to 45 minutes on an RTX 5090. Those kits are on the site too.</p>
     <div class="qr">
       <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
       <p><span class="url">fabiocolor.github.io/<br>experimental-film-<br>restoration-ml</span><br>info@fabiocolor.com</p>
     </div>
-    <p class="sources"><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Obsession</em> (1976) and <em>Juggernaut</em> (1974), trailers, archive.org; <em>Candy Candy</em> (1976); <em>Knights of the Trail</em>, courtesy of the George Eastman Museum; flute players, Wong Rengifo collection; <em>El Tinterillo</em> (16mm print); <em>The General</em> (1926).</p>
+    <p class="sources"><b>Sources:</b> <em>Counter Attack</em> (1976); <em>Obsession</em> (1976) and <em>Juggernaut</em> (1974), trailers, archive.org; <em>Candy Candy</em> (1976); <em>Knights of the Trail</em>, courtesy of the George Eastman Museum; flute players, Wong Rengifo collection; <em>El Tinterillo</em> (16mm print and telecine); <em>The General</em> (1926).</p>
   </section>
 
   <section class="panel cover">
@@ -178,7 +177,7 @@ p + p { margin-top: 0.07in; }
           <div class="pic"><img src="assets/ex-candy-source.jpg" alt="Candy Candy opening titles, a 16mm print faded to pink"></div>
           <div class="pic"><img src="assets/ex-candy-result.jpg" alt="The same frame with the color learned from a DVD"></div>
         </div>
-        <p class="cap"><em>Candy Candy</em> (1976), a 16mm print faded to pink. The color learned from a PAL DVD, the detail the print’s.</p>
+        <p class="cap"><em>Candy Candy</em> (1976), a 16mm print faded to pink. The color learned from a PAL DVD in CopyCat, the first version of this model. The detail is the print’s.</p>
       </figure>
     </div>
   </section>
@@ -214,7 +213,7 @@ p + p { margin-top: 0.07in; }
           <div class="pic"><img src="assets/ex-tinterillo-fg02-source.jpg" alt="El Tinterillo, a young man in a doorway, the damaged 16mm print"></div>
           <div class="pic"><img src="assets/ex-tinterillo-fg02-result.jpg" alt="The same frame rebuilt"></div>
         </div>
-        <p class="cap"><em>El Tinterillo</em>, 16mm. The damaged print, and the shot rebuilt.</p>
+        <p class="cap"><em>El Tinterillo</em>, shot FG02. The damaged 16mm print, and the shot rebuilt from the print, the telecine and one look reference.</p>
       </figure>
     </div>
   </section>
