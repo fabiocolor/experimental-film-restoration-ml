@@ -8,8 +8,8 @@
       "scrollHeight": 3456,
       "outside": [],
       "minTextPt": 18.500025,
-      "words": 611,
-      "imageAreaShare": 39.2,
+      "words": 599,
+      "imageAreaShare": 37.7,
       "images": [
         {
           "src": "assets/rep-scan.jpg",
@@ -264,18 +264,6 @@
           "effectivePpiY": 206.7
         },
         {
-          "src": "assets/pp-held-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            5.18,
-            3.885
-          ],
-          "effectivePpiX": 212.3,
-          "effectivePpiY": 206.7
-        },
-        {
           "src": "assets/gap-after.jpg",
           "loaded": true,
           "naturalWidth": 1100,
@@ -324,14 +312,14 @@
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 3092858,
+      "print_pdf_bytes": 3000344,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 1014422,
-      "pdf_sha256": "ab0cd0abb5eed738ed540ee7dad577ed4deb9fdd720438c0f85529a0140fb0cc"
+      "pdf_bytes": 970958,
+      "pdf_sha256": "00932ab5dcc8c28d94c2d7b0e55c1182eb00950821dca03c4a2ea5ef51bc7d7a"
     },
     "handout": {
       "width": 816,
@@ -386,7 +374,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "e18e22d9e147789c0afaa9472eaa8a74413de8656318f7521a21fe8079f6f381"
+      "pdf_sha256": "af62c173df7db04d3b6c7900ea47a2073fec1e7117a4aaa2d44549752a9aadfa"
     }
   },
   "chromium_version": "155.0.8059.84"

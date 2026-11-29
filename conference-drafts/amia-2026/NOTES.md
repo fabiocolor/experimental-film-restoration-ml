@@ -41,6 +41,11 @@ Fabio's notes on `68937a3`:
 
 "Next" now says "the healed and reconstructed shots". Fabio said "diffusion for reconstruction"; the repo's recorded name is "Diffusion Full Reconstruction", so that is what the poster uses.
 
+## Fourth pass, 29 Nov (his notes on `91e8494`)
+
+1. The line "The before and after of each shot plays on the laptop." is over-explanation. **Removed.**
+2. The gap tile showed the held frame from the restored master. To show the gap itself, **it is now a black frame**, labelled "The gap: 15 missing frames". `pp-held-031.jpg` is no longer on the poster.
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
@@ -55,17 +60,15 @@ Fabio's notes on `68937a3`:
   2. Faded Color Recovery, the whole shot (*Counter Attack*, crowd, T182): scan + approved color frame + edges of every frame → the video model's output → color only, on the original scan.
   3. Diffusion Full Reconstruction (*El Tinterillo*, stairs frame 400): 16mm print + telecine → hybrid of both + synthetic reference → result (Q47).
   4. Diffusion Healing, nitrate decay (*Fatty's Day Off*): frame 1962, scan + damage marked in red → result; frame 1946, a frame lost to decay → rebuilt from the frames around it.
-  5. Diffusion Healing, a 15-frame gap (*Poison Pen*): last frame before the gap, the held frame in the restored master, first frame after the gap → movement carried through → generated frame.
+  5. Diffusion Healing, a 15-frame gap (*Poison Pen*): last frame before the gap, a black frame for the gap, first frame after the gap → movement carried through → generated frame.
 - **Closing:** what worked, what still needs to improve, next, published openly with the QR.
-
-The section head says "The before and after of each shot plays on the laptop."
 
 ## Text and image balance (from `validation.json`)
 
 | | `fc438dc` | `68937a3` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 515 | about 559 | about 611 |
-| Image area | 39% | 34% | 39% |
+| Words on the poster | 515 | about 559 | about 599 |
+| Image area | 39% | 34% | 38% |
 
 Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 
@@ -91,7 +94,7 @@ No new inference was run. The stills added on 29 Nov come from the sources of Fa
 
 The `rep-*` stills are the five published stages of the *Reptilicus* beach example in this repository (`docs/images_kebab/seapavaa2026/originals/reptilicus_beach`), and `step-2-chart` is the same chart file. The *Fatty's Day Off* and *Poison Pen* pose and result stills are the 27 Nov exports from the approved masters.
 
-Not on the poster any more, but still in `assets/`: `counter-*-074`, `tint-*`, `graph-*`, `unman-*`, `wong-*`, `fdo-source-1944`, `step-1`, `step-2-edges`, `step-3`, `step-4`, `comfyui-after-run`.
+Not on the poster any more, but still in `assets/`: `counter-*-074`, `tint-*`, `graph-*`, `unman-*`, `wong-*`, `fdo-source-1944`, `step-1`, `step-2-edges`, `step-3`, `step-4`, `comfyui-after-run`, `pp-held-031`.
 
 ## Effective print resolution (print copy)
 
@@ -108,7 +111,7 @@ Every tile prints at 5.18 × 3.89 in.
 | `stairs-reference`, `stairs-result` | 576 | **111** |
 | `fdo-source-1962`, `fdo-mask-1962`, `fdo-healed-1962` | 1024 | 198 |
 | `fdo-source-1946`, `fdo-rebuilt-1946` | 880 | 170 |
-| `gap-before`, `pp-held-031`, `gap-after`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
+| `gap-before`, `gap-after`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
 
 **Below 150 ppi:**
 
