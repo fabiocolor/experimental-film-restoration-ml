@@ -102,7 +102,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
     <div class="rows">
 
       <div class="what">
-        <h3>Color recovery:<br>one frame</h3>
+        <h3>Faded Color Recovery:<br>one frame</h3>
         <p class="film"><em>Reptilicus</em> (1961) · 35mm trailer</p>
         <p>When no reference survives, I create one: an approved color frame for each shot.</p>
         <p>A softly blurred color chart guides the color without giving the model anything else to copy.</p>
@@ -117,10 +117,10 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
       <div class="sep"></div>
 
       <div class="what">
-        <h3>Color recovery:<br>the whole shot</h3>
+        <h3>Faded Color Recovery:<br>the whole shot</h3>
         <p class="film"><em>Counter Attack</em> (1976) · 35mm</p>
         <p>One good frame is a thumbnail. A restoration needs the whole shot to agree with itself.</p>
-        <p>A video model carries the approved color through the shot. Then a small model learns that color and keeps it steady.</p>
+        <p>A video model carries the approved color through the shot. Then Temporal CbCr, a small model, learns that color and keeps it steady.</p>
         <p class="model">MiniMax H3 + Alibaba PAI ControlNet, then the Temporal CbCr adapter</p>
       </div>
       <figure class="tile"><figcaption class="lab">The faded scan</figcaption><div class="pic"><img src="assets/shot-scan.jpg" alt="Faded magenta frame of a crowd looking up, Counter Attack"></div></figure>
@@ -132,7 +132,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
       <div class="sep"></div>
 
       <div class="what">
-        <h3>Diffusion upscaling</h3>
+        <h3>Diffusion Full Reconstruction</h3>
         <p class="film"><em>El Tinterillo</em> · 16mm</p>
         <p>A damaged 16mm print and a soft, cropped telecine are all that survive.</p>
         <p>A video model rebuilds the picture from what survives, following its structure and movement. The result is partly synthetic, and that has to be declared.</p>
@@ -147,7 +147,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
       <div class="sep"></div>
 
       <div class="what">
-        <h3>Reconstruction of nitrate damage</h3>
+        <h3>Diffusion Healing:<br>nitrate decay</h3>
         <p class="film"><em>Fatty’s Day Off</em> (1913) · nitrate</p>
         <p>Nitrate decay took about 40% of the first frame, and almost all of the second.</p>
         <p>Only the damaged area is generated, from the frames around it. The rest is the scan, untouched.</p>
@@ -161,7 +161,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
       <div class="sep"></div>
 
       <div class="what">
-        <h3>Reconstruction of a 15-frame gap</h3>
+        <h3>Diffusion Healing:<br>a 15-frame gap</h3>
         <p class="film"><em>Poison Pen</em> (1939) · camera negative</p>
         <p>The movement is tracked before and after the gap and carried through, and the picture is generated on top.</p>
         <p>Only the missing frames are generated. Every original frame stays untouched.</p>
@@ -191,7 +191,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
     <div>
       <h3>Next</h3>
       <p>These models improve every few months.</p>
-      <p>Next is the original resolution for the reconstructed shots, and one app that runs the color workflow on new shots.</p>
+      <p>Next is the original resolution for the healed and reconstructed shots, and one app that runs the color workflow on new shots.</p>
     </div>
     <div>
       <h3>Published openly</h3>

@@ -8,7 +8,7 @@
       "scrollHeight": 3456,
       "outside": [],
       "minTextPt": 18.500025,
-      "words": 604,
+      "words": 611,
       "imageAreaShare": 39.2,
       "images": [
         {
@@ -324,14 +324,14 @@
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 3091836,
+      "print_pdf_bytes": 3092858,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 1013880,
-      "pdf_sha256": "3f844d06a1044c337d9078dda5c8f2504626180274a395bc6c7e7c20c2441336"
+      "pdf_bytes": 1014422,
+      "pdf_sha256": "ab0cd0abb5eed738ed540ee7dad577ed4deb9fdd720438c0f85529a0140fb0cc"
     },
     "handout": {
       "width": 816,
@@ -386,7 +386,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "d0cc176d798441726307e3a9d2f8a5e37c1b245a3306c5e0be8dba109388f01e"
+      "pdf_sha256": "e18e22d9e147789c0afaa9472eaa8a74413de8656318f7521a21fe8079f6f381"
     }
   },
   "chromium_version": "155.0.8059.84"

@@ -1,6 +1,6 @@
 # AMIA 2026 poster: review draft (process layout)
 
-**Updated 29 Nov 2026 (second pass).** Rebuilt after Fabio's review of `68937a3`, then adjusted after his review of `3eab998`. Nothing printed, sent, published or merged. No GitHub Actions.
+**Updated 29 Nov 2026 (third pass).** Rebuilt after Fabio's review of `68937a3`, adjusted after his review of `3eab998`, then renamed after his note on `90003b2`. Nothing printed, sent, published or merged. No GitHub Actions.
 
 **Repo and branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
@@ -27,6 +27,20 @@ Fabio's notes on `68937a3`:
 5. *Counter Attack* should not carry two rows. **Row 1 is now *Reptilicus* (1961)**, the published single-frame example with the color chart.
 6. The colors should be AMIA's. **Taken from AMIA's own 2026 poster sheet** (the PDF Laura Rooney emailed on 15 Nov): heading red-orange `#CC3C20` for the tabs and rules, and a strip across the top in its banner colors: yellow `#F9BF36`, indigo `#240C54`, violet `#5907A7`, magenta `#D33E86`, orange `#F59441`. His AMIA 2024 deck (white page, orange underlines) is the same family. AMIA's logo and banner artwork are not used.
 
+## Third pass, 29 Nov (his note on `90003b2`)
+
+"Diffusion upscaling" is a retired name for the *El Tinterillo* work, and the other rows carried generic names. **Each row now carries its current project name**, as recorded in `docs/project-names.md` (23 Oct 2026):
+
+| Row | Was | Now |
+| --- | --- | --- |
+| 1 | Color recovery: one frame | Faded Color Recovery: one frame |
+| 2 | Color recovery: the whole shot | Faded Color Recovery: the whole shot (the text now names Temporal CbCr) |
+| 3 | Diffusion upscaling | Diffusion Full Reconstruction |
+| 4 | Reconstruction of nitrate damage | Diffusion Healing: nitrate decay |
+| 5 | Reconstruction of a 15-frame gap | Diffusion Healing: a 15-frame gap |
+
+"Next" now says "the healed and reconstructed shots". Fabio said "diffusion for reconstruction"; the repo's recorded name is "Diffusion Full Reconstruction", so that is what the poster uses.
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
@@ -37,11 +51,11 @@ Fabio's notes on `68937a3`:
 
 - **Header:** title, name line, the rule ("Whatever survives in the film is evidence. The models only fill what is lost."), and one paragraph.
 - **The processes:** five rows. Each has a short text on the left and its real step stills on the right, joined by "+" and "→".
-  1. Color recovery, one frame (*Reptilicus* trailer, beach): scan + color chart + edges → the model's frame → color only, on the original scan.
-  2. Color recovery, the whole shot (*Counter Attack*, crowd, T182): scan + approved color frame + edges of every frame → the video model's output → color only, on the original scan.
-  3. Diffusion upscaling (*El Tinterillo*, stairs frame 400): 16mm print + telecine → hybrid of both + synthetic reference → result (Q47).
-  4. Reconstruction of nitrate damage (*Fatty's Day Off*): frame 1962, scan + damage marked in red → result; frame 1946, a frame lost to decay → rebuilt from the frames around it.
-  5. Reconstruction of a 15-frame gap (*Poison Pen*): last frame before the gap, the held frame in the restored master, first frame after the gap → movement carried through → generated frame.
+  1. Faded Color Recovery, one frame (*Reptilicus* trailer, beach): scan + color chart + edges → the model's frame → color only, on the original scan.
+  2. Faded Color Recovery, the whole shot (*Counter Attack*, crowd, T182): scan + approved color frame + edges of every frame → the video model's output → color only, on the original scan.
+  3. Diffusion Full Reconstruction (*El Tinterillo*, stairs frame 400): 16mm print + telecine → hybrid of both + synthetic reference → result (Q47).
+  4. Diffusion Healing, nitrate decay (*Fatty's Day Off*): frame 1962, scan + damage marked in red → result; frame 1946, a frame lost to decay → rebuilt from the frames around it.
+  5. Diffusion Healing, a 15-frame gap (*Poison Pen*): last frame before the gap, the held frame in the restored master, first frame after the gap → movement carried through → generated frame.
 - **Closing:** what worked, what still needs to improve, next, published openly with the QR.
 
 The section head says "The before and after of each shot plays on the laptop."
@@ -50,10 +64,8 @@ The section head says "The before and after of each shot plays on the laptop."
 
 | | `fc438dc` | `68937a3` | now |
 | --- | --- | --- | --- |
-| Words on the poster | 515 | about 559 | about 604 |
+| Words on the poster | 515 | about 559 | about 611 |
 | Image area | 39% | 34% | 39% |
-
-Second pass: about 604 words, 39% image area.
 
 Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 
@@ -63,7 +75,7 @@ Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
   - `poster-print.pdf` keeps the stills as exported. It is over the repo's 1 MiB guard, so it is ignored by Git and stays local.
   - `poster.pdf` is the committed review copy: the same page with stills resampled to 110 ppi.
 - `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
-- `handout.html` → `handout.pdf`: unchanged. It still follows the 27 Nov layout and wording.
+- `handout.html` → `handout.pdf`: unchanged. It still follows the 27 Nov layout and wording, with generic case names ("Faded color", "Missing frames", "Nitrate damage", "Rebuilding a lost picture").
 - Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
 - `assets.json`: source path, SHA-256 and approval or publication record for every still.
 
