@@ -64,18 +64,13 @@ h2 { font-weight: 800; font-size: 10.4pt; color: var(--ink); margin-bottom: 0.07
 }
 
 /* ---------- Closing ---------- */
-.close { display: grid; grid-template-columns: 1fr 1fr 0.8fr; gap: 0.26in; border-top: 1pt solid var(--accent); padding-top: 0.10in; }
-.close h3, .pub h3 { font-weight: 700; font-size: 8.8pt; line-height: 1.16; color: var(--ink); padding-left: 0.07in; border-left: 0.045in solid var(--accent); margin-bottom: 0.055in; }
+.close { display: grid; grid-template-columns: 1fr 1.15fr 0.8fr 2.55in; gap: 0.2in; border-top: 1pt solid var(--accent); padding-top: 0.10in; }
+.close h3 { font-weight: 700; font-size: 8.8pt; line-height: 1.16; color: var(--ink); padding-left: 0.07in; border-left: 0.045in solid var(--accent); margin-bottom: 0.055in; }
 .close p { font-size: 7.6pt; line-height: 1.28; margin-bottom: 0.035in; }
-.pub { border-top: 0.5pt solid var(--rule); padding-top: 0.09in; display: grid; grid-template-columns: 1.5in 1fr 1fr 1fr; gap: 0.14in; align-items: start; }
-.pub p { font-size: 7.6pt; line-height: 1.28; }
-.pub .mail { margin-top: 0.035in; color: var(--ink); font-weight: 600; }
-.qr { display: grid; grid-template-columns: 0.72in 1fr; column-gap: 0.07in; align-items: start; }
-.qr img { width: 0.72in; height: 0.72in; display: block; }
-.qr b { display: block; font-size: 7.9pt; font-weight: 700; color: var(--ink); margin-bottom: 0.02in; }
-.qr > div { font-size: 6.9pt; line-height: 1.25; }
-.qr > a { display: block; line-height: 0; }
-.qr div a { color: var(--link); font-weight: 600; text-decoration: none; }
+.qr { display: grid; grid-template-columns: 0.86in 1fr; column-gap: 0.09in; align-items: start; }
+.qr img { width: 0.86in; height: 0.86in; display: block; }
+.qr p { font-size: 7.2pt; line-height: 1.3; margin: 0; }
+.qr .url { color: var(--link); font-weight: 600; white-space: nowrap; font-size: 6.8pt; }
 
 .footer { border-top: 0.5pt solid var(--rule); padding-top: 0.05in; font-size: 6.5pt; line-height: 1.28; color: var(--muted); }
 .footer b { color: var(--ink); }
@@ -190,25 +185,12 @@ h2 { font-weight: 800; font-size: 10.4pt; color: var(--ink); margin-bottom: 0.07
       <p>These models improve every few months.</p>
       <p>Next is the original resolution for the healed and reconstructed shots, and one app that runs the color workflow on new shots.</p>
     </div>
-  </section>
-
-  <section class="pub">
     <div>
       <h3>Published openly</h3>
-      <p>The workflows are public, so small archives and nonprofits can use them themselves.</p>
-      <p class="mail">info@fabiocolor.com</p>
-    </div>
-    <div class="qr">
-      <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/"><img src="assets/qr-kits.svg" alt="QR code to the workflow downloads"></a>
-      <div><b>Workflow downloads</b><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/">fabiocolor.github.io/<wbr>experimental-film-restoration-ml/<wbr>downloads</a></div>
-    </div>
-    <div class="qr">
-      <a href="https://github.com/fabiocolor/experimental-film-restoration-ml"><img src="assets/qr-repo.svg" alt="QR code to the public repository"></a>
-      <div><b>Repository</b><a href="https://github.com/fabiocolor/experimental-film-restoration-ml">github.com/fabiocolor/<wbr>experimental-film-restoration-ml</a></div>
-    </div>
-    <div class="qr">
-      <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/"><img src="assets/qr-talk.svg" alt="QR code to the FIAT/IFTA 2026 talk page"></a>
-      <div><b>FIAT/IFTA 2026 talk</b><a href="https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/">fabiocolor.github.io/<wbr>experimental-film-restoration-ml/<wbr>fiat-ifta-2026-companion</a></div>
+      <div class="qr">
+        <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
+        <p>The workflows are public, so small archives and nonprofits can use them themselves.<br><span class="url">fabiocolor.github.io/<br>experimental-film-restoration-ml</span><br>info@fabiocolor.com</p>
+      </div>
     </div>
   </section>
 

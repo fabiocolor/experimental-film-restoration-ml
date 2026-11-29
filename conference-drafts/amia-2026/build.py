@@ -25,15 +25,16 @@ HANDOUT_QUALITY = 84
 
 
 def resample(src, dst, ppi, quality):
-    """Copy a one-page PDF with every still downsampled to `ppi` at its printed width."""
+    """Copy a PDF with every still downsampled to `ppi` at its largest printed width."""
     pdf = fitz.open(src)
-    for item in pdf[0].get_images(full=True):
-        xref = item[0]
-        rects = pdf[0].get_image_rects(xref)
-        if not rects:
-            continue
+    widths = {}
+    for sheet in pdf:
+        for item in sheet.get_images(full=True):
+            for rect in sheet.get_image_rects(item[0]):
+                widths[item[0]] = max(widths.get(item[0], 0), rect.width)
+    for xref, width in widths.items():
         image = Image.open(io.BytesIO(pdf.extract_image(xref)['image']))
-        target = round(max(r.width for r in rects) / 72 * ppi)
+        target = round(width / 72 * ppi)
         if image.width > target:
             image = image.resize((target, round(image.height * target / image.width)), Image.LANCZOS)
         out = io.BytesIO()
@@ -63,19 +64,19 @@ def main():
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=args.chromium, headless=True, args=['--no-sandbox'])
         report['chromium_version'] = browser.version
-        for stem, inches in [('poster', (36, 36)), ('handout', (8.5, 11))]:
+        for stem, inches, pages in [('poster', (36, 36), 1), ('handout', (8.5, 11), 1), ('brochure', (11, 8.5), 2)]:
             page = browser.new_page(viewport={'width': round(inches[0] * 96), 'height': round(inches[1] * 96)}, device_scale_factor=1)
             page.emulate_media(media='print')
             page.goto((HERE / f'{stem}.html').as_uri(), wait_until='networkidle')
             page.evaluate('document.fonts.ready')
             layout = page.evaluate('''() => {
-              const page = document.querySelector('[data-page]'), r = page.getBoundingClientRect();
-              const outside = [...page.querySelectorAll('*')].filter(e => {
+              const pages = [...document.querySelectorAll('[data-page]')], page = pages[0], r = page.getBoundingClientRect();
+              const outside = pages.flatMap(pg => { const r = pg.getBoundingClientRect(); return [...pg.querySelectorAll('*')].filter(e => {
                 const b = e.getBoundingClientRect();
                 return b.width && b.height && (b.left < r.left - .5 || b.right > r.right + .5 || b.top < r.top - .5 || b.bottom > r.bottom + .5);
-              }).map(e => ({element: e.tagName, text: e.textContent.trim().slice(0, 100), rect: e.getBoundingClientRect().toJSON()}));
-              const text = [...page.querySelectorAll('*')].filter(e => [...e.childNodes].some(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim()));
-              const images = [...page.querySelectorAll('img')].map(e => {
+              }).map(e => ({element: e.tagName, text: e.textContent.trim().slice(0, 100), rect: e.getBoundingClientRect().toJSON()})); });
+              const text = pages.flatMap(pg => [...pg.querySelectorAll('*')]).filter(e => [...e.childNodes].some(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim()));
+              const images = pages.flatMap(pg => [...pg.querySelectorAll('img')]).map(e => {
                 const b = e.getBoundingClientRect();
                 const wIn = b.width / 96.0;
                 const hIn = b.height / 96.0;
@@ -98,8 +99,8 @@ def main():
                 scrollHeight: page.scrollHeight,
                 outside,
                 minTextPt: Math.min(...text.map(e => parseFloat(getComputedStyle(e).fontSize) * .75)),
-                words: (page.innerText.match(/[\\p{L}\\p{N}][\\p{L}\\p{N}’'.×%-]*/gu) || []).length,
-                imageAreaShare: Math.round(images.reduce((a, i) => a + i.renderedInches[0] * i.renderedInches[1], 0) / (r.width * r.height / 9216) * 1000) / 10,
+                words: (pages.map(pg => pg.innerText).join(' ').match(/[\\p{L}\\p{N}][\\p{L}\\p{N}’'.×%-]*/gu) || []).length,
+                imageAreaShare: Math.round(images.reduce((a, i) => a + i.renderedInches[0] * i.renderedInches[1], 0) / (pages.length * r.width * r.height / 9216) * 1000) / 10,
                 images
               };
             }''')
@@ -116,13 +117,13 @@ def main():
                 resample(HERE / 'poster-print.pdf', HERE / 'poster.pdf', REVIEW_PPI, REVIEW_QUALITY)
                 layout['print_pdf_bytes'] = (HERE / 'poster-print.pdf').stat().st_size
             else:
-                # The handout's stills are about an inch wide, so 300 ppi is the print copy and it stays small.
-                full = HERE / 'handout-full.pdf'
-                shutil.move(HERE / 'handout.pdf', full)
-                resample(full, HERE / 'handout.pdf', HANDOUT_PPI, HANDOUT_QUALITY)
+                # The handout stills are small, so 300 ppi is the print copy and the file stays small.
+                full = HERE / f'{stem}-full.pdf'
+                shutil.move(HERE / f'{stem}.pdf', full)
+                resample(full, HERE / f'{stem}.pdf', HANDOUT_PPI, HANDOUT_QUALITY)
                 full.unlink()
             doc = fitz.open(HERE / f'{stem}.pdf')
-            assert len(doc) == 1, f'{stem}: expected one page, got {len(doc)}'
+            assert len(doc) == pages, f'{stem}: expected {pages} page(s), got {len(doc)}'
             dims = [round(doc[0].rect.width, 3), round(doc[0].rect.height, 3)]
             assert all(abs(a - b * 72) < .1 for a, b in zip(dims, inches)), (stem, dims)
             layout['pdf_points'] = dims
@@ -133,8 +134,12 @@ def main():
                 # Review image rasterized directly from the final PDF, not an HTML screenshot.
                 doc[0].get_pixmap(matrix=fitz.Matrix(1100 / 2592, 1100 / 2592), alpha=False).save(HERE / 'poster-preview.png')
                 assert layout['minTextPt'] >= 18, layout['minTextPt']
-            else:
+            elif stem == 'handout':
                 doc[0].get_pixmap(matrix=fitz.Matrix(1100 / 792, 1100 / 792), alpha=False).save(HERE / 'handout-preview.png')
+                assert layout['minTextPt'] >= 6.5, layout['minTextPt']
+            else:
+                for index, side in enumerate(['outside', 'inside']):
+                    doc[index].get_pixmap(matrix=fitz.Matrix(1400 / 792, 1400 / 792), alpha=False).save(HERE / f'brochure-{side}.png')
                 assert layout['minTextPt'] >= 6.5, layout['minTextPt']
             report['documents'][stem] = layout
         browser.close()

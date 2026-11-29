@@ -59,10 +59,25 @@ The 27 Nov handout still had everything Fabio removed from the poster: the sessi
 - The same title, name line, rule and opening paragraph.
 - The same five process rows, with the same text, names, models and stills. Each still prints 0.87 in wide.
 - The same "What worked", "What still needs to improve" and "Next".
-- "Published openly" with the three QR links he confirmed on 27 Nov (workflow downloads, repository, FIAT/IFTA 2026 talk) and his email.
+- "Published openly" with QR links and his email (three QRs at first; one since the second pass below).
 - The same sources line, with the STUDIOCANAL credit.
 
 Smallest type is 6.5 pt (still labels and the sources line); body text is 7.6 pt. `handout.pdf` is the print copy: its stills are resampled to 300 ppi at printed size, and the file is about 0.55 MB.
+
+## Handout, second pass 29 Nov: one QR, and a tri-fold option
+
+Fabio's notes on the one-page handout: one QR is enough, and a tri-fold could carry more if the cost is low.
+
+- **One QR.** Both versions now carry only the site QR, the same one as the poster.
+- **`handout.html` (one page)** keeps the approved poster text only. The QR sits in the closing row, as on the poster.
+- **`brochure.html` (tri-fold)** is Letter landscape, two sides, folded in three.
+  - Cover: title, name line, the rule, and the *Counter Attack* crowd frame as faded scan and as color on the original scan.
+  - Inside flap: the opening paragraph, "What worked", "What still needs to improve", "Next".
+  - Back: "What you need to run it", "Published openly" with the QR, and the sources line.
+  - Inside spread: the five process rows. The three input stills sit in the middle panel (0.97 in wide) and the two output stills in the right panel (1.43 in wide), so no still crosses a fold.
+- **The only new text is "What you need to run it"**, taken from the site's hardware and licence tables (`docs/research-status.md`): VRAM, RAM and model size for stills and for shots, timings, software, licences, and the untested Comfy Cloud route.
+- **Cost, checked 29 Nov.** FedEx's brochure page lists 50 brochures at about $47 to $53. Third-party guides put a single-sided color Letter copy at about $0.60 to $0.80. No official per-copy list was found, so confirm on the order page.
+- FedEx prints uploaded brochure files with a small margin, not to the edge. Both layouts keep 0.3 in or more clear on every side.
 
 ## What AMIA asks for
 
@@ -98,6 +113,7 @@ Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 - `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
 - `handout.html` → `handout.pdf`: one Letter page (612 × 792 pt), built from the approved poster text. Stills at 300 ppi.
 - `handout-preview.png`: 850 × 1100, rasterized from `handout.pdf`.
+- `brochure.html` → `brochure.pdf`: two pages, 11 × 8.5 in (outside, inside). Stills at 300 ppi. Previews: `brochure-outside.png`, `brochure-inside.png`.
 - Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
 - `assets.json`: source path, SHA-256 and approval or publication record for every still.
 
