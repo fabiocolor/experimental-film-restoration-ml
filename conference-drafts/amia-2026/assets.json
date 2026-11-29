@@ -432,21 +432,6 @@
    "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
   },
   {
-   "asset": "assets/shot-edges.jpg",
-   "title": "Counter Attack (1976)",
-   "role": "Canny edge control for local frame 62, as given to the ControlNet",
-   "input": "FIAT 2026 deck-v2/media_src/h3_t182/control_062.png",
-   "input_sha256": "aeb915276af51f4d5f92d0eb4580fb2fb69dc21d018002c44cf42cc4f0827935",
-   "derivation": "right half of the control frame (768 x 576), JPEG q95",
-   "print_dimensions_px": [
-    768,
-    576
-   ],
-   "sha256": "18968b82770c93e9fbf12f441e88364d134709a0ca7a8d527e03cb3e38b02c77",
-   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
-   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
-  },
-  {
    "asset": "assets/shot-model.jpg",
    "title": "Counter Attack (1976)",
    "role": "MiniMax H3 + Fun ControlNet raw output, local frame 62",
@@ -586,7 +571,97 @@
    "sha256": "22c0b9f3615e544c8c9485d948b208c813f88b0f240498d3fcde1f3e9719f328",
    "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
    "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/rep-scan.jpg",
+   "title": "Reptilicus (1961), trailer",
+   "role": "faded 35mm trailer scan, frame 25 (beach)",
+   "input": "docs/images_kebab/seapavaa2026/originals/reptilicus_beach/01_source_reptilicus_tlr_000025-40689881.png",
+   "input_sha256": "0be51b934eaab6144b8d7f344522791205c91f7f1e42c7639537d3a23bace25f",
+   "derivation": "resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    836
+   ],
+   "sha256": "bd1cd760f6a29db35f94d36f00ea2ac9afba70849de3add46a2992a178ffc29a",
+   "approval": "Published on the project website (this repository, docs/records/reptilicus-beach); shown at SEAPAVAA 2026; no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/rep-edges.jpg",
+   "title": "Reptilicus (1961), trailer",
+   "role": "Canny edge control given to the image model",
+   "input": "docs/images_kebab/seapavaa2026/originals/reptilicus_beach/02_control_reptilicus_tlr_05_beach_woman_canny-73d21cd9.png",
+   "input_sha256": "350a6b4b0126fabd3c8774b0a4183b93fd1ce45c9ef7de6c066f3a59d90ee83d",
+   "derivation": "lines thickened for print (9 px max filter at 2048 px, levels x2), resized to 1100 px wide; geometry unchanged",
+   "print_dimensions_px": [
+    1100,
+    836
+   ],
+   "sha256": "77defd7b6be4f0edda4d924756614bd6e5b982f56c9b8f9a18540a6649312d85",
+   "approval": "Published on the project website (this repository, docs/records/reptilicus-beach); shown at SEAPAVAA 2026; no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/rep-model.jpg",
+   "title": "Reptilicus (1961), trailer",
+   "role": "Qwen Image Edit raw output",
+   "input": "docs/images_kebab/seapavaa2026/originals/reptilicus_beach/04_inference_frame_000000_seed_0_cfg_1.000_Belak-0c1f0329.png",
+   "input_sha256": "02b699058ba44211e2403a32832d22ee098111929e91f6f5eeb209c05a462ec0",
+   "derivation": "native 1184 x 880, JPEG q90",
+   "print_dimensions_px": [
+    1184,
+    880
+   ],
+   "sha256": "933218a2f90239c5df43359fde01a235497d0478fb009531850ae3b67aca7fde",
+   "approval": "Published on the project website (this repository, docs/records/reptilicus-beach); shown at SEAPAVAA 2026; no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/rep-color.jpg",
+   "title": "Reptilicus (1961), trailer",
+   "role": "final composite: the model's color on the scan's own luma",
+   "input": "docs/images_kebab/seapavaa2026/originals/reptilicus_beach/05_final_composite_reptilicus_tlr_05_beach_woman_source-38de94d1.png",
+   "input_sha256": "75078fbcdc93323260508fe1286f798c8962039d2788dc3c816d7f791733168b",
+   "derivation": "resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    836
+   ],
+   "sha256": "8246a637ae9381214bedefeb4fc2ccaa22442226c751f28b83326b739d995ce9",
+   "approval": "Published on the project website (this repository, docs/records/reptilicus-beach); shown at SEAPAVAA 2026; no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; added to the poster 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/shot-edges.jpg",
+   "title": "Counter Attack (1976)",
+   "role": "Canny edge control for local frame 62, as given to the ControlNet",
+   "input": "FIAT 2026 deck-v2/media_src/h3_t182/control_062.png",
+   "input_sha256": "aeb915276af51f4d5f92d0eb4580fb2fb69dc21d018002c44cf42cc4f0827935",
+   "derivation": "right half of the control frame, resized to 1100 px wide, lines thickened for print (5 px max filter, levels x2); geometry unchanged",
+   "print_dimensions_px": [
+    1100,
+    825
+   ],
+   "sha256": "886e62084aee9701fc350aef483cc49469cc0ff42404e9b034da0c0e140b171f",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/gap-after.jpg",
+   "title": "Poison Pen (1939)",
+   "role": "first surviving frame after the gap, from the FIAT slide",
+   "input": "FIAT 2026 deck-v2/media_src/poison_pen_gap/PP013B_SOURCE_f38.jpg",
+   "input_sha256": "6999c940cefd53860f21be812fe1d98f64eefd615d2989b0ee2610f08df48f09",
+   "derivation": "pillarbox removed (x 220-1700), resized to 1100 px wide, JPEG q90",
+   "print_dimensions_px": [
+    1100,
+    803
+   ],
+   "sha256": "17c920f964e9ab4451fa95f4d6babbab6f46a3f243d0449768c21215b6d23c35",
+   "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
+   "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
   }
  ],
- "process_layout_2026-11-29": "Poster uses: step-1-scan, step-2-chart, step-2-edges, step-3-model, step-4-result, shot-*, stairs-*, fdo-source/mask/healed-1962, gap-before, pp-pose-031, pp-rebuilt-031, comfyui-after-run. Other files in assets/ are from earlier layouts and are not on the poster."
+ "process_layout_2026-11-29": "Poster uses: rep-*, step-2-chart, shot-*, stairs-*, fdo-source/mask/healed-1962, fdo-source-1946, fdo-rebuilt-1946, gap-before, pp-held-031, gap-after, pp-pose-031, pp-rebuilt-031. Other files in assets/ are from earlier layouts and are not on the poster."
 }

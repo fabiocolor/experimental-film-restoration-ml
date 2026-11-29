@@ -9,19 +9,19 @@
       "outside": [],
       "minTextPt": 18.500025,
       "words": 604,
-      "imageAreaShare": 38.6,
+      "imageAreaShare": 39.2,
       "images": [
         {
-          "src": "assets/step-1-scan.jpg",
+          "src": "assets/rep-scan.jpg",
           "loaded": true,
-          "naturalWidth": 940,
-          "naturalHeight": 705,
+          "naturalWidth": 1100,
+          "naturalHeight": 836,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 181.5,
-          "effectivePpiY": 181.5
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 215.2
         },
         {
           "src": "assets/step-2-chart.jpg",
@@ -36,40 +36,40 @@
           "effectivePpiY": 61.3
         },
         {
-          "src": "assets/step-2-edges.jpg",
+          "src": "assets/rep-edges.jpg",
           "loaded": true,
-          "naturalWidth": 940,
-          "naturalHeight": 705,
+          "naturalWidth": 1100,
+          "naturalHeight": 836,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 181.5,
-          "effectivePpiY": 181.5
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 215.2
         },
         {
-          "src": "assets/step-3-model.jpg",
+          "src": "assets/rep-model.jpg",
           "loaded": true,
-          "naturalWidth": 940,
-          "naturalHeight": 699,
+          "naturalWidth": 1184,
+          "naturalHeight": 880,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 181.5,
-          "effectivePpiY": 179.9
+          "effectivePpiX": 228.6,
+          "effectivePpiY": 226.5
         },
         {
-          "src": "assets/step-4-result.jpg",
+          "src": "assets/rep-color.jpg",
           "loaded": true,
-          "naturalWidth": 940,
-          "naturalHeight": 705,
+          "naturalWidth": 1100,
+          "naturalHeight": 836,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 181.5,
-          "effectivePpiY": 181.5
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 215.2
         },
         {
           "src": "assets/shot-scan.jpg",
@@ -98,14 +98,14 @@
         {
           "src": "assets/shot-edges.jpg",
           "loaded": true,
-          "naturalWidth": 768,
-          "naturalHeight": 576,
+          "naturalWidth": 1100,
+          "naturalHeight": 825,
           "renderedInches": [
             5.18,
             3.885
           ],
-          "effectivePpiX": 148.3,
-          "effectivePpiY": 148.3
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 212.4
         },
         {
           "src": "assets/shot-model.jpg",
@@ -228,19 +228,55 @@
           "effectivePpiY": 191.8
         },
         {
-          "src": "assets/comfyui-after-run.jpg",
+          "src": "assets/fdo-source-1946.jpg",
           "loaded": true,
-          "naturalWidth": 1627,
-          "naturalHeight": 1029,
+          "naturalWidth": 880,
+          "naturalHeight": 640,
           "renderedInches": [
-            10.72,
-            6.78
+            5.18,
+            3.885
           ],
-          "effectivePpiX": 151.8,
-          "effectivePpiY": 151.8
+          "effectivePpiX": 169.9,
+          "effectivePpiY": 164.7
+        },
+        {
+          "src": "assets/fdo-rebuilt-1946.jpg",
+          "loaded": true,
+          "naturalWidth": 880,
+          "naturalHeight": 640,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 169.9,
+          "effectivePpiY": 164.7
         },
         {
           "src": "assets/gap-before.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 206.7
+        },
+        {
+          "src": "assets/pp-held-031.jpg",
+          "loaded": true,
+          "naturalWidth": 1100,
+          "naturalHeight": 803,
+          "renderedInches": [
+            5.18,
+            3.885
+          ],
+          "effectivePpiX": 212.3,
+          "effectivePpiY": 206.7
+        },
+        {
+          "src": "assets/gap-after.jpg",
           "loaded": true,
           "naturalWidth": 1100,
           "naturalHeight": 803,
@@ -288,14 +324,14 @@
           "effectivePpiY": null
         }
       ],
-      "print_pdf_bytes": 2585718,
+      "print_pdf_bytes": 3091836,
       "pdf_points": [
         2592.0,
         2592.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 997260,
-      "pdf_sha256": "80ae4ea80d81c36264443d97c826ea15f0b608da7c8ef9b1d3dce74aa0d71fea"
+      "pdf_bytes": 1013880,
+      "pdf_sha256": "3f844d06a1044c337d9078dda5c8f2504626180274a395bc6c7e7c20c2441336"
     },
     "handout": {
       "width": 816,
@@ -350,7 +386,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 69829,
-      "pdf_sha256": "ef684c42d02d84f38da32fdccd841c08e6fb1c6529709494a622a801d78afa24"
+      "pdf_sha256": "d0cc176d798441726307e3a9d2f8a5e37c1b245a3306c5e0be8dba109388f01e"
     }
   },
   "chromium_version": "155.0.8059.84"

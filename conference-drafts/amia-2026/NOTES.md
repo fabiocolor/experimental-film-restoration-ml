@@ -1,6 +1,6 @@
 # AMIA 2026 poster: review draft (process layout)
 
-**Updated 29 Nov 2026.** Rebuilt after Fabio's review of `68937a3`. Nothing printed, sent, published or merged. No GitHub Actions.
+**Updated 29 Nov 2026 (second pass).** Rebuilt after Fabio's review of `68937a3`, then adjusted after his review of `3eab998`. Nothing printed, sent, published or merged. No GitHub Actions.
 
 **Repo and branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
@@ -18,6 +18,15 @@ Fabio's notes on `68937a3`:
 
 **First person.** The brief of 27 Nov said no first person. His slides and the submitted abstract use "I" and "my", and he asked for his talk language, so three lines keep it ("I create one", "a year of my tests", "give us a way"). Easy to turn back if he prefers.
 
+## Second pass, 29 Nov (his notes on `3eab998`)
+
+1. "Open AI models" read like OpenAI, the company. **Now "open-weight models".**
+2. The ComfyUI graph is not needed. **Removed.** The nitrate and gap rows now have five stills each, like the others.
+3. The edge maps were too faint to show the control at work. **The lines are thickened for print** (a max filter on the real control images; the geometry is unchanged).
+4. The rights and "research tests" disclosure in the footer is not needed. **Removed.** The sources line stays, because STUDIOCANAL requires its credit.
+5. *Counter Attack* should not carry two rows. **Row 1 is now *Reptilicus* (1961)**, the published single-frame example with the color chart.
+6. The colors should be AMIA's. **Taken from AMIA's own 2026 poster sheet** (the PDF Laura Rooney emailed on 15 Nov): heading red-orange `#CC3C20` for the tabs and rules, and a strip across the top in its banner colors: yellow `#F9BF36`, indigo `#240C54`, violet `#5907A7`, magenta `#D33E86`, orange `#F59441`. His AMIA 2024 deck (white page, orange underlines) is the same family. AMIA's logo and banner artwork are not used.
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
@@ -28,12 +37,11 @@ Fabio's notes on `68937a3`:
 
 - **Header:** title, name line, the rule ("Whatever survives in the film is evidence. The models only fill what is lost."), and one paragraph.
 - **The processes:** five rows. Each has a short text on the left and its real step stills on the right, joined by "+" and "→".
-  1. Color recovery, one frame (*Counter Attack*, garden): scan + color chart + edges → the model's frame → color only, on the original scan.
+  1. Color recovery, one frame (*Reptilicus* trailer, beach): scan + color chart + edges → the model's frame → color only, on the original scan.
   2. Color recovery, the whole shot (*Counter Attack*, crowd, T182): scan + approved color frame + edges of every frame → the video model's output → color only, on the original scan.
   3. Diffusion upscaling (*El Tinterillo*, stairs frame 400): 16mm print + telecine → hybrid of both + synthetic reference → result (Q47).
-  4. Reconstruction of nitrate damage (*Fatty's Day Off*, frame 1962): scan + damage marked in red → result.
-  5. Reconstruction of a 15-frame gap (*Poison Pen*): last frame before the gap → movement carried through → generated frame.
-- **ComfyUI:** his screenshot of the single-frame color workflow after a run, 10.7 in wide, beside rows 4 and 5.
+  4. Reconstruction of nitrate damage (*Fatty's Day Off*): frame 1962, scan + damage marked in red → result; frame 1946, a frame lost to decay → rebuilt from the frames around it.
+  5. Reconstruction of a 15-frame gap (*Poison Pen*): last frame before the gap, the held frame in the restored master, first frame after the gap → movement carried through → generated frame.
 - **Closing:** what worked, what still needs to improve, next, published openly with the QR.
 
 The section head says "The before and after of each shot plays on the laptop."
@@ -44,6 +52,8 @@ The section head says "The before and after of each shot plays on the laptop."
 | --- | --- | --- | --- |
 | Words on the poster | 515 | about 559 | about 604 |
 | Image area | 39% | 34% | 39% |
+
+Second pass: about 604 words, 39% image area.
 
 Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 
@@ -64,11 +74,12 @@ No new inference was run. The stills added on 29 Nov come from the sources of Fa
 - `shot-*`: the T182 *Counter Attack* crowd frames behind his "Optimizing the Process" slide. `shot-color.jpg` is the brightness of the scan with the color of the video model's registered output, the same arithmetic as the slide.
 - `stairs-*`: the four stills behind his "Diffusion Upscaling" slide (frame 400), cropped to the same 4:3 window, plus frame 400 of the approved Q47 result.
 - `gap-before.jpg`: the last surviving frame before the *Poison Pen* gap, from his "Diffusion Reconstruction" slide.
-- `comfyui-after-run.jpg`: his ComfyUI screenshot from the last slide of the talk.
+- `gap-after.jpg`: the first surviving frame after the gap, from the same slide.
+- `comfyui-after-run.jpg`: his ComfyUI screenshot from the last slide of the talk. No longer on the poster.
 
-The `step-*` stills are the published SEAPAVAA garden frames in this repository. The *Fatty's Day Off* and *Poison Pen* pose and result stills are the 27 Nov exports from the approved masters.
+The `rep-*` stills are the five published stages of the *Reptilicus* beach example in this repository (`docs/images_kebab/seapavaa2026/originals/reptilicus_beach`), and `step-2-chart` is the same chart file. The *Fatty's Day Off* and *Poison Pen* pose and result stills are the 27 Nov exports from the approved masters.
 
-Not on the poster any more, but still in `assets/`: `counter-*-074`, `tint-*`, `pp-held-031`, `graph-*`, `unman-*`, `wong-*`, `fdo-*-1944/1946`.
+Not on the poster any more, but still in `assets/`: `counter-*-074`, `tint-*`, `graph-*`, `unman-*`, `wong-*`, `fdo-source-1944`, `step-1`, `step-2-edges`, `step-3`, `step-4`, `comfyui-after-run`.
 
 ## Effective print resolution (print copy)
 
@@ -76,15 +87,16 @@ Every tile prints at 5.18 × 3.89 in.
 
 | Still | Pixels wide | ppi |
 | --- | --- | --- |
-| `step-1`, `step-2-edges`, `step-3`, `step-4` | 940 | 181 |
+| `rep-scan`, `rep-edges`, `rep-color` | 1100 | 212 |
+| `rep-model` | 1184 | 229 |
 | `step-2-chart` | 333 | **64** |
-| `shot-scan`, `shot-reference` | 1100 | 212 |
-| `shot-edges`, `shot-model`, `shot-color` | 768 | **148** |
+| `shot-scan`, `shot-reference`, `shot-edges` | 1100 | 212 |
+| `shot-model`, `shot-color` | 768 | **148** |
 | `stairs-16mm`, `stairs-telecine`, `stairs-hybrid` | 1100 | 212 |
 | `stairs-reference`, `stairs-result` | 576 | **111** |
 | `fdo-source-1962`, `fdo-mask-1962`, `fdo-healed-1962` | 1024 | 198 |
-| `gap-before`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
-| `comfyui-after-run` (10.72 in wide) | 1627 | 152 |
+| `fdo-source-1946`, `fdo-rebuilt-1946` | 880 | 170 |
+| `gap-before`, `pp-held-031`, `gap-after`, `pp-pose-031`, `pp-rebuilt-031` | 1100 | 212 |
 
 **Below 150 ppi:**
 

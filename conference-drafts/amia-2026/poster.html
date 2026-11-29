@@ -11,8 +11,9 @@
   --ink: #111111;
   --text: #222222;
   --muted: #5A5F64;
-  --blue: #0F9ED5;
-  --blue-text: #0B6C93;
+  --blue: #CC3C20;      /* AMIA 2026 heading red-orange */
+  --blue-text: #5907A7; /* AMIA 2026 violet */
+  --yellow: #F9BF36; --indigo: #240C54; --violet: #5907A7; --magenta: #D33E86; --orange: #F59441;
   --rule: #C9CDD1;
 }
 @page { size: 36in 36in; margin: 0; }
@@ -26,12 +27,16 @@ body {
 }
 b, strong { font-weight: 650; }
 .poster {
-  width: 36in; height: 36in; padding: 0.85in 0.9in 0.5in;
+  width: 36in; height: 36in; padding: 0.6in 0.9in 0.5in;
   display: flex; flex-direction: column; justify-content: space-between;
   background: var(--paper);
 }
 
 /* ---------- Header ---------- */
+.strip { display: grid; grid-template-columns: 20fr 26fr 26fr 10fr 18fr; height: 0.34in; }
+.strip i:nth-child(1) { background: var(--yellow); } .strip i:nth-child(2) { background: var(--indigo); }
+.strip i:nth-child(3) { background: var(--violet); } .strip i:nth-child(4) { background: var(--magenta); }
+.strip i:nth-child(5) { background: var(--orange); }
 .masthead { display: grid; grid-template-columns: 1fr 11.6in; gap: 0.9in; align-items: end; padding-bottom: 0.34in; border-bottom: 3pt solid var(--blue); }
 h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.022em; color: var(--ink); }
 .byline { font-size: 26pt; line-height: 1.3; color: var(--muted); margin-top: 0.20in; }
@@ -45,7 +50,6 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
 .sec-head .aside { font-size: 23pt; color: var(--muted); }
 .rows { display: grid; grid-template-columns: 6.5in repeat(5, 1fr); column-gap: 0.36in; row-gap: 0.21in; }
 .sep { grid-column: 1 / -1; height: 1.5pt; background: var(--rule); }
-.sep.short { grid-column: 1 / 5; }
 .what { padding-right: 0.1in; }
 .what h3 { font-weight: 700; font-size: 27pt; line-height: 1.14; color: var(--ink); padding-left: 0.2in; border-left: 0.14in solid var(--blue); }
 .film { font-size: 20.5pt; color: var(--muted); margin: 0.10in 0 0.16in; }
@@ -61,10 +65,6 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
   top: calc(0.44in + (100% - 0.44in) / 2); transform: translateY(-50%);
   font-weight: 600; font-size: 30pt; line-height: 1; color: var(--ink);
 }
-.comfy { grid-column: 5 / 7; grid-row: span 3; min-width: 0; }
-.comfy .lab { height: 0.44in; font-size: 20.5pt; font-weight: 600; color: var(--ink); }
-.comfy img { display: block; width: 100%; height: auto; }
-.comfy p { font-size: 21.5pt; line-height: 1.3; margin-top: 0.16in; }
 
 /* ---------- Closing ---------- */
 .close { display: grid; grid-template-columns: 1fr 1fr 0.8fr 8.6in; gap: 0.6in; border-top: 3pt solid var(--blue); padding-top: 0.30in; }
@@ -83,13 +83,15 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
 <body>
 <main class="poster" data-page>
 
+  <div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
   <header class="masthead">
     <div>
       <h1>One Local AI Pipeline for<br>Restoring Faded and Damaged Film</h1>
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
       <p class="rule">Whatever survives in the film is evidence.<br>The models only fill what is lost.</p>
     </div>
-    <p class="lede">For many films, the only copy left is a faded or damaged print. Digital restoration was never about recovery. It was always about masking. Open AI models give us a way to approach problems that were not technically or financially feasible before, working with the scan as it is. This is a year of my tests, as one pipeline on a local machine.</p>
+    <p class="lede">For many films, the only copy left is a faded or damaged print. Digital restoration was never about recovery. It was always about masking. Open-weight models give us a way to approach problems that were not technically or financially feasible before, working with the scan as it is. This is a year of my tests, as one pipeline on a local machine.</p>
   </header>
 
   <section>
@@ -101,16 +103,16 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
 
       <div class="what">
         <h3>Color recovery:<br>one frame</h3>
-        <p class="film"><em>Counter Attack</em> (1976) · 35mm</p>
+        <p class="film"><em>Reptilicus</em> (1961) · 35mm trailer</p>
         <p>When no reference survives, I create one: an approved color frame for each shot.</p>
         <p>A softly blurred color chart guides the color without giving the model anything else to copy.</p>
         <p class="model">Qwen Image Edit</p>
       </div>
-      <figure class="tile"><figcaption class="lab">The faded scan</figcaption><div class="pic"><img src="assets/step-1-scan.jpg" alt="Faded magenta frame of Counter Attack: a crowd in a garden in front of a building"></div></figure>
+      <figure class="tile"><figcaption class="lab">The faded scan</figcaption><div class="pic"><img src="assets/rep-scan.jpg" alt="Faded magenta frame of a woman standing above a crowded beach, Reptilicus trailer"></div></figure>
       <figure class="tile" data-j="+"><figcaption class="lab">Color chart</figcaption><div class="pic"><img src="assets/step-2-chart.jpg" alt="Softly blurred color chart"></div></figure>
-      <figure class="tile" data-j="+"><figcaption class="lab">Edges</figcaption><div class="pic"><img src="assets/step-2-edges.jpg" alt="Edge map of the same frame"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">The model’s frame</figcaption><div class="pic"><img src="assets/step-3-model.jpg" alt="The image model’s output: the frame in color"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Color only, on the original scan</figcaption><div class="pic"><img src="assets/step-4-result.jpg" alt="The model’s color laid on the brightness of the scan"></div></figure>
+      <figure class="tile" data-j="+"><figcaption class="lab">Edges</figcaption><div class="pic"><img src="assets/rep-edges.jpg" alt="Edge map of the same frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">The model’s frame</figcaption><div class="pic"><img src="assets/rep-model.jpg" alt="The image model’s output: the frame in color"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Color only, on the original scan</figcaption><div class="pic"><img src="assets/rep-color.jpg" alt="The model’s color laid on the brightness of the scan"></div></figure>
 
       <div class="sep"></div>
 
@@ -147,19 +149,16 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
       <div class="what">
         <h3>Reconstruction of nitrate damage</h3>
         <p class="film"><em>Fatty’s Day Off</em> (1913) · nitrate</p>
-        <p>Nitrate decay took about 40% of this frame.</p>
+        <p>Nitrate decay took about 40% of the first frame, and almost all of the second.</p>
         <p>Only the damaged area is generated, from the frames around it. The rest is the scan, untouched.</p>
       </div>
       <figure class="tile"><figcaption class="lab">The nitrate scan</figcaption><div class="pic"><img src="assets/fdo-source-1962.jpg" alt="Nitrate decay wiping out both heads and the frame edges"></div></figure>
       <figure class="tile" data-j="+"><figcaption class="lab">The damage, marked in red</figcaption><div class="pic"><img src="assets/fdo-mask-1962.jpg" alt="The same frame with the damaged area marked in red"></div></figure>
       <figure class="tile" data-j="→"><figcaption class="lab">Result</figcaption><div class="pic"><img src="assets/fdo-healed-1962.jpg" alt="The frame with the damaged area reconstructed"></div></figure>
-      <figure class="comfy">
-        <figcaption class="lab">In ComfyUI, after a run</figcaption>
-        <img src="assets/comfyui-after-run.jpg" alt="ComfyUI graph of the single-frame color workflow after a run, with the faded scan on the left and the recovered frame on the right">
-        <p>The models run in ComfyUI, on one local machine. This is the single-frame color workflow.</p>
-      </figure>
+      <figure class="tile"><figcaption class="lab">A frame lost to decay</figcaption><div class="pic"><img src="assets/fdo-source-1946.jpg" alt="A frame of the same shot almost entirely white from nitrate decay"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Rebuilt from the frames around it</figcaption><div class="pic"><img src="assets/fdo-rebuilt-1946.jpg" alt="The lost frame rebuilt: a man lifting his hat beside a woman on a beach"></div></figure>
 
-      <div class="sep short"></div>
+      <div class="sep"></div>
 
       <div class="what">
         <h3>Reconstruction of a 15-frame gap</h3>
@@ -169,6 +168,8 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
         <p class="model">Wan VACE</p>
       </div>
       <figure class="tile"><figcaption class="lab">Last frame before the gap</figcaption><div class="pic"><img src="assets/gap-before.jpg" alt="Three people in a room: the last surviving frame before the gap, Poison Pen"></div></figure>
+      <figure class="tile"><figcaption class="lab">In the gap: one frame, held</figcaption><div class="pic"><img src="assets/pp-held-031.jpg" alt="The restored master inside the gap: an earlier frame repeated"></div></figure>
+      <figure class="tile"><figcaption class="lab">First frame after the gap</figcaption><div class="pic"><img src="assets/gap-after.jpg" alt="The first surviving frame after the gap"></div></figure>
       <figure class="tile" data-j="→"><figcaption class="lab">Movement carried through</figcaption><div class="pic"><img src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap"></div></figure>
       <figure class="tile" data-j="→"><figcaption class="lab">Generated frame</figcaption><div class="pic"><img src="assets/pp-rebuilt-031.jpg" alt="A frame generated inside the gap, following the tracked movement"></div></figure>
 
@@ -202,8 +203,7 @@ h1 { font-weight: 800; font-size: 82pt; line-height: 1.05; letter-spacing: -0.02
   </section>
 
   <footer class="footer">
-    <span><b>Sources:</b> <em>Counter Attack</em> (1976); <em>El Tinterillo</em> (16mm print and telecine); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL.</span>
-    <span>Film frames belong to their rights holders. Research tests, not released restorations.</span>
+    <span><b>Sources:</b> <em>Reptilicus</em> (1961, trailer, archive.org); <em>Counter Attack</em> (1976); <em>El Tinterillo</em> (16mm print and telecine); <em>Fatty’s Day Off</em> (1913, Library and Archives Canada / Dawson City); <em>Poison Pen</em> (1939), footage courtesy of STUDIOCANAL.</span>
   </footer>
 
 </main>
