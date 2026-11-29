@@ -20,6 +20,31 @@ from playwright.sync_api import sync_playwright
 HERE = Path(__file__).resolve().parent
 REVIEW_PPI = 110      # review copy only; poster-print.pdf keeps the stills as exported
 REVIEW_QUALITY = 66
+HANDOUT_PPI = 300     # the handout is printed from handout.pdf itself
+HANDOUT_QUALITY = 84
+
+
+def resample(src, dst, ppi, quality):
+    """Copy a one-page PDF with every still downsampled to `ppi` at its printed width."""
+    pdf = fitz.open(src)
+    for item in pdf[0].get_images(full=True):
+        xref = item[0]
+        rects = pdf[0].get_image_rects(xref)
+        if not rects:
+            continue
+        image = Image.open(io.BytesIO(pdf.extract_image(xref)['image']))
+        target = round(max(r.width for r in rects) / 72 * ppi)
+        if image.width > target:
+            image = image.resize((target, round(image.height * target / image.width)), Image.LANCZOS)
+        out = io.BytesIO()
+        image.convert('L' if image.mode == 'L' else 'RGB').save(out, 'JPEG', quality=quality, optimize=True)
+        pdf.update_stream(xref, out.getvalue(), new=True, compress=False)
+        pdf.xref_set_key(xref, 'Width', str(image.width))
+        pdf.xref_set_key(xref, 'Height', str(image.height))
+        pdf.xref_set_key(xref, 'Filter', '/DCTDecode')
+        pdf.xref_set_key(xref, 'DecodeParms', 'null')
+    pdf.save(dst, garbage=4, deflate=True)
+    pdf.close()
 
 
 def main():
@@ -86,28 +111,16 @@ def main():
             page.close()
             if stem == 'poster':
                 # poster-print.pdf keeps the stills as exported (not committed: over the repo's 1 MiB guard).
-                # poster.pdf is the review copy: same page, stills resampled to 140 ppi so it stays under 1 MiB.
+                # poster.pdf is the review copy: same page, stills resampled so it stays under 1 MiB.
                 shutil.move(HERE / 'poster.pdf', HERE / 'poster-print.pdf')
-                review = fitz.open(HERE / 'poster-print.pdf')
-                for item in review[0].get_images(full=True):
-                    xref = item[0]
-                    rects = review[0].get_image_rects(xref)
-                    if not rects:
-                        continue
-                    image = Image.open(io.BytesIO(review.extract_image(xref)['image']))
-                    target = round(max(r.width for r in rects) / 72 * REVIEW_PPI)
-                    if image.width > target:
-                        image = image.resize((target, round(image.height * target / image.width)), Image.LANCZOS)
-                    out = io.BytesIO()
-                    image.convert('L' if image.mode == 'L' else 'RGB').save(out, 'JPEG', quality=REVIEW_QUALITY, optimize=True)
-                    review.update_stream(xref, out.getvalue(), new=True, compress=False)
-                    review.xref_set_key(xref, 'Width', str(image.width))
-                    review.xref_set_key(xref, 'Height', str(image.height))
-                    review.xref_set_key(xref, 'Filter', '/DCTDecode')
-                    review.xref_set_key(xref, 'DecodeParms', 'null')
-                review.save(HERE / 'poster.pdf', garbage=4, deflate=True)
-                review.close()
+                resample(HERE / 'poster-print.pdf', HERE / 'poster.pdf', REVIEW_PPI, REVIEW_QUALITY)
                 layout['print_pdf_bytes'] = (HERE / 'poster-print.pdf').stat().st_size
+            else:
+                # The handout's stills are about an inch wide, so 300 ppi is the print copy and it stays small.
+                full = HERE / 'handout-full.pdf'
+                shutil.move(HERE / 'handout.pdf', full)
+                resample(full, HERE / 'handout.pdf', HANDOUT_PPI, HANDOUT_QUALITY)
+                full.unlink()
             doc = fitz.open(HERE / f'{stem}.pdf')
             assert len(doc) == 1, f'{stem}: expected one page, got {len(doc)}'
             dims = [round(doc[0].rect.width, 3), round(doc[0].rect.height, 3)]
@@ -120,6 +133,9 @@ def main():
                 # Review image rasterized directly from the final PDF, not an HTML screenshot.
                 doc[0].get_pixmap(matrix=fitz.Matrix(1100 / 2592, 1100 / 2592), alpha=False).save(HERE / 'poster-preview.png')
                 assert layout['minTextPt'] >= 18, layout['minTextPt']
+            else:
+                doc[0].get_pixmap(matrix=fitz.Matrix(1100 / 792, 1100 / 792), alpha=False).save(HERE / 'handout-preview.png')
+                assert layout['minTextPt'] >= 6.5, layout['minTextPt']
             report['documents'][stem] = layout
         browser.close()
     (HERE / 'validation.json').write_text(json.dumps(report, indent=2) + '\n')

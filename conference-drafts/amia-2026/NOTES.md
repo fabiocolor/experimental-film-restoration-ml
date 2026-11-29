@@ -1,6 +1,8 @@
-# AMIA 2026 poster: review draft (process layout)
+# AMIA 2026 poster and handout (process layout)
 
-**Updated 29 Nov 2026 (third pass).** Rebuilt after Fabio's review of `68937a3`, adjusted after his review of `3eab998`, then renamed after his note on `90003b2`. Nothing printed, sent, published or merged. No GitHub Actions.
+**Poster approved by Fabio on 29 Nov 2026 at `20beac2`.** The handout was rebuilt to match it the same day and is waiting for his review.
+
+**Updated 29 Nov 2026.** Rebuilt after Fabio's review of `68937a3`, adjusted after his review of `3eab998`, then renamed after his note on `90003b2`. Nothing printed, sent, published or merged. No GitHub Actions.
 
 **Repo and branch:** `fabiocolor/experimental-film-restoration-ml`, branch `drafts/amia-2026-poster-handout` (PR #21).
 
@@ -50,6 +52,18 @@ Fabio's notes on `68937a3`:
 
 The opening paragraph should sound neutral on a poster, not like him speaking, and "a year of my tests" does not belong there. **The poster now has no first person**: the paragraph ends "Open-weight models make it possible to approach problems that were not technically or financially feasible before. They work with the scan as it is, as one pipeline on a local machine.", and row 1 says "the first step is to create one".
 
+## Handout, rebuilt 29 Nov after the poster was approved
+
+The 27 Nov handout still had everything Fabio removed from the poster: the session and venue line (twice), "Open AI models", generic case names, the rights disclosure, and the old colors and fonts. **It is now the approved poster on one Letter page**, with no new wording:
+
+- The same title, name line, rule and opening paragraph.
+- The same five process rows, with the same text, names, models and stills. Each still prints 0.87 in wide.
+- The same "What worked", "What still needs to improve" and "Next".
+- "Published openly" with the three QR links he confirmed on 27 Nov (workflow downloads, repository, FIAT/IFTA 2026 talk) and his email.
+- The same sources line, with the STUDIOCANAL credit.
+
+Smallest type is 6.5 pt (still labels and the sources line); body text is 7.6 pt. `handout.pdf` is the print copy: its stills are resampled to 300 ppi at printed size, and the file is about 0.55 MB.
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
@@ -82,7 +96,8 @@ Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
   - `poster-print.pdf` keeps the stills as exported. It is over the repo's 1 MiB guard, so it is ignored by Git and stays local.
   - `poster.pdf` is the committed review copy: the same page with stills resampled to 110 ppi.
 - `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
-- `handout.html` → `handout.pdf`: unchanged. It still follows the 27 Nov layout and wording, with generic case names ("Faded color", "Missing frames", "Nitrate damage", "Rebuilding a lost picture").
+- `handout.html` → `handout.pdf`: one Letter page (612 × 792 pt), built from the approved poster text. Stills at 300 ppi.
+- `handout-preview.png`: 850 × 1100, rasterized from `handout.pdf`.
 - Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
 - `assets.json`: source path, SHA-256 and approval or publication record for every still.
 
