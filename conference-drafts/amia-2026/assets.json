@@ -668,7 +668,312 @@
    "sha256": "17c920f964e9ab4451fa95f4d6babbab6f46a3f243d0449768c21215b6d23c35",
    "approval": "Shown in the FIAT/IFTA 2026 talk (deck v15, Oct 2026); exported from the deck sources with no new inference",
    "publication": "StudioCanal FIAT/IFTA permission 2026-09-28 (credit required); Fabio 2026-11-27: material cleared for FIAT/IFTA is cleared for AMIA. Added to the poster 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/ex-waterfront-source.jpg",
+   "title": "Counter Attack (1976), the waterfront",
+   "role": "source, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/counter-attack-waterfront-b-source.jpg",
+   "input_sha256": "a414e332a4318da261e437db039892be7d33e82c1a0fe2268159dbe477c7989b",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "a414e332a4318da261e437db039892be7d33e82c1a0fe2268159dbe477c7989b",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-quarry-source.jpg",
+   "title": "Counter Attack (1976), the quarry",
+   "role": "source, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/counter-attack-quarry-b-source.jpg",
+   "input_sha256": "43234998a36711d01bc93046dffd3640456261c3c8e806e77cd348798b2796ed",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "43234998a36711d01bc93046dffd3640456261c3c8e806e77cd348798b2796ed",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-ballroom-source.jpg",
+   "title": "Obsession (1976) trailer, the ballroom",
+   "role": "source, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/obsession-ballroom-b-source.jpg",
+   "input_sha256": "ccb1b6138c67224d35d0068a3cb1831a036be41e9f1a3701680156cdd9904cb7",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    628,
+    360
+   ],
+   "sha256": "ccb1b6138c67224d35d0068a3cb1831a036be41e9f1a3701680156cdd9904cb7",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; trailer reel scan from archive.org"
+  },
+  {
+   "asset": "assets/ex-candy-source.jpg",
+   "title": "Candy Candy (1976), opening titles",
+   "role": "source, Temporal CbCr (CopyCat, PAL DVD reference)",
+   "input": "docs/images_kebab/examples/candy-candy-b-source.jpg",
+   "input_sha256": "ebb31295ffa74656fe5eacd57650b64817faf8b48e04553ed8841f0de86b21ed",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    554,
+    430
+   ],
+   "sha256": "ebb31295ffa74656fe5eacd57650b64817faf8b48e04553ed8841f0de86b21ed",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; presented at FIAT/IFTA 2026"
+  },
+  {
+   "asset": "assets/ex-wong-source.jpg",
+   "title": "Flute players, Wong Rengifo collection",
+   "role": "source, Diffusion Full Reconstruction",
+   "input": "docs/images_kebab/examples/wong-flute-players-f095-source.jpg",
+   "input_sha256": "5d906ba35772b92491b92bd5718107ac544985fbabd95eb1b270a2e583474ba0",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    768,
+    560
+   ],
+   "sha256": "5d906ba35772b92491b92bd5718107ac544985fbabd95eb1b270a2e583474ba0",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-tinterillo-fg02-source.jpg",
+   "title": "El Tinterillo, shot FG02",
+   "role": "source, Diffusion Full Reconstruction",
+   "input": "docs/images_kebab/examples/el-tinterillo-fg02-b-source.jpg",
+   "input_sha256": "199bd9fc81f84b1c4d91e2443bed89e38b686839e8c8994b3e2acb8362dbf2d2",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    560,
+    382
+   ],
+   "sha256": "199bd9fc81f84b1c4d91e2443bed89e38b686839e8c8994b3e2acb8362dbf2d2",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-general-garden-source.jpg",
+   "title": "The General (1926), the garden",
+   "role": "source, Black-and-White Colorization",
+   "input": "docs/images_kebab/examples/the-general-garden-b-source.jpg",
+   "input_sha256": "b22b7be52c540fcf1c45a244205b99e4693cba10655e7c51501e329f27837aa9",
+   "derivation": "pillarbox removed (crop [160, 0, 1120, 720]), JPEG q92",
+   "print_dimensions_px": [
+    960,
+    720
+   ],
+   "sha256": "a24ee767084ed7b7feca429cfb8ec3a514b157edfaf1de882a74404f1297dfe0",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
+  },
+  {
+   "asset": "assets/ex-general-train-source.jpg",
+   "title": "The General (1926), the locomotive",
+   "role": "source, Black-and-White Colorization",
+   "input": "docs/images_kebab/examples/the-general-train-b-source.jpg",
+   "input_sha256": "8b1e5b0dadd968b61d8db84ae80bc80f03061f0707fb17694bc5c42070ccbe8b",
+   "derivation": "pillarbox removed (crop [160, 0, 1120, 720]), JPEG q92",
+   "print_dimensions_px": [
+    960,
+    720
+   ],
+   "sha256": "54f2b51ebdbbecb474a2117f15b5d5a9f5bd694d999a6a9b87ad99d33f51b14d",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
+  },
+  {
+   "asset": "assets/ex-waterfront-result.jpg",
+   "title": "Counter Attack (1976), the waterfront",
+   "role": "result, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/counter-attack-waterfront-b-result.jpg",
+   "input_sha256": "7249bc743cc22d6cbc6930281c5ce29e61f3f1dc18995e1f3d48c5db9384f844",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "7249bc743cc22d6cbc6930281c5ce29e61f3f1dc18995e1f3d48c5db9384f844",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-quarry-result.jpg",
+   "title": "Counter Attack (1976), the quarry",
+   "role": "result, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/counter-attack-quarry-b-result.jpg",
+   "input_sha256": "51b05e3d368a3c0b167f95d2285c84971b74dc4fe484b26da1847d54e6758d66",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    960
+   ],
+   "sha256": "51b05e3d368a3c0b167f95d2285c84971b74dc4fe484b26da1847d54e6758d66",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-ballroom-result.jpg",
+   "title": "Obsession (1976) trailer, the ballroom",
+   "role": "result, Faded Color Recovery",
+   "input": "docs/images_kebab/examples/obsession-ballroom-b-result.jpg",
+   "input_sha256": "83a5d22b57250ede08fd686979a8c8e823201bf2027cb636b548b83bf8d3af6f",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    628,
+    360
+   ],
+   "sha256": "83a5d22b57250ede08fd686979a8c8e823201bf2027cb636b548b83bf8d3af6f",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; trailer reel scan from archive.org"
+  },
+  {
+   "asset": "assets/ex-candy-result.jpg",
+   "title": "Candy Candy (1976), opening titles",
+   "role": "result, Temporal CbCr (CopyCat, PAL DVD reference)",
+   "input": "docs/images_kebab/examples/candy-candy-b-result.jpg",
+   "input_sha256": "509fc41ba7e509892fcb2a2d6bdaf1c93c1ffc8272c79a7f316448827d49308f",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    554,
+    430
+   ],
+   "sha256": "509fc41ba7e509892fcb2a2d6bdaf1c93c1ffc8272c79a7f316448827d49308f",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; presented at FIAT/IFTA 2026"
+  },
+  {
+   "asset": "assets/ex-wong-result.jpg",
+   "title": "Flute players, Wong Rengifo collection",
+   "role": "result, Diffusion Full Reconstruction",
+   "input": "docs/images_kebab/examples/wong-flute-players-f095-result.jpg",
+   "input_sha256": "48980aa92a27524baea6ab6009b63384ca60c2e4f9372738903eb80567b0e9f5",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    768,
+    560
+   ],
+   "sha256": "48980aa92a27524baea6ab6009b63384ca60c2e4f9372738903eb80567b0e9f5",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-tinterillo-fg02-result.jpg",
+   "title": "El Tinterillo, shot FG02",
+   "role": "result, Diffusion Full Reconstruction",
+   "input": "docs/images_kebab/examples/el-tinterillo-fg02-b-result.jpg",
+   "input_sha256": "6a2580fa9366c0eec0d777bfff51dd842d78fa07f0a267db8abdd4a2060c6506",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    558,
+    386
+   ],
+   "sha256": "6a2580fa9366c0eec0d777bfff51dd842d78fa07f0a267db8abdd4a2060c6506",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-general-garden-result.jpg",
+   "title": "The General (1926), the garden",
+   "role": "result, Black-and-White Colorization",
+   "input": "docs/images_kebab/examples/the-general-garden-b-result.jpg",
+   "input_sha256": "949ce7134e342b1fc42c8fd8ee5fa2c6e1ddc6e53dd0946483984c31699e8f5f",
+   "derivation": "pillarbox removed (crop [160, 0, 1120, 720]), JPEG q92",
+   "print_dimensions_px": [
+    960,
+    720
+   ],
+   "sha256": "e624fab340ae36485442236ebfcc098a41320d8ecd130bf0691411c03cf8107a",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
+  },
+  {
+   "asset": "assets/ex-general-train-result.jpg",
+   "title": "The General (1926), the locomotive",
+   "role": "result, Black-and-White Colorization",
+   "input": "docs/images_kebab/examples/the-general-train-b-result.jpg",
+   "input_sha256": "35d123fa04f02c62163c38af2852f51abf0aedefda1a72af7c9475d333debf66",
+   "derivation": "pillarbox removed (crop [160, 0, 1120, 720]), JPEG q92",
+   "print_dimensions_px": [
+    960,
+    720
+   ],
+   "sha256": "c694519d7766099514f62424e2f6c593a64c76e2ef0527153295aa4bc262b3f9",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml. Added to the tri-fold 2026-11-29, pending Fabio's review; US public domain"
+  },
+  {
+   "asset": "assets/fdo-source-1948.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "original nitrate scan; 91.1% of the frame is inside the repair support",
+   "stream_frame_number": 1948,
+   "input": "DIFFUSION HEALING/artifacts/7b32d18795f343ab86d1835e2f0e149e/f6eabfcbac57470cb94ce2fd9e2bfd43/plates_native.zip::plate_1948.png",
+   "input_sha256": "7d4f4d5f8092c7110d8ef35b399d55cfef61f8200f1832c44ab9708653e3ab84",
+   "derivation": "grayscale, resized to 960 px wide, JPEG q92",
+   "print_dimensions_px": [
+    960,
+    698
+   ],
+   "sha256": "81ce7dc55443cfa6a56caca33dbfe2fca4cdacedd332b1128be32e29ba9cb6d9",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37); same approved test as frames 1962 and 1946, a frame not shown before",
+   "publication": "US work published 1913 (public domain by date); Fabio 2026-11-27: no further clearance needed. Added to the tri-fold 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/fdo-rebuilt-1948.jpg",
+   "title": "Fatty's Day Off (Keystone, 1913)",
+   "source_archive": "Library and Archives Canada, Dawson City Museum & Historical Society fonds 1979-0191, IDC 43802",
+   "role": "healed frame",
+   "stream_frame_number": 1948,
+   "input": "DIFFUSION HEALING/artifacts/f9b74c8909744ec081a1ff36259ac7a3/375c1225b4e54488ba779436f5176c7b/final_1948.png",
+   "input_sha256": "f275bd25bc4d179fef585c7870da587de672c68db9d7d01d55fddb1c3f34b075",
+   "derivation": "grayscale, resized to 960 px wide, JPEG q92",
+   "print_dimensions_px": [
+    960,
+    698
+   ],
+   "sha256": "da332cf03d7210bfad515ef29d808ec445654de5c3c55c19fb3e41d8afd05b37",
+   "approval": "FDO-HEAL-002 q1 r6 approved 2026-11-24 (Hub c6228d37); same approved test as frames 1962 and 1946, a frame not shown before",
+   "publication": "US work published 1913 (public domain by date); Fabio 2026-11-27: no further clearance needed. Added to the tri-fold 2026-11-29, pending his review"
+  },
+  {
+   "asset": "assets/ex-juggernaut-source.jpg",
+   "title": "Juggernaut (1974) trailer, the auditorium",
+   "role": "source, Faded Color Recovery (single frame)",
+   "input": "docs/images_kebab/examples/juggernaut-auditorium-f066-source.jpg",
+   "input_sha256": "5cff2c92059695ce461ef15d838f2331d048f947d7449fcc652818ca24f4e91a",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    972
+   ],
+   "sha256": "5cff2c92059695ce461ef15d838f2331d048f947d7449fcc652818ca24f4e91a",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; trailer reel scan from archive.org. Added to the tri-fold 2026-11-29, pending Fabio's review"
+  },
+  {
+   "asset": "assets/ex-juggernaut-result.jpg",
+   "title": "Juggernaut (1974) trailer, the auditorium",
+   "role": "result, Faded Color Recovery (single frame)",
+   "input": "docs/images_kebab/examples/juggernaut-auditorium-f066-result.jpg",
+   "input_sha256": "44e9352ae3d842aa163185e842b1e570e19743264ddb0a09f7afb6a86c70e8f9",
+   "derivation": "copied unchanged",
+   "print_dimensions_px": [
+    1280,
+    972
+   ],
+   "sha256": "44e9352ae3d842aa163185e842b1e570e19743264ddb0a09f7afb6a86c70e8f9",
+   "approval": "Published on the research site (this repository, docs/); no new inference",
+   "publication": "Already public on fabiocolor.github.io/experimental-film-restoration-ml; trailer reel scan from archive.org. Added to the tri-fold 2026-11-29, pending Fabio's review"
   }
  ],
- "process_layout_2026-11-29": "Poster uses: rep-*, step-2-chart, shot-*, stairs-*, fdo-source/mask/healed-1962, fdo-source-1946, fdo-rebuilt-1946, gap-before, gap-after, pp-pose-031, pp-rebuilt-031. Other files in assets/ are from earlier layouts and are not on the poster."
+ "process_layout_2026-11-29": "Poster uses: rep-*, step-2-chart, shot-*, stairs-*, fdo-source/mask/healed-1962, fdo-source-1946, fdo-rebuilt-1946, gap-before, gap-after, pp-pose-031, pp-rebuilt-031. Other files in assets/ are from earlier layouts and are not on the poster.",
+ "trifold_2026-11-29": "brochure.html uses: ex-* and fdo-source-1948, fdo-rebuilt-1948. None of them is on the poster."
 }

@@ -70,14 +70,35 @@ Fabio's notes on the one-page handout: one QR is enough, and a tri-fold could ca
 
 - **One QR.** Both versions now carry only the site QR, the same one as the poster.
 - **`handout.html` (one page)** keeps the approved poster text only. The QR sits in the closing row, as on the poster.
-- **`brochure.html` (tri-fold)** is Letter landscape, two sides, folded in three.
-  - Cover: title, name line, the rule, and the *Counter Attack* crowd frame as faded scan and as color on the original scan.
-  - Inside flap: the opening paragraph, "What worked", "What still needs to improve", "Next".
-  - Back: "What you need to run it", "Published openly" with the QR, and the sources line.
-  - Inside spread: the five process rows. The three input stills sit in the middle panel (0.97 in wide) and the two output stills in the right panel (1.43 in wide), so no still crosses a fold.
-- **The only new text is "What you need to run it"**, taken from the site's hardware and licence tables (`docs/research-status.md`): VRAM, RAM and model size for stills and for shots, timings, software, licences, and the untested Comfy Cloud route.
-- **Cost, checked 29 Nov.** FedEx's brochure page lists 50 brochures at about $47 to $53. Third-party guides put a single-sided color Letter copy at about $0.60 to $0.80. No official per-copy list was found, so confirm on the order page.
-- FedEx prints uploaded brochure files with a small margin, not to the edge. Both layouts keep 0.3 in or more clear on every side.
+- **`brochure.html` (tri-fold)** is Letter landscape, two sides, folded in three. Its first version repeated the poster; see the third pass below.
+
+## Handout, third pass 29 Nov: the tri-fold stops repeating the poster
+
+Fabio's notes on the first tri-fold:
+
+1. License information means nothing to most people. **Removed.**
+2. Whether something has been tested privately is not for print. **The Comfy Cloud line is removed.**
+3. "So small archives and nonprofits can use them themselves" over-explains. **Removed** from the tri-fold and the one-page handout. The approved poster still has it.
+4. The flap repeated the poster and the talk word for word. **Rewritten from his site**, which is how he writes about the research online.
+5. The inside repeated the poster's examples. **It now shows results, not processes, with examples the poster does not use.**
+
+What the tri-fold is now:
+
+- **Cover:** title, name line, the rule, and the *Counter Attack* waterfront as faded scan and recovered color.
+- **Inside flap:** three short paragraphs from the site's home page, and the *Obsession* ballroom.
+- **Inside, two blocks to a panel:** Faded Color Recovery (*Counter Attack* quarry, *Juggernaut* trailer), Temporal CbCr (*Candy Candy*), Diffusion Healing (*Fatty's Day Off*, frame 1948, not shown before), Diffusion Full Reconstruction (Wong flute players, *El Tinterillo* shot FG02), Black-and-White Colorization (*The General*, two shots), and "Where things stand".
+- **Back:** "Run it yourself" (three hardware lines), the QR, and the sources line.
+
+**Where the text comes from.** The area paragraphs are the ones on the site's home page (`docs/index.md`), with US spelling. "Where things stand" and the hardware lines are from `docs/research-status.md`. One clause was changed: the site says "for the archives that can't afford the commercial route"; the flap says "for film restoration", because of note 3.
+
+**Stills.** All `ex-*` files are copies of stills already published on the site (`docs/images_kebab/examples`); the two *The General* pairs have the black side bars cropped. `fdo-source-1948` and `fdo-rebuilt-1948` are a new frame from the same approved *Fatty's Day Off* test. *Poison Pen* is not on the tri-fold, so it carries no STUDIOCANAL credit. *Knights of the Trail* is not used.
+
+**Cost, checked 29 Nov.** FedEx's brochure page lists 50 brochures at about $47 to $53. Third-party guides put a single-sided color Letter copy at about $0.60 to $0.80. No official per-copy list was found, so confirm on the order page. FedEx prints uploaded brochure files with a small margin, not to the edge; both layouts keep 0.3 in or more clear on every side.
+
+**Two things left as they were, for Fabio to decide:**
+
+- The approved poster still says "so small archives and nonprofits can use them themselves".
+- The site's home page and "Where things stand" page still say the Comfy Cloud run is planned and not yet tested.
 
 ## What AMIA asks for
 
@@ -113,7 +134,7 @@ Smallest type is 18.5 pt (footer). Body text is 21.5–23.5 pt.
 - `poster-preview.png`: 1100 × 1100, rasterized from `poster.pdf`.
 - `handout.html` → `handout.pdf`: one Letter page (612 × 792 pt), built from the approved poster text. Stills at 300 ppi.
 - `handout-preview.png`: 850 × 1100, rasterized from `handout.pdf`.
-- `brochure.html` → `brochure.pdf`: two pages, 11 × 8.5 in (outside, inside). Stills at 300 ppi. Previews: `brochure-outside.png`, `brochure-inside.png`.
+- `brochure.html` → `brochure.pdf`: two pages, 11 × 8.5 in (outside, inside). Stills at 300 ppi. Previews: `brochure-outside.jpg`, `brochure-inside.jpg`.
 - Build: `TMPDIR=/tmp python build.py --chromium /usr/bin/chromium` (the tools are in `~/agent-work/amia-2026-tools`).
 - `assets.json`: source path, SHA-256 and approval or publication record for every still.
 

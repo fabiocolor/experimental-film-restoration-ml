@@ -139,7 +139,7 @@ def main():
                 assert layout['minTextPt'] >= 6.5, layout['minTextPt']
             else:
                 for index, side in enumerate(['outside', 'inside']):
-                    doc[index].get_pixmap(matrix=fitz.Matrix(1400 / 792, 1400 / 792), alpha=False).save(HERE / f'brochure-{side}.png')
+                    doc[index].get_pixmap(matrix=fitz.Matrix(1400 / 792, 1400 / 792), alpha=False).pil_save(HERE / f'brochure-{side}.jpg', quality=88, optimize=True)
                 assert layout['minTextPt'] >= 6.5, layout['minTextPt']
             report['documents'][stem] = layout
         browser.close()

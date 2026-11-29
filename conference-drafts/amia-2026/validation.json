@@ -319,7 +319,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 970270,
-      "pdf_sha256": "74b7281e64805fb541d1c174f75f484b2b621f155a4f55d4b9f66907f0a9c02c"
+      "pdf_sha256": "30a9df7fc98afc312a735a0fec44ef050bd24017e31de415809bf41138b0f854"
     },
     "handout": {
       "width": 816,
@@ -328,7 +328,7 @@
       "scrollHeight": 1056,
       "outside": [],
       "minTextPt": 6.5000025,
-      "words": 596,
+      "words": 583,
       "imageAreaShare": 15.4,
       "images": [
         {
@@ -637,8 +637,8 @@
         792.0
       ],
       "pdf_pages": 1,
-      "pdf_bytes": 507766,
-      "pdf_sha256": "c6a7a51c54d097f7bb202a58e9a9bbd182e36ded5d51e5586eb3a9f686d31555"
+      "pdf_bytes": 507386,
+      "pdf_sha256": "bc87091919bc5f9540123fd3435f183b21863966ec7b395cb87856566f14cdad"
     },
     "brochure": {
       "width": 1056,
@@ -647,9 +647,33 @@
       "scrollHeight": 816,
       "outside": [],
       "minTextPt": 6.6000000000000005,
-      "words": 733,
-      "imageAreaShare": 21.7,
+      "words": 654,
+      "imageAreaShare": 27.7,
       "images": [
+        {
+          "src": "assets/ex-ballroom-source.jpg",
+          "loaded": true,
+          "naturalWidth": 628,
+          "naturalHeight": 360,
+          "renderedInches": [
+            2.985,
+            1.711
+          ],
+          "effectivePpiX": 210.4,
+          "effectivePpiY": 210.4
+        },
+        {
+          "src": "assets/ex-ballroom-result.jpg",
+          "loaded": true,
+          "naturalWidth": 628,
+          "naturalHeight": 360,
+          "renderedInches": [
+            2.985,
+            1.711
+          ],
+          "effectivePpiX": 210.4,
+          "effectivePpiY": 210.4
+        },
         {
           "src": "assets/qr-site.svg",
           "loaded": true,
@@ -663,316 +687,220 @@
           "effectivePpiY": null
         },
         {
-          "src": "assets/shot-scan.jpg",
+          "src": "assets/ex-waterfront-source.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
           "renderedInches": [
             3.048,
             2.286
           ],
-          "effectivePpiX": 360.9,
-          "effectivePpiY": 360.9
+          "effectivePpiX": 420,
+          "effectivePpiY": 420
         },
         {
-          "src": "assets/shot-color.jpg",
+          "src": "assets/ex-waterfront-result.jpg",
           "loaded": true,
-          "naturalWidth": 768,
-          "naturalHeight": 576,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
           "renderedInches": [
             3.048,
             2.286
           ],
-          "effectivePpiX": 252,
-          "effectivePpiY": 252
+          "effectivePpiX": 420,
+          "effectivePpiY": 420
         },
         {
-          "src": "assets/rep-scan.jpg",
+          "src": "assets/ex-quarry-source.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 836,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.117
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1152.9
+          "effectivePpiX": 859.8,
+          "effectivePpiY": 859.8
         },
         {
-          "src": "assets/step-2-chart.jpg",
+          "src": "assets/ex-quarry-result.jpg",
           "loaded": true,
-          "naturalWidth": 333,
-          "naturalHeight": 238,
+          "naturalWidth": 1280,
+          "naturalHeight": 960,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.117
           ],
-          "effectivePpiX": 344.4,
-          "effectivePpiY": 328.2
+          "effectivePpiX": 859.8,
+          "effectivePpiY": 859.8
         },
         {
-          "src": "assets/rep-edges.jpg",
+          "src": "assets/ex-juggernaut-source.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 836,
+          "naturalWidth": 1280,
+          "naturalHeight": 972,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.131
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1152.9
+          "effectivePpiX": 859.8,
+          "effectivePpiY": 859.8
         },
         {
-          "src": "assets/rep-model.jpg",
+          "src": "assets/ex-juggernaut-result.jpg",
           "loaded": true,
-          "naturalWidth": 1184,
-          "naturalHeight": 880,
+          "naturalWidth": 1280,
+          "naturalHeight": 972,
           "renderedInches": [
-            1.43,
-            1.072
+            1.489,
+            1.131
           ],
-          "effectivePpiX": 828.1,
-          "effectivePpiY": 820.7
+          "effectivePpiX": 859.8,
+          "effectivePpiY": 859.8
         },
         {
-          "src": "assets/rep-color.jpg",
+          "src": "assets/ex-candy-source.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 836,
+          "naturalWidth": 554,
+          "naturalHeight": 430,
           "renderedInches": [
-            1.43,
-            1.072
+            1.489,
+            1.155
           ],
-          "effectivePpiX": 769.3,
-          "effectivePpiY": 779.7
+          "effectivePpiX": 372.1,
+          "effectivePpiY": 372.2
         },
         {
-          "src": "assets/shot-scan.jpg",
+          "src": "assets/ex-candy-result.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 554,
+          "naturalHeight": 430,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.155
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 372.1,
+          "effectivePpiY": 372.2
         },
         {
-          "src": "assets/shot-reference.jpg",
+          "src": "assets/fdo-source-1948.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 960,
+          "naturalHeight": 698,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.082
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 644.8,
+          "effectivePpiY": 644.9
         },
         {
-          "src": "assets/shot-edges.jpg",
+          "src": "assets/fdo-rebuilt-1948.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 960,
+          "naturalHeight": 698,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.082
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 644.8,
+          "effectivePpiY": 644.9
         },
         {
-          "src": "assets/shot-model.jpg",
-          "loaded": true,
-          "naturalWidth": 768,
-          "naturalHeight": 576,
-          "renderedInches": [
-            1.43,
-            1.072
-          ],
-          "effectivePpiX": 537.1,
-          "effectivePpiY": 537.2
-        },
-        {
-          "src": "assets/shot-color.jpg",
+          "src": "assets/ex-wong-source.jpg",
           "loaded": true,
           "naturalWidth": 768,
-          "naturalHeight": 576,
+          "naturalHeight": 560,
           "renderedInches": [
-            1.43,
-            1.072
+            1.489,
+            1.085
           ],
-          "effectivePpiX": 537.1,
-          "effectivePpiY": 537.2
+          "effectivePpiX": 515.9,
+          "effectivePpiY": 515.9
         },
         {
-          "src": "assets/stairs-16mm.jpg",
+          "src": "assets/ex-wong-result.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 768,
+          "naturalHeight": 560,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.085
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 515.9,
+          "effectivePpiY": 515.9
         },
         {
-          "src": "assets/stairs-telecine.jpg",
+          "src": "assets/ex-tinterillo-fg02-source.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 560,
+          "naturalHeight": 382,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.021
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 376.1,
+          "effectivePpiY": 374.2
         },
         {
-          "src": "assets/stairs-hybrid.jpg",
+          "src": "assets/ex-tinterillo-fg02-result.jpg",
           "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 825,
+          "naturalWidth": 558,
+          "naturalHeight": 386,
           "renderedInches": [
-            0.967,
-            0.725
+            1.489,
+            1.021
           ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1137.8
+          "effectivePpiX": 374.8,
+          "effectivePpiY": 378.1
         },
         {
-          "src": "assets/stairs-reference.jpg",
+          "src": "assets/ex-general-garden-source.jpg",
           "loaded": true,
-          "naturalWidth": 576,
-          "naturalHeight": 432,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
           "renderedInches": [
-            1.43,
-            1.072
+            1.458,
+            1.093
           ],
-          "effectivePpiX": 402.8,
-          "effectivePpiY": 402.9
+          "effectivePpiX": 658.7,
+          "effectivePpiY": 658.7
         },
         {
-          "src": "assets/stairs-result.jpg",
+          "src": "assets/ex-general-garden-result.jpg",
           "loaded": true,
-          "naturalWidth": 576,
-          "naturalHeight": 432,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
           "renderedInches": [
-            1.43,
-            1.072
+            1.458,
+            1.093
           ],
-          "effectivePpiX": 402.8,
-          "effectivePpiY": 402.9
+          "effectivePpiX": 658.7,
+          "effectivePpiY": 658.7
         },
         {
-          "src": "assets/fdo-source-1962.jpg",
+          "src": "assets/ex-general-train-source.jpg",
           "loaded": true,
-          "naturalWidth": 1408,
-          "naturalHeight": 1024,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
           "renderedInches": [
-            0.967,
-            0.725
+            1.458,
+            1.093
           ],
-          "effectivePpiX": 1456.1,
-          "effectivePpiY": 1412.2
+          "effectivePpiX": 658.7,
+          "effectivePpiY": 658.7
         },
         {
-          "src": "assets/fdo-mask-1962.jpg",
+          "src": "assets/ex-general-train-result.jpg",
           "loaded": true,
-          "naturalWidth": 1408,
-          "naturalHeight": 1024,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
           "renderedInches": [
-            0.967,
-            0.725
+            1.458,
+            1.093
           ],
-          "effectivePpiX": 1456.1,
-          "effectivePpiY": 1412.2
-        },
-        {
-          "src": "assets/fdo-healed-1962.jpg",
-          "loaded": true,
-          "naturalWidth": 1408,
-          "naturalHeight": 1024,
-          "renderedInches": [
-            0.967,
-            0.725
-          ],
-          "effectivePpiX": 1456.1,
-          "effectivePpiY": 1412.2
-        },
-        {
-          "src": "assets/fdo-source-1946.jpg",
-          "loaded": true,
-          "naturalWidth": 1408,
-          "naturalHeight": 1024,
-          "renderedInches": [
-            1.43,
-            1.072
-          ],
-          "effectivePpiX": 984.7,
-          "effectivePpiY": 955
-        },
-        {
-          "src": "assets/fdo-rebuilt-1946.jpg",
-          "loaded": true,
-          "naturalWidth": 1408,
-          "naturalHeight": 1024,
-          "renderedInches": [
-            1.43,
-            1.072
-          ],
-          "effectivePpiX": 984.7,
-          "effectivePpiY": 955
-        },
-        {
-          "src": "assets/gap-before.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            0.967,
-            0.725
-          ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1107.4
-        },
-        {
-          "src": "assets/gap-after.jpg",
-          "loaded": true,
-          "naturalWidth": 1100,
-          "naturalHeight": 803,
-          "renderedInches": [
-            0.967,
-            0.725
-          ],
-          "effectivePpiX": 1137.6,
-          "effectivePpiY": 1107.4
-        },
-        {
-          "src": "assets/pp-pose-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1554,
-          "naturalHeight": 1135,
-          "renderedInches": [
-            1.43,
-            1.072
-          ],
-          "effectivePpiX": 1086.8,
-          "effectivePpiY": 1058.5
-        },
-        {
-          "src": "assets/pp-rebuilt-031.jpg",
-          "loaded": true,
-          "naturalWidth": 1554,
-          "naturalHeight": 1135,
-          "renderedInches": [
-            1.43,
-            1.072
-          ],
-          "effectivePpiX": 1086.8,
-          "effectivePpiY": 1058.5
+          "effectivePpiX": 658.7,
+          "effectivePpiY": 658.7
         }
       ],
       "pdf_points": [
@@ -980,8 +908,8 @@
         612.0
       ],
       "pdf_pages": 2,
-      "pdf_bytes": 818924,
-      "pdf_sha256": "d107db78c0007558dac70d8e88f1b2803915589f2df7b2a6bd52b9dc2c6b87d8"
+      "pdf_bytes": 933569,
+      "pdf_sha256": "9a87829e7b588dd90c8fb591e7d15058ebb3bfd8dfd8589990092d4c85891223"
     }
   },
   "chromium_version": "155.0.8059.84"
