@@ -319,7 +319,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 970270,
-      "pdf_sha256": "018f25abda08ea3b7127585375b043567bfa71a0d6796cfcec518db84dd50b03"
+      "pdf_sha256": "8ef77f2fbdeb97d986787b23aeecaf5084e587972d03fc5cfea54180ac20e05c"
     },
     "handout": {
       "width": 816,
@@ -638,7 +638,7 @@
       ],
       "pdf_pages": 1,
       "pdf_bytes": 507386,
-      "pdf_sha256": "c617aae5f239f77b4cc6bc5afe22d5e53310943ed4d99ab16db892fd81c7bda1"
+      "pdf_sha256": "246f159acc79641483ebb7cab177de6e5d686a0b4985291996556134da08cac5"
     },
     "brochure": {
       "width": 1056,
@@ -647,7 +647,7 @@
       "scrollHeight": 816,
       "outside": [],
       "minTextPt": 6.9999975,
-      "words": 864,
+      "words": 937,
       "imageAreaShare": 29.6,
       "images": [
         {
@@ -956,8 +956,8 @@
         612.0
       ],
       "pdf_pages": 2,
-      "pdf_bytes": 951681,
-      "pdf_sha256": "f5bfb89db8559064dcd38cde592b45853b7dbd3c961c7088f95c07eb7746e521"
+      "pdf_bytes": 952668,
+      "pdf_sha256": "21bbc87ffae3033e8859be7840abd35da759e2055cf2b53d6782941614e0bd4a"
     }
   },
   "chromium_version": "155.0.8059.84"

@@ -47,7 +47,7 @@ p + p { margin-top: 0.07in; }
 .cap em { color: var(--ink); font-weight: 600; }
 
 /* ---------- Outside: flap | back | cover ---------- */
-.flap { justify-content: space-between; }
+.flap { justify-content: space-between; gap: 0.09in; }
 .flap .cap { font-size: 7.3pt; line-height: 1.3; margin-top: 0; }
 .cover .cap { margin-top: 0; }
 .back { justify-content: space-between; gap: 0.07in; }
@@ -88,9 +88,9 @@ p + p { margin-top: 0.07in; }
 
   <section class="panel flap">
     <div>
-      <h3>What is new</h3>
-      <p>Digital restoration tools work by copying. They take picture from the frames around the damage and mask it. Two or three frames is about the limit of what they can interpolate.</p>
-      <p>When the color has faded in every frame, or fifteen frames are gone, there is nothing left to copy. Open-weight image and video models can put back what was actually lost.</p>
+      <h3>An educated guess, not a recovery</h3>
+      <p>The usual restoration tools borrow from the same frame, or from the frames around it. With nothing clean to copy, they interpolate. They mask the damage. They do not recover what was lost.</p>
+      <p>These models do not recover it either. They make an educated guess, based on what survives in the film and any reference to how it looked. That guess reaches where copying cannot: color faded in every frame, a gap of fifteen frames.</p>
     </div>
     <div class="stack" style="--ar: 628 / 360">
       <div class="pic"><img src="assets/ex-ballroom-source.jpg" alt="Obsession trailer, a couple dancing in a ballroom, the scan faded to solid red"></div>
@@ -98,9 +98,9 @@ p + p { margin-top: 0.07in; }
       <p class="cap"><em>Obsession</em> (1976), the ballroom. A trailer faded to solid red, 254 frames of dancing and a moving camera.</p>
     </div>
     <div>
-      <h3>The risk, and the rule</h3>
-      <p>When it works, a healed frame cannot be told from the film. So the rule is the same in every area. Start from the scan. Keep its picture. Use a model only for what is missing. Write down what the model did.</p>
-      <p>Nothing is automatic. Every result is reviewed at full size, and every example has a record of its source, models and settings.</p>
+      <h3>Keep the surviving picture</h3>
+      <p>Left on their own, these models want to change everything. So they only work where the film has nothing left. New color goes on the scan’s own brightness, so the grain and even the dirt stay. What is generated stays inside the damage, and is declared.</p>
+      <p>A person is always in the loop. A shot needs care to set up, and supervision. Once set up, it works quite well on its own.</p>
     </div>
   </section>
 
@@ -186,7 +186,7 @@ p + p { margin-top: 0.07in; }
     <div class="area">
       <div>
         <h3>Diffusion Healing</h3>
-        <p>Nitrate decay, or a gap of fifteen frames: far beyond what Phoenix or DIAMANT can interpolate. Everything that survives is used first, a video model generates only the missing picture, and every generated pixel is on record.</p>
+        <p>Nitrate decay, or a gap of fifteen frames. Optical flow can bridge two or three missing frames. With a longer gap it is only interpolating, and it shows. So everything that survives is used first, and a video model generates only what is damaged or gone. Every generated area is on record.</p>
       </div>
       <figure>
         <div class="pair" style="--ar: 640 / 488">
@@ -199,7 +199,7 @@ p + p { margin-top: 0.07in; }
     <div class="area" style="--g: 2">
       <div>
         <h3>Diffusion Full Reconstruction</h3>
-        <p>For films where every frame is damaged and normal tools have nothing clean to borrow from. A video model rebuilds the picture from what survives, shot after shot. The result is called what it is: a reconstruction, with a synthetic quality the film never had.</p>
+        <p>For films where every frame is damaged and normal tools have nothing clean to borrow from. A video model rebuilds the picture from what survives, shot after shot. It is a reconstruction, not proper film restoration, and it has a synthetic look. That look is an artifact of the open-weight models as they are right now. Later models may get closer to the film.</p>
       </div>
       <figure>
         <div class="pair" style="--ar: 768 / 560">
@@ -222,7 +222,7 @@ p + p { margin-top: 0.07in; }
     <div class="area" style="--g: 2">
       <div>
         <h3>Black-and-White Colorization</h3>
-        <p>There was never any color on these films, so nothing here is recovered. Every color is an informed guess. The film stock informs it: orthochromatic and panchromatic stocks turn colors into different grays, and that narrows which colors are plausible. The picture is untouched.</p>
+        <p>These films were shot in black and white, so there is no color to recover. Any color on top is a guess, but it can be an informed one. Orthochromatic stock is almost blind to red, so red lips record dark and a blue sky records pale. So the stock tells you which colors are plausible, up to a point. The picture itself is not touched.</p>
       </div>
       <figure>
         <div class="pair">
@@ -241,12 +241,12 @@ p + p { margin-top: 0.07in; }
     </div>
     <div class="area stand" style="--g: 5">
       <h3>Where things stand</h3>
-      <p>These are research results and open questions. A shot that works is not yet a default for new footage.</p>
+      <p>These are research results. A shot that works is not yet a default for new footage.</p>
       <p>The video models see a reduced picture, about 768 × 576 and ten seconds at a time. The pass at the scan’s full resolution is a separate step.</p>
       <p>In the reconstructed shots, small faces and lip movement are still unresolved.</p>
       <p>Fast, thin movement, a hand or a drumstick, is still better kept from the film than generated.</p>
       <p>Color is an interpretation unless surviving evidence confirms it.</p>
-      <p>None of it is one click. It is closer to a VFX job done case by case than to a filter.</p>
+      <p>Time is the real cost. Out of a 200-frame run you may keep only 50 and go again.</p>
     </div>
   </section>
 

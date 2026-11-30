@@ -127,6 +127,21 @@ Left for Fabio (judgment, not error):
 - One reviewer wanted "The picture is untouched" cut from colorization. The record for *The General* says the source brightness was kept exactly, so it is true for the stills shown, though the site notes the stock-response route can change brightness.
 - The edge-map still is mostly black at this size.
 
+## Handout, fifth pass 30 Nov: his third notes on the tri-fold (wording)
+
+Fabio's notes on `4527340`, and what changed. He also said the phrasing "doesn't really convey the same voice that I have in my research, not in my repos", so the new wording comes from his FIAT/IFTA 2026 talk script, not from the site.
+
+1. **Flap claimed recovery** ("put back what was actually lost"). His point: the models make an educated guess based on references to the film; it is not a recovery in the true sense. **Rewritten** under "An educated guess, not a recovery": the usual tools mask, and these models do not recover either.
+2. **"The risk, and the rule"** (title and paragraph) did not say what he wants to say and was not his voice. **Replaced** by "Keep the surviving picture", built from his talk lines (the models want to change everything; color goes on the scan's own brightness so the grain and the dirt stay; generated picture stays inside the damage).
+3. **"Nothing is automatic"** is not true as written. His point: there is always a human in the loop and it needs care and supervision, but once set up it works well on its own. **Reworded** that way.
+4. **Diffusion Healing named Phoenix and DIAMANT.** No other restoration software is to be named. **Replaced** by "Optical flow can bridge two or three missing frames".
+5. **Diffusion Full Reconstruction:** the synthetic look is an artifact of the current open-weight models, not a fixed property. **Reworded** that way; later models may get closer to the film.
+6. **Colorization:** information right, wording not his. **Reworded** with a concrete case (orthochromatic stock almost blind to red) and "up to a point".
+
+Also changed, not marked by him: "None of it is one click…" in "Where things stand" repeated the poster and sat badly beside note 3, so it is now the cost in time (keep 50 frames of a 200-frame run). The line about tools interpolating two or three frames moved from the flap to Diffusion Healing.
+
+Not changed: the stills. The council's suggested swaps (*Folgers* for *Juggernaut*, a second 1920s title for one *The General* pair) are still open. The approved poster and the public site keep their own wording, including the site's "put back what was actually lost", "Nothing is automatic" and "Phoenix or DIAMANT".
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.
