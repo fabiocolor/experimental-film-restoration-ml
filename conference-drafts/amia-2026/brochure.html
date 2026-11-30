@@ -78,8 +78,12 @@ p + p { margin-top: 0.07in; }
 .area { display: flex; flex-direction: column; justify-content: space-between; flex: var(--g, 1) 1 auto; gap: 0.1in; }
 .area + .area { padding-top: 0.16in; border-top: 0.5pt solid var(--rule); }
 .area .pair { margin-top: 0; }
-.stand { gap: 0.06in; }
-.stand h3 { margin-bottom: 0; }
+.stand { gap: 0.08in; justify-content: flex-start; }
+.stand h3 { margin-bottom: 0.02in; }
+.stand-list { list-style: none; display: flex; flex-direction: column; justify-content: space-between; flex: 1; gap: 0.07in; }
+.stand-list li { position: relative; padding-left: 0.14in; font-size: 9pt; line-height: 1.35; }
+.stand-list li::before { content: ""; position: absolute; left: 0; top: 0.48em; width: 0.055in; height: 0.055in; background: var(--accent); }
+.stand-list b { color: var(--ink); font-weight: 650; }
 </style>
 </head>
 <body>
@@ -90,7 +94,7 @@ p + p { margin-top: 0.07in; }
     <div>
       <h3>Masking and inference</h3>
       <p>Conventional restoration tools copy from clean parts of the frame or neighboring frames, masking damage rather than recovering lost information.</p>
-      <p>Open-weight models do not recover lost film either—they produce an educated guess from surviving picture and available references, reaching losses copying cannot bridge, like reel-wide fading or a fifteen-frame gap.</p>
+      <p>Open-weight models do not recover lost film either. They produce an educated guess from surviving picture and available references, reaching losses copying cannot bridge, like reel-wide fading or a fifteen-frame gap.</p>
     </div>
     <div class="stack" style="--ar: 628 / 360">
       <div class="pic"><img src="assets/ex-ballroom-source.jpg" alt="Obsession trailer, a couple dancing in a ballroom, the scan faded to solid red"></div>
@@ -150,7 +154,7 @@ p + p { margin-top: 0.07in; }
     <div class="area" style="--g: 2">
       <div>
         <h3>Faded Color Recovery</h3>
-        <p>Reference-free color inference when a faded scan is the only surviving element. Chroma is generated from a synthetic reference, carried temporally across full shots, and composited onto source luma—preserving resolution, grain, and detail.</p>
+        <p>Reference-free color inference when a faded scan is the only surviving element. Chroma is generated from a synthetic reference, carried temporally across full shots, and composited onto source luma, preserving resolution, grain, and detail.</p>
       </div>
       <figure>
         <div class="pair">
@@ -241,11 +245,13 @@ p + p { margin-top: 0.07in; }
     </div>
     <div class="area stand" style="--g: 5">
       <h3>Where things stand</h3>
-      <p>Scoped research results: a working shot does not yet establish a reliable default for unseen footage.</p>
-      <p>Current video models operate at reduced resolution (~768 × 576) in ~10-second windows; full-resolution finishing is a separate pass.</p>
-      <p>Small faces, lip movement, and fast thin motion remain weak points in healing and reconstruction.</p>
-      <p>Inferred chroma is an interpretation unless confirmed by a historical reference.</p>
-      <p>Iteration time is the main bottleneck: complex shots still require multiple passes and full-resolution review.</p>
+      <ul class="stand-list">
+        <li><b>Scoped results:</b> A working shot does not yet establish a reliable default for unseen footage.</li>
+        <li><b>Resolution and length:</b> Current video models operate at ~768 × 576 in ~10-second windows; full-resolution finishing is a separate pass.</li>
+        <li><b>Motion limits:</b> Small faces, lip movement, and fast thin motion remain weak points in healing and reconstruction.</li>
+        <li><b>Color evidence:</b> Inferred chroma is an interpretation unless confirmed by a historical reference.</li>
+        <li><b>Iteration time:</b> Complex shots still require multiple passes and full-resolution review.</li>
+      </ul>
     </div>
   </section>
 
