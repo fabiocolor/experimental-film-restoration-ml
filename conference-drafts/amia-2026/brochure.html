@@ -88,41 +88,41 @@ p + p { margin-top: 0.07in; }
 
   <section class="panel flap">
     <div>
-      <h3>An educated guess, not a recovery</h3>
-      <p>The usual restoration tools borrow from the same frame, or from the frames around it. With nothing clean to copy, they interpolate. They mask the damage. They do not recover what was lost.</p>
-      <p>These models do not recover it either. They make an educated guess, based on what survives in the film and any reference to how it looked. That guess reaches where copying cannot: color faded in every frame, a gap of fifteen frames.</p>
+      <h3>Masking and inference</h3>
+      <p>Conventional restoration tools copy from clean parts of the frame or neighboring frames, masking damage rather than recovering lost information.</p>
+      <p>Open-weight models do not recover lost film either—they produce an educated guess from surviving picture and available references, reaching losses copying cannot bridge, like reel-wide fading or a fifteen-frame gap.</p>
     </div>
     <div class="stack" style="--ar: 628 / 360">
       <div class="pic"><img src="assets/ex-ballroom-source.jpg" alt="Obsession trailer, a couple dancing in a ballroom, the scan faded to solid red"></div>
       <div class="pic"><img src="assets/ex-ballroom-result.jpg" alt="The same frame with its color recovered"></div>
-      <p class="cap"><em>Obsession</em> (1976), the ballroom. A trailer faded to solid red, 254 frames of dancing and a moving camera.</p>
+      <p class="cap"><em>Obsession</em> (1976), ballroom trailer. 254 frames faded to red, chroma inferred on source luma.</p>
     </div>
     <div>
-      <h3>Keep the surviving picture</h3>
-      <p>Left on their own, these models want to change everything. So they only work where the film has nothing left. New color goes on the scan’s own brightness, so the grain and even the dirt stay. What is generated stays inside the damage, and is declared.</p>
-      <p>A person is always in the loop. A shot needs care to set up, and supervision. Once set up, it works quite well on its own.</p>
+      <h3>Constraining the models</h3>
+      <p>Left unconstrained, generative models alter grain and geometry. Here the original scan stays authoritative: inferred chroma is composited onto source luma, and spatial generation stays inside declared damage masks with full provenance.</p>
+      <p>The workflow is human-in-the-loop: shots need careful setup and review, then run reliably with minimal supervision.</p>
     </div>
   </section>
 
   <section class="panel back">
     <div>
       <h3>Run it yourself</h3>
-      <p>Start with one frame, the one on the cover. It is the first step of every color recovery shot.</p>
+      <p>Start with the single-frame workflow (cover shot), which builds the synthetic reference for a full shot.</p>
       <div class="kit">
         <figure><div class="pic"><img src="assets/kit-source.jpg" alt="The kit's test frame: Counter Attack, the waterfront, faded to red"></div><figcaption><b>1</b> Source frame</figcaption></figure>
         <figure><div class="pic"><img src="assets/kit-chart.png" alt="A softly blurred color chart"></div><figcaption><b>2</b> Color chart</figcaption></figure>
-        <figure><div class="pic"><img src="assets/kit-edges.png" alt="The edge map of the test frame, white lines on black"></div><figcaption><b>3</b> Edge map</figcaption></figure>
-        <figure><div class="pic"><img src="assets/kit-result.jpg" alt="The result: the model's color on the scan's own brightness"></div><figcaption><b>Result</b>, the color on the scan’s own brightness</figcaption></figure>
+        <figure><div class="pic"><img src="assets/kit-edges.png" alt="The edge map of the test frame, white lines on black"></div><figcaption><b>3</b> Canny edges</figcaption></figure>
+        <figure><div class="pic"><img src="assets/kit-result.jpg" alt="The result: inferred chroma composited on source luma"></div><figcaption><b>Result</b>, chroma on source luma</figcaption></figure>
       </div>
     </div>
     <ol class="steps">
-      <li>Install ComfyUI on a computer with an NVIDIA card, 8 GB of VRAM or more, and 32 GB of RAM. No custom nodes are needed.</li>
-      <li>Download the single-frame kit from the site, and the four model files it lists, about 31 GB.</li>
-      <li>Open the graph, load the three images and run. A frame takes under a minute on a recent card.</li>
-      <li>For your own frame, keep the chart and use the Detect edges node in the graph.</li>
-      <li>Compare the result with the scan at full size. Look for a changed face, an added object, color crossing an edge.</li>
+      <li>Install ComfyUI on an NVIDIA GPU (8 GB+ VRAM, 32 GB RAM). Built-in nodes only.</li>
+      <li>Download the single-frame kit and listed model weights (~31 GB).</li>
+      <li>Load the workflow and three inputs; one frame runs in under a minute on a current GPU.</li>
+      <li>For your own scan, keep the color chart and generate edges with the included Canny node.</li>
+      <li>Review the output against the scan at full resolution before shot propagation.</li>
     </ol>
-    <p><b>Whole shots</b> need 16 GB of VRAM or more, 24 or 32 GB for MiniMax H3, and Python. A 124-frame section takes 20 to 45 minutes on an RTX 5090. Those kits are on the site too.</p>
+    <p><b>Whole-shot kits</b> need 16 GB+ VRAM (24–32 GB for MiniMax H3) and Python; a 124-frame window runs in 20–45 minutes on an RTX 5090.</p>
     <div class="qr">
       <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
       <p><span class="url">fabiocolor.github.io/<br>experimental-film-<br>restoration-ml</span><br>info@fabiocolor.com</p>
@@ -138,7 +138,7 @@ p + p { margin-top: 0.07in; }
     <div class="stack">
       <div class="pic"><img src="assets/kit-source.jpg" alt="Counter Attack, a group on the waterfront, the scan faded to red"></div>
       <div class="pic"><img src="assets/kit-result.jpg" alt="The same frame with its color recovered"></div>
-      <p class="cap"><em>Counter Attack</em> (1976), the waterfront.</p>
+      <p class="cap"><em>Counter Attack</em> (1976), waterfront.</p>
     </div>
   </section>
 
@@ -150,34 +150,34 @@ p + p { margin-top: 0.07in; }
     <div class="area" style="--g: 2">
       <div>
         <h3>Faded Color Recovery</h3>
-        <p>When the faded scan is all that survives. The color is rebuilt from the film itself and carried through whole shots, pans, crowds, dancing and all, while every frame keeps the scan’s own brightness, grain and resolution.</p>
+        <p>Reference-free color inference when a faded scan is the only surviving element. Chroma is generated from a synthetic reference, carried temporally across full shots, and composited onto source luma—preserving resolution, grain, and detail.</p>
       </div>
       <figure>
         <div class="pair">
           <div class="pic"><img src="assets/ex-quarry-source.jpg" alt="Counter Attack, a rally at a quarry, the scan faded to red"></div>
           <div class="pic"><img src="assets/ex-quarry-result.jpg" alt="The same frame with its color recovered"></div>
         </div>
-        <p class="cap"><em>Counter Attack</em> (1976), the quarry. 681 frames, six sections, one color.</p>
+        <p class="cap"><em>Counter Attack</em> (1976), quarry. 681 frames across six sections, chroma composited on source luma.</p>
       </figure>
       <figure>
         <div class="pair" style="--ar: 1280 / 972">
           <div class="pic"><img src="assets/ex-juggernaut-source.jpg" alt="Juggernaut trailer, a crowded auditorium, faded to magenta"></div>
           <div class="pic"><img src="assets/ex-juggernaut-result.jpg" alt="The same frame with its color recovered"></div>
         </div>
-        <p class="cap"><em>Juggernaut</em> (1974), trailer. One frame, the color on the scan’s own brightness and detail.</p>
+        <p class="cap"><em>Juggernaut</em> (1974), trailer. Single-frame chroma inference composited on source luma.</p>
       </figure>
     </div>
     <div class="area">
       <div>
         <h3>Temporal CbCr</h3>
-        <p>When something with the color still survives: a DVD, a telecine, an overlapping negative, or a set of reviewed frames. A small model learns the color of that one shot in about 90 seconds and carries it through every frame.</p>
+        <p>Reference-driven chroma propagation from a historical element (DVD, telecine, overlapping negative) or reviewed teacher frames. A lightweight per-shot adapter trains in ~90 seconds and applies stable chroma across every frame.</p>
       </div>
       <figure>
         <div class="pair" style="--ar: 554 / 430">
           <div class="pic"><img src="assets/ex-candy-source.jpg" alt="Candy Candy opening titles, a 16mm print faded to pink"></div>
           <div class="pic"><img src="assets/ex-candy-result.jpg" alt="The same frame with the color learned from a DVD"></div>
         </div>
-        <p class="cap"><em>Candy Candy</em> (1976), a 16mm print faded to pink. The color learned from a PAL DVD in CopyCat, the first version of this model. The detail is the print’s.</p>
+        <p class="cap"><em>Candy Candy</em> (1976), 16mm print. Chroma learned from a PAL DVD in CopyCat (earlier Nuke baseline); print luma preserved.</p>
       </figure>
     </div>
   </section>
@@ -186,34 +186,34 @@ p + p { margin-top: 0.07in; }
     <div class="area">
       <div>
         <h3>Diffusion Healing</h3>
-        <p>Nitrate decay, or a gap of fifteen frames. Optical flow can bridge two or three missing frames. With a longer gap it is only interpolating, and it shows. So everything that survives is used first, and a video model generates only what is damaged or gone. Every generated area is on record.</p>
+        <p>Targeted repair for nitrate decay, partial frame loss, and bounded gaps beyond the two- to three-frame range of optical flow. Surviving elements are composited first; a video model generates only missing regions inside declared masks, with every generated pixel on record.</p>
       </div>
       <figure>
         <div class="pair" style="--ar: 640 / 488">
           <div class="pic"><img src="assets/ex-knights-826-source.jpg" alt="Knights of the Trail, a cowboy at a table, the right half of the nitrate frame lost to decay"></div>
           <div class="pic"><img src="assets/ex-knights-826-result.jpg" alt="The same frame healed"></div>
         </div>
-        <p class="cap"><em>Knights of the Trail</em>, nitrate, frame 826, the worst of the shot. The cowboy is the film’s. The wall, door and table are generated. Courtesy of the George Eastman Museum.</p>
+        <p class="cap"><em>Knights of the Trail</em> (1915), nitrate frame 826. Original actor preserved; decayed background generated. Courtesy of the George Eastman Museum.</p>
       </figure>
     </div>
     <div class="area" style="--g: 2">
       <div>
         <h3>Diffusion Full Reconstruction</h3>
-        <p>For films where every frame is damaged and normal tools have nothing clean to borrow from. A video model rebuilds the picture from what survives, shot after shot. It is a reconstruction, not proper film restoration, and it has a synthetic look. That look is an artifact of the open-weight models as they are right now. Later models may get closer to the film.</p>
+        <p>Whole-shot regeneration for elements where every frame is too damaged for conventional restoration. A video model rebuilds the shot from surviving structure and motion. The result is labeled as a reconstruction; its synthetic texture is a current artifact of open-weight models rather than a goal.</p>
       </div>
       <figure>
         <div class="pair" style="--ar: 768 / 560">
           <div class="pic"><img src="assets/ex-wong-source.jpg" alt="Flute players and a drummer, 16mm, the emulsion breaking up across the frame"></div>
           <div class="pic"><img src="assets/ex-wong-result.jpg" alt="The same frame rebuilt"></div>
         </div>
-        <p class="cap">Flute players, 16mm, Wong Rengifo collection. The emulsion breaking up across the whole frame.</p>
+        <p class="cap">Flute players, 16mm (Wong Rengifo collection). Whole-frame reconstruction from deteriorating emulsion.</p>
       </figure>
       <figure>
         <div class="pair" style="--ar: 560 / 384">
           <div class="pic"><img src="assets/ex-tinterillo-fg02-source.jpg" alt="El Tinterillo, a young man in a doorway, the damaged 16mm print"></div>
           <div class="pic"><img src="assets/ex-tinterillo-fg02-result.jpg" alt="The same frame rebuilt"></div>
         </div>
-        <p class="cap"><em>El Tinterillo</em>, shot FG02. The damaged 16mm print, and the shot rebuilt from the print, the telecine and one look reference.</p>
+        <p class="cap"><em>El Tinterillo</em>, shot FG02. Reconstructed from the damaged 16mm print, telecine, and synthetic look reference.</p>
       </figure>
     </div>
   </section>
@@ -222,7 +222,7 @@ p + p { margin-top: 0.07in; }
     <div class="area" style="--g: 2">
       <div>
         <h3>Black-and-White Colorization</h3>
-        <p>These films were shot in black and white, so there is no color to recover. Any color on top is a guess, but it can be an informed one. Orthochromatic stock is almost blind to red, so red lips record dark and a blue sky records pale. So the stock tells you which colors are plausible, up to a point. The picture itself is not touched.</p>
+        <p>Monochrome elements carry no original color, so every palette is an informed guess rather than a recovery. Orthochromatic and panchromatic spectral responses narrow which hues are plausible for a given grayscale while leaving the underlying picture intact.</p>
       </div>
       <figure>
         <div class="pair">
@@ -236,17 +236,16 @@ p + p { margin-top: 0.07in; }
           <div class="pic"><img src="assets/ex-general-train-source.jpg" alt="The General, a locomotive below pine trees, black and white"></div>
           <div class="pic"><img src="assets/ex-general-train-result.jpg" alt="The same frame with color added"></div>
         </div>
-        <p class="cap"><em>The General</em> (1926), the locomotive below the pines.</p>
+        <p class="cap"><em>The General</em> (1926), locomotive below the pines.</p>
       </figure>
     </div>
     <div class="area stand" style="--g: 5">
       <h3>Where things stand</h3>
-      <p>These are research results. A shot that works is not yet a default for new footage.</p>
-      <p>The video models see a reduced picture, about 768 × 576 and ten seconds at a time. The pass at the scan’s full resolution is a separate step.</p>
-      <p>In the reconstructed shots, small faces and lip movement are still unresolved.</p>
-      <p>Fast, thin movement, a hand or a drumstick, is still better kept from the film than generated.</p>
-      <p>Color is an interpretation unless surviving evidence confirms it.</p>
-      <p>Time is the real cost. Out of a 200-frame run you may keep only 50 and go again.</p>
+      <p>Scoped research results: a working shot does not yet establish a reliable default for unseen footage.</p>
+      <p>Current video models operate at reduced resolution (~768 × 576) in ~10-second windows; full-resolution finishing is a separate pass.</p>
+      <p>Small faces, lip movement, and fast thin motion remain weak points in healing and reconstruction.</p>
+      <p>Inferred chroma is an interpretation unless confirmed by a historical reference.</p>
+      <p>Iteration time is the main bottleneck: complex shots still require multiple passes and full-resolution review.</p>
     </div>
   </section>
 

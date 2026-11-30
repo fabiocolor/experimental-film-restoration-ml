@@ -142,6 +142,10 @@ Also changed, not marked by him: "None of it is one click…" in "Where things s
 
 Not changed: the stills. The council's suggested swaps (*Folgers* for *Juggernaut*, a second 1920s title for one *The General* pair) are still open. The approved poster and the public site keep their own wording, including the site's "put back what was actually lost", "Nothing is automatic" and "Phoenix or DIAMANT".
 
+## Handouts, sixth pass 30 Nov: repo and research wording
+
+Fabio asked to rewrite the handouts (`brochure.html` and `handout.html` — leaving the approved `poster.html` untouched) in the wording used across the repositories and research (`luma`, `chroma`, `synthetic reference`, `teacher frames`, `Temporal CbCr`, `Canny edge map`, `optical flow`, `provenance`, `human-in-the-loop`, `orthochromatic`/`panchromatic` spectral responses), removing the choppy, hyper-literal phrasing and over-explanations from pass 5 while keeping all factual corrections from 29–30 Nov (educated guess/inference rather than recovery, human-in-the-loop rather than "nothing is automatic", no other restoration software named, synthetic texture as a current open-weight model artifact, stock-informed colorization as an informed guess). Both `brochure.pdf` and `handout.pdf` rebuilt with zero overflow and under 1 MiB; `poster.html` and `poster.pdf` remain unchanged.
+
 ## What AMIA asks for
 
 - **Size:** "The space provided for each poster is 3'Hx3'L." From *AMIA 2026 - Poster Session Information.pdf*, emailed to Fabio by Laura Rooney on 15 Nov 2026. The older website FAQ says 20 × 30 in up to 30 × 40 in; the 2026 sheet is the current one, so 36 × 36 in stands.

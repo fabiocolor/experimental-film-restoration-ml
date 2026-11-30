@@ -87,7 +87,7 @@ h2 { font-weight: 800; font-size: 10.4pt; color: var(--ink); margin-bottom: 0.07
       <p class="byline"><b>Fabio P. Bedoya Huerta</b> · Independent research in film restoration</p>
       <p class="rule">Whatever survives in the film is evidence.<br>The models only fill what is lost.</p>
     </div>
-    <p class="lede">For many films, the only copy left is a faded or damaged print. Digital restoration was never about recovery. It was always about masking. Open-weight models make it possible to approach problems that were not technically or financially feasible before. They work with the scan as it is, as one pipeline on a local machine.</p>
+    <p class="lede">For many archival films, the only surviving element is a faded or damaged print. Conventional tools mask defects by copying nearby pixels; open-weight models infer missing color or picture from what survives, running locally in one constrained pipeline.</p>
   </header>
 
   <section>
@@ -97,96 +97,94 @@ h2 { font-weight: 800; font-size: 10.4pt; color: var(--ink); margin-bottom: 0.07
       <div class="what">
         <h3>Faded Color Recovery: one frame</h3>
         <p class="film"><em>Reptilicus</em> (1961) · 35mm trailer</p>
-        <p>When no reference survives, the first step is to create one: an approved color frame for each shot.</p>
-        <p>A softly blurred color chart guides the color without giving the model anything else to copy.</p>
+        <p>Without a historical reference, the first step is generating a synthetic reference for each shot.</p>
+        <p>A blurred color chart and a hard-Canny edge map guide chroma without altering geometry.</p>
         <p class="model">Qwen Image Edit</p>
       </div>
-      <figure class="tile"><figcaption class="lab">The faded scan</figcaption><div class="pic"><img src="assets/rep-scan.jpg" alt="Faded magenta frame of a woman standing above a crowded beach, Reptilicus trailer"></div></figure>
+      <figure class="tile"><figcaption class="lab">Faded scan</figcaption><div class="pic"><img src="assets/rep-scan.jpg" alt="Faded magenta frame of a woman standing above a crowded beach, Reptilicus trailer"></div></figure>
       <figure class="tile" data-j="+"><figcaption class="lab">Color chart</figcaption><div class="pic"><img src="assets/step-2-chart.jpg" alt="Softly blurred color chart"></div></figure>
-      <figure class="tile" data-j="+"><figcaption class="lab">Edges</figcaption><div class="pic"><img src="assets/rep-edges.jpg" alt="Edge map of the same frame"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">The model’s frame</figcaption><div class="pic"><img src="assets/rep-model.jpg" alt="The image model’s output: the frame in color"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Color only, on the original scan</figcaption><div class="pic"><img src="assets/rep-color.jpg" alt="The model’s color laid on the brightness of the scan"></div></figure>
+      <figure class="tile" data-j="+"><figcaption class="lab">Canny edges</figcaption><div class="pic"><img src="assets/rep-edges.jpg" alt="Edge map of the same frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Model output</figcaption><div class="pic"><img src="assets/rep-model.jpg" alt="The image model’s output: the frame in color"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Chroma on source luma</figcaption><div class="pic"><img src="assets/rep-color.jpg" alt="The model’s color laid on the brightness of the scan"></div></figure>
 
       <div class="sep"></div>
 
       <div class="what">
         <h3>Faded Color Recovery: the whole shot</h3>
         <p class="film"><em>Counter Attack</em> (1976) · 35mm</p>
-        <p>One good frame is a thumbnail. A restoration needs the whole shot to agree with itself.</p>
-        <p>A video model carries the approved color through the shot. Then Temporal CbCr, a small model, learns that color and keeps it steady.</p>
-        <p class="model">MiniMax H3 + Alibaba PAI ControlNet, then the Temporal CbCr adapter</p>
+        <p>A video model propagates the synthetic reference across the shot using per-frame edge conditioning.</p>
+        <p>Reviewed teacher frames then train the Temporal CbCr adapter to hold chroma steady on source luma.</p>
+        <p class="model">MiniMax H3 + Alibaba PAI ControlNet, then Temporal CbCr adapter</p>
       </div>
-      <figure class="tile"><figcaption class="lab">The faded scan</figcaption><div class="pic"><img src="assets/shot-scan.jpg" alt="Faded magenta frame of a crowd looking up, Counter Attack"></div></figure>
-      <figure class="tile" data-j="+"><figcaption class="lab">Approved color frame</figcaption><div class="pic"><img src="assets/shot-reference.jpg" alt="An approved color frame from the same scene"></div></figure>
-      <figure class="tile" data-j="+"><figcaption class="lab">Edges of every frame</figcaption><div class="pic"><img src="assets/shot-edges.jpg" alt="Edge map of the crowd frame"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">The video model’s output</figcaption><div class="pic"><img src="assets/shot-model.jpg" alt="The video model’s output for the crowd frame"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Color only, on the original scan</figcaption><div class="pic"><img src="assets/shot-color.jpg" alt="The video model’s color laid on the brightness of the scan"></div></figure>
+      <figure class="tile"><figcaption class="lab">Faded scan</figcaption><div class="pic"><img src="assets/shot-scan.jpg" alt="Faded magenta frame of a crowd looking up, Counter Attack"></div></figure>
+      <figure class="tile" data-j="+"><figcaption class="lab">Synthetic reference</figcaption><div class="pic"><img src="assets/shot-reference.jpg" alt="An approved color frame from the same scene"></div></figure>
+      <figure class="tile" data-j="+"><figcaption class="lab">Per-frame edges</figcaption><div class="pic"><img src="assets/shot-edges.jpg" alt="Edge map of the crowd frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Video model output</figcaption><div class="pic"><img src="assets/shot-model.jpg" alt="The video model’s output for the crowd frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Chroma on source luma</figcaption><div class="pic"><img src="assets/shot-color.jpg" alt="The video model’s color laid on the brightness of the scan"></div></figure>
 
       <div class="sep"></div>
 
       <div class="what">
         <h3>Diffusion Full Reconstruction</h3>
         <p class="film"><em>El Tinterillo</em> · 16mm</p>
-        <p>A damaged 16mm print and a soft, cropped telecine are all that survive.</p>
-        <p>A video model rebuilds the picture from what survives, following its structure and movement. The result is partly synthetic, and that has to be declared.</p>
-        <p class="model">MiniMax H3. Reference still made with ChatGPT Images.</p>
+        <p>Only a heavily damaged 16mm print and a soft, cropped telecine survive.</p>
+        <p>A video model reconstructs the shot from their combined structure and motion. Its synthetic texture is a current artifact of open-weight models and is labeled as reconstruction.</p>
+        <p class="model">MiniMax H3; look reference via ChatGPT Images</p>
       </div>
       <figure class="tile"><figcaption class="lab">Surviving 16mm print</figcaption><div class="pic"><img src="assets/stairs-16mm.jpg" alt="Heavily damaged 16mm frame of a man at a wooden railing, El Tinterillo"></div></figure>
       <figure class="tile" data-j="+"><figcaption class="lab">Surviving telecine</figcaption><div class="pic"><img src="assets/stairs-telecine.jpg" alt="The same frame from a telecine: cleaner, but soft and cropped"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Hybrid of both</figcaption><div class="pic"><img src="assets/stairs-hybrid.jpg" alt="The telecine placed inside the 16mm frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Hybrid guide</figcaption><div class="pic"><img src="assets/stairs-hybrid.jpg" alt="The telecine placed inside the 16mm frame"></div></figure>
       <figure class="tile" data-j="+"><figcaption class="lab">Synthetic reference</figcaption><div class="pic"><img src="assets/stairs-reference.jpg" alt="A synthetic reference still for the look of the shot"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Result</figcaption><div class="pic"><img src="assets/stairs-result.jpg" alt="The rebuilt frame"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Reconstruction</figcaption><div class="pic"><img src="assets/stairs-result.jpg" alt="The rebuilt frame"></div></figure>
 
       <div class="sep"></div>
 
       <div class="what">
         <h3>Diffusion Healing: nitrate decay</h3>
         <p class="film"><em>Fatty’s Day Off</em> (1913) · nitrate</p>
-        <p>Nitrate decay took about 40% of the first frame, and almost all of the second.</p>
-        <p>Only the damaged area is generated, from the frames around it. The rest is the scan, untouched.</p>
+        <p>Nitrate decay destroyed ~40% of the first frame and nearly all of the second.</p>
+        <p>Generation is restricted to the declared mask using neighboring frames; pixels outside the mask remain untouched.</p>
       </div>
-      <figure class="tile"><figcaption class="lab">The nitrate scan</figcaption><div class="pic"><img src="assets/fdo-source-1962.jpg" alt="Nitrate decay wiping out both heads and the frame edges"></div></figure>
-      <figure class="tile" data-j="+"><figcaption class="lab">The damage, marked in red</figcaption><div class="pic"><img src="assets/fdo-mask-1962.jpg" alt="The same frame with the damaged area marked in red"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Result</figcaption><div class="pic"><img src="assets/fdo-healed-1962.jpg" alt="The frame with the damaged area reconstructed"></div></figure>
-      <figure class="tile"><figcaption class="lab">A frame lost to decay</figcaption><div class="pic"><img src="assets/fdo-source-1946.jpg" alt="A frame of the same shot almost entirely white from nitrate decay"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Rebuilt from the frames around it</figcaption><div class="pic"><img src="assets/fdo-rebuilt-1946.jpg" alt="The lost frame rebuilt: a man lifting his hat beside a woman on a beach"></div></figure>
+      <figure class="tile"><figcaption class="lab">Nitrate scan</figcaption><div class="pic"><img src="assets/fdo-source-1962.jpg" alt="Nitrate decay wiping out both heads and the frame edges"></div></figure>
+      <figure class="tile" data-j="+"><figcaption class="lab">Repair mask</figcaption><div class="pic"><img src="assets/fdo-mask-1962.jpg" alt="The same frame with the damaged area marked in red"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Healed frame</figcaption><div class="pic"><img src="assets/fdo-healed-1962.jpg" alt="The frame with the damaged area reconstructed"></div></figure>
+      <figure class="tile"><figcaption class="lab">Lost frame</figcaption><div class="pic"><img src="assets/fdo-source-1946.jpg" alt="A frame of the same shot almost entirely white from nitrate decay"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Inferred from neighbors</figcaption><div class="pic"><img src="assets/fdo-rebuilt-1946.jpg" alt="The lost frame rebuilt: a man lifting his hat beside a woman on a beach"></div></figure>
 
       <div class="sep"></div>
 
       <div class="what">
         <h3>Diffusion Healing: a 15-frame gap</h3>
         <p class="film"><em>Poison Pen</em> (1939) · camera negative</p>
-        <p>The movement is tracked before and after the gap and carried through, and the picture is generated on top.</p>
-        <p>Only the missing frames are generated. Every original frame stays untouched.</p>
+        <p>Motion is tracked before and after the gap and interpolated as pose guides for the video model.</p>
+        <p>Only missing frames are generated; every surviving frame remains untouched, with provenance recorded.</p>
         <p class="model">Wan VACE</p>
       </div>
-      <figure class="tile"><figcaption class="lab">Last frame before the gap</figcaption><div class="pic"><img src="assets/gap-before.jpg" alt="Three people in a room: the last surviving frame before the gap, Poison Pen"></div></figure>
-      <figure class="tile"><figcaption class="lab">The gap: 15 missing frames</figcaption><div class="pic" role="img" aria-label="Black frame standing for the 15 missing frames"></div></figure>
-      <figure class="tile"><figcaption class="lab">First frame after the gap</figcaption><div class="pic"><img src="assets/gap-after.jpg" alt="The first surviving frame after the gap"></div></figure>
-      <figure class="tile" data-j="→"><figcaption class="lab">Movement carried through</figcaption><div class="pic"><img src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap"></div></figure>
+      <figure class="tile"><figcaption class="lab">Last surviving frame</figcaption><div class="pic"><img src="assets/gap-before.jpg" alt="Three people in a room: the last surviving frame before the gap, Poison Pen"></div></figure>
+      <figure class="tile"><figcaption class="lab">15-frame gap</figcaption><div class="pic" role="img" aria-label="Black frame standing for the 15 missing frames"></div></figure>
+      <figure class="tile"><figcaption class="lab">First frame after gap</figcaption><div class="pic"><img src="assets/gap-after.jpg" alt="The first surviving frame after the gap"></div></figure>
+      <figure class="tile" data-j="→"><figcaption class="lab">Tracked motion</figcaption><div class="pic"><img src="assets/pp-pose-031.jpg" alt="Skeletons of the three actors tracked across the gap"></div></figure>
       <figure class="tile" data-j="→"><figcaption class="lab">Generated frame</figcaption><div class="pic"><img src="assets/pp-rebuilt-031.jpg" alt="A frame generated inside the gap, following the tracked movement"></div></figure>
     </div>
   </section>
 
   <section class="close">
     <div>
-      <h3>What worked</h3>
-      <p>Keeping the film’s own picture and letting the model add only what is missing: the color, a gap, a damaged area.</p>
-      <p>Control helps the most. Edges, tracked movement and registration keep the model on the film, not on its own idea of it.</p>
+      <h3>What works</h3>
+      <p>Keeping source luma and surviving frames authoritative while bounding models to chroma, masks, or frame gaps.</p>
+      <p>Explicit conditioning—Canny edges, pose tracking, and registration—keeps outputs aligned to the film.</p>
     </div>
     <div>
-      <h3>What still needs to improve</h3>
-      <p>Resolution and length. The models still see a reduced picture, about ten seconds at a time.</p>
-      <p>There is no free compute, even if you own the computer.</p>
-      <p>And none of it is one click. It takes patience, and a restorer to decide what is acceptable and to say what was generated.</p>
+      <h3>Current limits</h3>
+      <p>Video models still operate at reduced resolution (~768 × 576) in ~10-second windows; full-resolution finishing is a separate pass.</p>
+      <p>Workflows stay human-in-the-loop: shots take careful setup and review, then run reliably once configured.</p>
     </div>
     <div>
       <h3>Next</h3>
-      <p>These models improve every few months.</p>
-      <p>Next is the original resolution for the healed and reconstructed shots, and one app that runs the color workflow on new shots.</p>
+      <p>Native-resolution finishing for healing and reconstruction, and a local workstation app to run the color pipeline across new reels.</p>
     </div>
     <div>
-      <h3>Published openly</h3>
+      <h3>Workflows &amp; kits</h3>
       <div class="qr">
         <a href="https://fabiocolor.github.io/experimental-film-restoration-ml/"><img src="assets/qr-site.svg" alt="QR code to the workflows and examples"></a>
         <p><span class="url">fabiocolor.github.io/<br>experimental-film-restoration-ml</span><br>info@fabiocolor.com</p>
