@@ -99,7 +99,7 @@ One shot per film from public-domain fiction and non-fiction of the 1920s. The p
 
 Fifteen stock-route shots have reviewed results, whole shots with the scan's grain and damage, because the picture is never touched. The four 1920s fiction shots were made at half the scan's size; their full-resolution pass is still to do. A pan with several anchors holds its colour. The next tests are more complex movement and more complex subjects.
 
-Skin can come out too red on the earliest shots, foliage in some exteriors still looks artificial, and a soft, low-detail source gives the model too little to hold on to. The route is not published yet; the examples are here, and the graphs follow once the stock models are settled.
+Skin can come out too red on the earliest shots, foliage in some exteriors still looks artificial, and a soft, low-detail source gives the model too little to hold on to. The graph that runs on the laptop is shown step by step, with its prompt, on [how the workflows work]({{ '/how-the-workflows-work/' | relative_url }}#5-black-and-white-colourization); the downloadable kit follows once the stock models are settled.
 
 ## Sources and references
 

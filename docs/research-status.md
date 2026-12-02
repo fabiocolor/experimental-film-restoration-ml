@@ -8,7 +8,7 @@ permalink: /research-status/
 
 # Where things stand
 
-Updated 11 November 2026. These are scoped research results and open questions. A demonstrated shot does not establish a reliable default for new footage, an integrated app workflow or a finished restoration.
+Updated 2 December 2026. These are scoped research results and open questions. A demonstrated shot does not establish a reliable default for new footage, an integrated app workflow or a finished restoration.
 
 ## 1. Faded colour recovery
 
@@ -30,7 +30,7 @@ The Nuke template for CopyCat is on the [releases page](https://github.com/fabio
 
 ## 3. Diffusion healing
 
-Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. A fifteen-frame hole in a camera negative (*Poison Pen*, 1939), with the sound running on, was filled with the actors' movement tracked across the gap; those tests were closed on 28 September at test scope and are not shown here. Healing tests on a public-domain nitrate title were paused on 25 October, when testing moved into the research application.
+Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. A second nitrate title, *Fatty's Day Off* (1913), was approved on 24 November: 41 frames at the scan's full resolution, where only the marked decay is generated and a frame almost entirely lost is rebuilt from its neighbours ([examples]({{ '/diffusion-healing/' | relative_url }})).
 
 The healed shot is at working size (640 × 512); the pass at the scan's full resolution is a separate step. And none of it is one click.
 
@@ -52,13 +52,13 @@ Known-colour tests distinguish a useful stock constraint from correct object col
 
 See [black-and-white colourization]({{ '/black-and-white-colourization/' | relative_url }}).
 
-## 6. Diffusion Upscaling
+## 6. Magnetic tape diffusion upscaling
 
-**Research idea.** Reference-based video upscaling and basic resolution/detail enhancement, separate from whole-shot regeneration and selective healing. No workflow, benchmark or result is qualified for the new project. A first audit of candidate tape-derived sources on 28 October found neither clean enough to go on with; no upscaling has been run. Historical Tinterillo upscaling records remain Full Reconstruction evidence. See [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}).
+**For video and magnetic-tape sources only, never for film material** (owner ruling, 15 November 2026). On that date the earlier reference-based upscaling idea and the tape upscaling work became one line. A default route has been chosen for testing: a video super-resolution model at 4× with wavelet colour correction. In a comparison with a fusion of two upscalers it was preferred on its own, except on text and logos, which need a separate pass. These are working decisions on test material, not published results; nothing from this line is shown on the site yet. Historical Tinterillo upscaling records remain Full Reconstruction evidence. See [magnetic tape diffusion upscaling]({{ '/diffusion-upscaling/' | relative_url }}).
 
-## 7. Diffusion Inpainting
+## 7. Scratch repair, now part of Healing
 
-Selective scratch repair is a separate experimental line: declare a repair mask, use surviving spatial and temporal evidence, retain the raw diffusion result, and protect all channels outside the mask. A first round was approved with notes on 14 October; later rounds had changes requested, and the current candidate, a recovery-first preparation followed by a light diffusion pass, awaits review. The masks are working decisions, not approved results, and none of this establishes full-resolution, full-length acceptance. Temporal boundaries, fine scratches and authentic photographed lines require inspection.
+Since 22 November 2026 selective scratch repair is part of [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}): one line for masked repair where the surviving picture is the authority. The rule is the same: declare a repair mask, use the surviving evidence around it, keep the raw diffusion result, and protect everything outside the mask. A first round was approved with notes on 14 October. Later trials on persistent scratches, spots and hairs, in late November, were closed as negative results, so no new scratch result is approved. Gaps of several blank frames are now classed as Full Reconstruction, because nothing of the picture survives inside the gap.
 
 ## App integration
 
