@@ -23,6 +23,24 @@ The screenshots are the graphs as they are, not drawings of them. Some are the p
 - **Notes** are the boxes with text and no wires. They say what the step does and what should and should not happen on the footage.
 - Settings sit inside the nodes: model files, prompt, seed, steps, cfg, sampler. ComfyUI writes the whole graph into every image it saves, so a result can be traced back to exactly the graph that made it.
 
+## The idea behind every graph: constraint
+
+These models can do a lot, and that is the problem. Give one a faded frame and a prompt and it will change whatever it likes: faces, edges, objects, grain. In film that is no use. So most of each graph is there to restrict the model, and most of the time goes into finding those restrictions. Three of them come back in every process on this page:
+
+1. **The prompt says what to do and what not to touch.** Image and video models still need text, even when the input is a picture. Here the prompt asks for colour only and for the frame to stay the same.
+2. **An edge map holds the geometry.** This is the ControlNet idea. A ControlNet is an extra input the model has been trained to obey, not as content but as a template: here, the edges of the frame. The model reads it as "the picture must keep these lines", so the colour has to sit inside the film's own shapes. Without it, maybe three out of ten runs come out usable; with it, the model behaves.
+3. **Only what is needed is taken from the model.** The model works at a reduced size and its frame looks soft and a bit synthetic. So it is never the result. Only its colour is taken and laid onto the scan at the scan's own resolution, which keeps the film's brightness, grain and damage. Colour doesn't need much resolution, so this works well. In healing and reconstruction the same idea is a mask: outside it, every pixel is the scan.
+
+*Counter Attack* (1976), the crowd:
+
+<div class="wf-flow wf-n3">
+  <div class="wf-item"><figure><img src="{{ '/images_kebab/workflows/whole-shot-3.jpg' | relative_url }}" alt="The edge map" loading="lazy"><figcaption><strong>The edge map</strong> Taken from the scan. It tells the model where the lines are.</figcaption></figure></div>
+  <div class="wf-item"><span class="wf-op" aria-hidden="true">→</span><figure><img src="{{ '/images_kebab/workflows/whole-shot-4.jpg' | relative_url }}" alt="The model's frame" loading="lazy"><figcaption><strong>The model's frame</strong> Reduced in size and a bit soft, but its shapes follow the edges.</figcaption></figure></div>
+  <div class="wf-item"><span class="wf-op" aria-hidden="true">→</span><figure><img src="{{ '/images_kebab/workflows/whole-shot-5.jpg' | relative_url }}" alt="Only its colour, on the scan" loading="lazy"><figcaption><strong>Only its colour, on the scan</strong> The picture is still the film's.</figcaption></figure></div>
+</div>
+
+Then there is time. One good frame is not hard to get. Making every other frame of the shot agree with it, without the geometry drifting, was the difficult part, and with open-weight models on local hardware it only became possible around June 2026. Section 2 shows how.
+
 ## 1. Faded colour recovery: one frame
 
 When the faded scan is all that survives, the first step is to make one colour frame for the shot and approve it at full size. *Reptilicus* (1961), a 35mm trailer:
@@ -167,6 +185,18 @@ Colour for films shot in black and white. The colour is an interpretation, and t
 </div>
 
 More on [black-and-white colourization]({{ '/black-and-white-colourization/' | relative_url }}).
+
+## Questions from the workshop
+
+**Which models?** Qwen Image Edit (2511) for single frames, MiniMax H3 with Alibaba's Fun ControlNet for whole shots, and Wan 2.1 VACE for healing and gaps. Most open-weight image and video models right now come from Chinese companies. They are general-purpose models made to create and edit images, so the work is in constraining them to restoration.
+
+**Why open-weight models, run locally?** Three reasons. Cloud services for these models are expensive at the scale of a whole shot or a whole film. Many of them restrict what footage you can upload, and client footage often can't leave the building anyway. And you need a lot of trial and error, which only works when the pipeline is yours. Small tests on cloud services are fine.
+
+**What does it cost?** The hardware and the electricity. Once you have a capable GPU, a run costs nothing per frame, only time. See [where things stand]({{ '/research-status/' | relative_url }}#hardware) for what each area needs.
+
+**Did you train your own model?** I tried, and it didn't work out: a lot of time and money for nothing usable. The exception is the small [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}) adapter, which is trained for one shot in minutes.
+
+**Will it always look like this?** Probably not. The graphs are complicated because ComfyUI gives you every control at once. In the end most people should only see the input and the output, with the graph underneath. Until then, this page is the graph.
 
 ## What the graphs don't show
 
