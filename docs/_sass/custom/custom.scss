@@ -1458,3 +1458,22 @@ a {
   .wf-op { display: none; }
   .wf-steps img { height: 14rem; }
 }
+
+// Step-by-step walk through a production process
+.wf-walk { counter-reset: none; margin: 1.5rem 0 2rem; display: flex; flex-direction: column; gap: 1.25rem; }
+.wf-step { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 1.25rem; align-items: start;
+  padding-top: 1.25rem; border-top: 1px solid rgba(127,127,127,.25);
+  > a img { width: 100%; height: auto; display: block; border-radius: 3px; }
+  p { margin: .25rem 0 0; }
+}
+.wf-step-graph { display: block;
+  .wf-graph { margin: .9rem 0 .6rem; }
+}
+.wf-tag { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; opacity: .7; }
+.wf-step-title { font-weight: 600; margin-top: .1rem !important; }
+.wf-card { background: #1b1b1b; color: #e8e8e8; border-radius: 3px; padding: 1rem 1.1rem; font-size: .92rem;
+  .wf-card-head { font-weight: 600; margin: 0 0 .4rem; }
+  ul { margin: 0; padding-left: 1.1rem; }
+}
+.wf-out img { outline: 2px solid var(--accent, #c0392b); outline-offset: -2px; }
+@media (max-width: 50rem) { .wf-step { grid-template-columns: 1fr; } }
