@@ -30,7 +30,7 @@ The Nuke template for CopyCat is on the [releases page](https://github.com/fabio
 
 ## 3. Diffusion healing
 
-Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. A fifteen-frame hole in a camera negative (*Poison Pen*, 1939), with the sound running on, was filled with the actors' movement tracked across the gap; those tests were closed on 28 September at test scope and are not shown here. Healing tests on a public-domain nitrate title were paused on 25 October, when testing moved into the research application.
+Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. A second nitrate title, *Fatty's Day Off* (1913), was approved on 24 November: 41 frames at the scan's full resolution, where only the marked decay is generated and a frame almost entirely lost is rebuilt from its neighbours ([examples]({{ '/diffusion-healing/' | relative_url }})).
 
 The healed shot is at working size (640 × 512); the pass at the scan's full resolution is a separate step. And none of it is one click.
 
@@ -58,7 +58,7 @@ See [black-and-white colourization]({{ '/black-and-white-colourization/' | relat
 
 ## 7. Scratch repair, now part of Healing
 
-Since 22 November 2026 selective scratch repair is part of [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}): one line for masked repair where the surviving picture is the authority. The rule is the same: declare a repair mask, use the surviving evidence around it, keep the raw diffusion result, and protect everything outside the mask. A first round was approved with notes on 14 October. Later trials on persistent scratches, spots and hairs, in late November, were closed as negative results, so no new scratch result is approved. Gaps of several blank frames, such as the fifteen frames of *Poison Pen*, are now classed as Full Reconstruction, because nothing of the picture survives inside the gap.
+Since 22 November 2026 selective scratch repair is part of [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}): one line for masked repair where the surviving picture is the authority. The rule is the same: declare a repair mask, use the surviving evidence around it, keep the raw diffusion result, and protect everything outside the mask. A first round was approved with notes on 14 October. Later trials on persistent scratches, spots and hairs, in late November, were closed as negative results, so no new scratch result is approved. Gaps of several blank frames are now classed as Full Reconstruction, because nothing of the picture survives inside the gap.
 
 ## App integration
 
