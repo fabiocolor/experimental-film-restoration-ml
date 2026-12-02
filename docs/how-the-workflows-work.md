@@ -136,6 +136,14 @@ Healing is for shots where most of the picture survives. Everything that survive
   <div class="wf-item"><a href="{{ '/images_kebab/workflows/knights-healing-step5.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/knights-healing-step5.jpg' | relative_url }}" alt="Step 5 of the graph: Preserve and save" loading="lazy"></a><p><strong>5 · Preserve and save</strong> Only the masked damage is replaced. The surviving person, hands and bag stay the scan's, and so do the scratches inside the protected areas.</p></div>
 </div>
 
+The same rule on a second nitrate title, *Fatty's Day Off* (1913), approved on 24 November 2026. Here the damage is marked as a mask first, image editing (Qwen Image Edit 2511) repairs the frames that still carry most of the picture, and Wan VACE rebuilds a frame that is almost entirely lost from the frames around it. Frame 1962:
+
+<div class="wf-flow wf-n3">
+  <div class="wf-item"><figure><img src="{{ '/images_kebab/workflows/healing-fdo-1.jpg' | relative_url }}" alt="The nitrate scan" loading="lazy"><figcaption><strong>The nitrate scan</strong> Decay over the heads and edges.</figcaption></figure></div>
+  <div class="wf-item"><span class="wf-op" aria-hidden="true">+</span><figure><img src="{{ '/images_kebab/workflows/healing-fdo-2.jpg' | relative_url }}" alt="The damage, marked in red" loading="lazy"><figcaption><strong>The damage, marked in red</strong> Only here may pixels change.</figcaption></figure></div>
+  <div class="wf-item"><span class="wf-op" aria-hidden="true">→</span><figure><img src="{{ '/images_kebab/workflows/healing-fdo-3.jpg' | relative_url }}" alt="Healed" loading="lazy"><figcaption><strong>Healed</strong> Outside the mask, the scan.</figcaption></figure></div>
+</div>
+
 More on [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}).
 
 ## 5. Black-and-white colourization

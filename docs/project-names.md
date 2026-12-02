@@ -12,10 +12,10 @@ Current names and purposes, clarified on 23 October 2026 and updated on 15 and 2
 - **[Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }})**:
   whole-frame and whole-shot regeneration when all or most surviving picture
   evidence is unusable in its current state, including gaps of several blank
-  frames such as the fifteen frames of Poison Pen. Tinterillo is the example.
+  frames. Tinterillo is the example.
 - **[Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})**: selective,
   masked repair of specific defects and missing areas when substantial usable
-  evidence survives, as in Knights of the Trail. Since 22 November 2026 it also
+  evidence survives, as in Knights of the Trail and Fatty's Day Off. Since 22 November 2026 it also
   covers the scratch repair that was called Diffusion Inpainting.
 - **[Magnetic Tape Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }})**:
   upscaling for video and magnetic-tape sources, never for film material. Since
@@ -28,7 +28,7 @@ The Tinterillo project was previously called **Diffusion Upscaling**, then
 **Diffusion Reconstruction**. Its current name is **Diffusion Full
 Reconstruction**. The older Poison Pen and Knights project was called
 **Diffusion Reconstruction**, then **Diffusion Healing**; since 22 November 2026
-blank-frame gaps like Poison Pen's belong to Full Reconstruction. **Diffusion
+blank-frame gaps belong to Full Reconstruction. **Diffusion
 Inpainting** (scratch repair) is now part of Healing. Read the subject,
 date and owning project together; the old word alone is ambiguous.
 
