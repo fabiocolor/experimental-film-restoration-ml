@@ -4,6 +4,12 @@ All notable changes to this repository are documented here.
 
 ## [Unreleased]
 
+### 7 December 2026: Full Reconstruction / Healing split restated
+
+- Owner restatement: Diffusion Full Reconstruction makes whole frames (frames created out of nothing, or completely destroyed images redrawn against a synthetic target); Diffusion Healing applies targeted fixes to parts of a frame and keeps the rest of the original picture. The test is what the diffusion does, not how much picture survives.
+- Examples: Full Reconstruction — Tinterillo, Poison Pen, the Wong flute players; Healing — Knights of the Trail, Fatty's Day Off. Poison Pen's filled fifteen-frame gap now counts as full reconstruction.
+- Updated the project names, Healing, Full Reconstruction, Upscaling and status pages and the three conference-companion notes. Page and file addresses are unchanged; earlier entries keep their dated terminology.
+
 ### 11 November 2026 (later): owner rulings
 
 - The Wong flute players shot moved from Diffusion Healing to Diffusion Full Reconstruction (owner ruling: whole-shot regeneration is full reconstruction). Its figures, files and second-pass kit are now on the full reconstruction page; the record, the example index, the credits, the downloads index and the status page follow. Page and file addresses are unchanged.
