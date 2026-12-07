@@ -26,7 +26,7 @@ So this calls for a different approach. A video model rebuilds the picture from 
 </figure>
 
 
-Current scope: whole-shot diffusion when all or most surviving picture evidence is unusable in its current state. [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}) repairs specific losses when substantial usable evidence survives. [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) is the separate reference-based video enhancement idea. Historical Tinterillo upscaling records belong to Full Reconstruction. See [project names]({{ '/project-names/' | relative_url }}).
+Current scope (restated 7 December 2026): diffusion that makes the whole frame—frames created out of nothing (missing or blank frames, total-loss gaps), or completely destroyed images redrawn in full against a synthetic target. [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}) applies targeted diffusion fixes to parts of a frame and keeps the rest of the original picture. [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) is the separate reference-based video enhancement idea. Historical Tinterillo upscaling records belong to Full Reconstruction. See [project names]({{ '/project-names/' | relative_url }}).
 
 ## How it works
 

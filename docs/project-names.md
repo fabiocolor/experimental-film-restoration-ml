@@ -7,28 +7,34 @@ permalink: /project-names/
 
 # Project names
 
-Current names and purposes, clarified on 23 October 2026 and updated on 15 and 22 November 2026:
+Current names and purposes, clarified on 23 October 2026, updated on 15 and 22 November 2026, and with the Full Reconstruction / Healing split restated on 7 December 2026:
 
 - **[Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }})**:
-  whole-frame and whole-shot regeneration when all or most surviving picture
-  evidence is unusable in its current state, including gaps of several blank
-  frames. Tinterillo is the example.
-- **[Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})**: selective,
-  masked repair of specific defects and missing areas when substantial usable
-  evidence survives, as in Knights of the Trail and Fatty's Day Off. Since 22 November 2026 it also
-  covers the scratch repair that was called Diffusion Inpainting.
+  diffusion makes the whole frame. It creates frames out of nothing (missing or
+  blank frames, total-loss gaps), or treats a completely destroyed image as gone
+  and redraws the whole frame against a synthetic target. Examples: Tinterillo,
+  Poison Pen and the Wong flute players.
+- **[Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})**: targeted
+  diffusion fixes on parts of a frame, with the rest of the frame kept as the
+  original picture. Examples: Knights of the Trail and Fatty's Day Off. Since
+  22 November 2026 it also covers the scratch repair that was called Diffusion
+  Inpainting.
 - **[Magnetic Tape Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }})**:
   upscaling for video and magnetic-tape sources, never for film material. Since
   15 November 2026 it includes the reference-based upscaling idea that was
   called Diffusion Upscaling.
+
+The test between the first two is what the diffusion does, not how damaged the
+footage looks or which model runs: whole frames made is Full Reconstruction;
+parts of frames fixed is Healing.
 
 ## Reading older names
 
 The Tinterillo project was previously called **Diffusion Upscaling**, then
 **Diffusion Reconstruction**. Its current name is **Diffusion Full
 Reconstruction**. The older Poison Pen and Knights project was called
-**Diffusion Reconstruction**, then **Diffusion Healing**; since 22 November 2026
-blank-frame gaps belong to Full Reconstruction. **Diffusion
+**Diffusion Reconstruction**, then **Diffusion Healing**; blank-frame gaps,
+such as Poison Pen's filled frames, belong to Full Reconstruction. **Diffusion
 Inpainting** (scratch repair) is now part of Healing. Read the subject,
 date and owning project together; the old word alone is ambiguous.
 
