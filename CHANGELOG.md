@@ -4,6 +4,11 @@ All notable changes to this repository are documented here.
 
 ## [Unreleased]
 
+### 7 December 2026 (later): process videos from the AMIA 2026 poster
+
+- How the workflows work now includes the five process videos from the AMIA 2026 poster, each in its own section.
+- Poison Pen and the tape examples are not included.
+
 ### 7 December 2026: Full Reconstruction / Healing split restated
 
 - Owner restatement: Diffusion Full Reconstruction makes whole frames (frames created out of nothing, or completely destroyed images redrawn against a synthetic target); Diffusion Healing applies targeted fixes to parts of a frame and keeps the rest of the original picture. The test is what the diffusion does, not how much picture survives.
