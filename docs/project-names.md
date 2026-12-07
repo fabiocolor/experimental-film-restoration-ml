@@ -12,8 +12,8 @@ Current names and purposes, clarified on 23 October 2026, updated on 15 and 22 N
 - **[Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }})**:
   diffusion makes the whole frame. It creates frames out of nothing (missing or
   blank frames, total-loss gaps), or treats a completely destroyed image as gone
-  and redraws the whole frame against a synthetic target. Examples: Tinterillo,
-  Poison Pen and the Wong flute players.
+  and redraws the whole frame against a synthetic target. Examples: Tinterillo
+  and the Wong flute players, and gaps of blank frames.
 - **[Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})**: targeted
   diffusion fixes on parts of a frame, with the rest of the frame kept as the
   original picture. Examples: Knights of the Trail and Fatty's Day Off. Since
@@ -28,13 +28,17 @@ The test between the first two is what the diffusion does, not how damaged the
 footage looks or which model runs: whole frames made is Full Reconstruction;
 parts of frames fixed is Healing.
 
+The test is what the diffusion does, not how damaged the footage looks or which
+model runs: whole frames made is Full Reconstruction; parts of frames fixed is
+Healing.
+
 ## Reading older names
 
 The Tinterillo project was previously called **Diffusion Upscaling**, then
 **Diffusion Reconstruction**. Its current name is **Diffusion Full
 Reconstruction**. The older Poison Pen and Knights project was called
-**Diffusion Reconstruction**, then **Diffusion Healing**; blank-frame gaps,
-such as Poison Pen's filled frames, belong to Full Reconstruction. **Diffusion
+**Diffusion Reconstruction**, then **Diffusion Healing**; filled blank-frame
+gaps belong to Full Reconstruction. **Diffusion
 Inpainting** (scratch repair) is now part of Healing. Read the subject,
 date and owning project together; the old word alone is ambiguous.
 
