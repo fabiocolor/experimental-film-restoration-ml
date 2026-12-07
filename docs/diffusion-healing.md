@@ -24,7 +24,7 @@ So this is the experimental end of the research: can a video model fill the gap?
 </figure>
 
 
-Healing covers specific defects, missing areas, partial frames and bounded frame gaps when substantial usable picture survives. Whole-shot regeneration where most picture evidence is unusable belongs to [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}). Reference-based resolution/detail enhancement belongs to the new [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) idea. See [project names]({{ '/project-names/' | relative_url }}).
+Healing applies targeted diffusion fixes to parts of a frame and keeps the rest of the frame as the original picture. Work where diffusion makes the whole frame—creating missing frames out of nothing, or redrawing a completely destroyed image against a synthetic target—belongs to [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) (split restated on 7 December 2026). Reference-based resolution/detail enhancement belongs to the new [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) idea. See [project names]({{ '/project-names/' | relative_url }}).
 
 ## How it works
 
@@ -70,7 +70,7 @@ Inside the gaps a video model generates the missing picture. The original idea, 
 
 ## What works and what doesn't
 
-The *Knights of the Trail* shot went through six versions, each one closer to the rule that what moves stays the film's. If that shot were shown on its own, could you tell which part is generated? Probably not, and that is the point. A fifteen-frame hole in the camera negative of *Poison Pen* (1939), from a commercial job, was filled the same way, with the actors' movement tracked across the gap; those tests were closed on 28 September 2026 at test scope and are not shown here.
+The *Knights of the Trail* shot went through six versions, each one closer to the rule that what moves stays the film's. If that shot were shown on its own, could you tell which part is generated? Probably not, and that is the point. A fifteen-frame hole in the camera negative of *Poison Pen* (1939), from a commercial job, was filled with the actors' movement tracked across the gap. Because those frames were made from nothing, that work now counts as [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}); the tests were closed on 28 September 2026 at test scope and are not shown here.
 
 The Wong flute players shot, where the emulsion breaks up across the whole frame, is regenerated as a whole and is now on the [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) page (classified there by the owner on 11 November 2026). Healing tests on a public-domain nitrate title began in October and were paused on 25 October 2026, when testing moved into the research application. Working size is the general limit right now. These models run at around 768 × 560 and about ten seconds at a time, so shots are done in overlapping windows and the original-resolution pass is a separate, final step.
 
