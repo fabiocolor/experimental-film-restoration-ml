@@ -26,9 +26,10 @@ including checks for invented detail and temporal consistency. These are
 proposed evaluation needs, not measured capabilities.
 
 [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }})
-regenerates whole shots when most surviving picture evidence is unusable in its
-current state. [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})
-repairs specific losses when substantial usable evidence survives. Upscaling
+makes whole frames: frames created out of nothing, or completely destroyed
+images redrawn against a synthetic target. [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})
+applies targeted fixes to parts of a frame and keeps the rest of the original
+picture. Upscaling
 has its own purpose, even when the same family of models could be involved.
 
 The older Tinterillo work was called diffusion upscaling in the FIAT/IFTA talk.

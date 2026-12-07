@@ -24,7 +24,7 @@ So this is the experimental end of the research: can a video model fill the gap?
 </figure>
 
 
-Healing covers specific defects, missing areas, partial frames and bounded frame gaps when substantial usable picture survives. Whole-shot regeneration where most picture evidence is unusable belongs to [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}). Reference-based resolution/detail enhancement belongs to the new [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) idea. See [project names]({{ '/project-names/' | relative_url }}).
+Healing applies targeted diffusion fixes to parts of a frame and keeps the rest of the frame as the original picture. Work where diffusion makes the whole frame—creating missing frames out of nothing, or redrawing a completely destroyed image against a synthetic target—belongs to [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) (split restated on 7 December 2026). Reference-based resolution/detail enhancement belongs to the new [Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }}) idea. See [project names]({{ '/project-names/' | relative_url }}).
 
 ## How it works
 
@@ -108,7 +108,7 @@ A second nitrate title, approved on 24 November 2026. The decay is marked as a m
 
 ## What works and what doesn't
 
-The *Knights of the Trail* shot went through six versions, each one closer to the rule that what moves stays the film's. If that shot were shown on its own, could you tell which part is generated? Probably not, and that is the point. Gaps where whole frames are missing, such as fifteen blank frames in a camera negative, are classed as [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) since 22 November 2026, because nothing of the picture survives inside them.
+The *Knights of the Trail* shot went through six versions, each one closer to the rule that what moves stays the film's. If that shot were shown on its own, could you tell which part is generated? Probably not, and that is the point. Gaps where whole frames are missing, such as fifteen blank frames in a camera negative, are classed as [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}), because those frames are made from nothing (split restated on 7 December 2026).
 
 The Wong flute players shot, where the emulsion breaks up across the whole frame, is regenerated as a whole and is now on the [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) page (classified there by the owner on 11 November 2026). Healing tests on a public-domain nitrate title, *Fatty's Day Off*, began in October, paused on 25 October when testing moved into the research application, and resumed in November; the shot above was approved on 24 November 2026. Working size is the general limit right now. These models run at around 768 × 560 and about ten seconds at a time, so shots are done in overlapping windows and the original-resolution pass is a separate, final step.
 
