@@ -1,16 +1,23 @@
 ---
 layout: default
-title: "Diffusion Upscaling"
+title: "Magnetic Tape Upscaling"
 nav_order: 6
 permalink: /diffusion-upscaling/
 ---
 
-# Diffusion Upscaling
+# Magnetic tape diffusion upscaling
 
-A separate research idea for reference-based video upscaling and, at its most
-basic, video resolution/detail enhancement. This scope was defined on 23 October
-2026. No model, reference-conditioning method, workflow or result has been
-qualified for this new project yet.
+Upscaling for video and magnetic-tape sources: material that was recorded or
+survives only at standard definition. **It is never used on film material**
+(owner ruling, 15 November 2026). On that date the reference-based upscaling
+idea defined on 23 October 2026 and the tape upscaling work became this one
+line.
+
+A default route has been chosen for testing: a video super-resolution model at
+4× with wavelet colour correction. Compared with a fusion of two upscalers it
+was preferred on its own, except on text and logos, which need a separate pass.
+These are working decisions on test material. No result from this line is
+published yet.
 
 The aim is to increase resolution and detail while retaining the video's
 content, geometry and movement. A first experiment should declare what the

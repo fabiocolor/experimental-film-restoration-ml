@@ -32,7 +32,7 @@ The video steps (MiniMax H3, Wan VACE) are published in the same two forms and o
 
 ## What is not published yet
 
-The first pass of the Wong flute players shot (the H3 storyboard step) and the full reconstruction route beyond the stairs windows are still too hand-held to package. The black-and-white colourization route follows once the stock models are settled; its examples are on the site. The *Knights of the Trail* material is shown by courtesy of the George Eastman Museum and is not offered for download. And there are no trained weights to publish: each Temporal CbCr adapter is trained for one shot in minutes, so what you get is the code.
+The first pass of the Wong flute players shot (the H3 storyboard step) and the full reconstruction route beyond the stairs windows are still too hand-held to package. The black-and-white colourization kit follows once the stock models are settled; its examples are on the site, and its laptop graph is on [how the workflows work]({{ '/how-the-workflows-work/' | relative_url }}). The *Knights of the Trail* material is shown by courtesy of the George Eastman Museum and is not offered for download. And there are no trained weights to publish: each Temporal CbCr adapter is trained for one shot in minutes, so what you get is the code.
 
 ## Comfy Cloud
 
