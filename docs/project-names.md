@@ -36,7 +36,7 @@ Healing.
 
 The Tinterillo project was previously called **Diffusion Upscaling**, then
 **Diffusion Reconstruction**. Its current name is **Diffusion Full
-Reconstruction**. The older Poison Pen and Knights project was called
+Reconstruction**. The older Knights project was called
 **Diffusion Reconstruction**, then **Diffusion Healing**; filled blank-frame
 gaps belong to Full Reconstruction. **Diffusion
 Inpainting** (scratch repair) is now part of Healing. Read the subject,

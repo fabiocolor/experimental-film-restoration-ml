@@ -70,7 +70,7 @@ Inside the gaps a video model generates the missing picture. The original idea, 
 
 ### *Fatty's Day Off* (1913), nitrate
 
-A second nitrate title, approved on 24 November 2026. The decay is marked as a mask, and only the masked area may change. Wan 2.1 VACE 14B heals the decayed edges and the local damage across all 41 frames. Where the people are almost entirely lost (frames 1946 and 1948, and the bloom over the heads in 1962), image editing (Qwen Image Edit 2511) first repairs keyframes on a sheet with their intact neighbours, and those keyframes guide the video model; the pier, posts and buildings come from photographed plates of the shot. Outside the mask, every pixel is the scan.
+A second nitrate title, approved on 24 November 2026. The decay is marked as a mask, and only the masked area may change. Wan 2.1 VACE 14B heals the decayed edges and the local damage across all 41 frames. Where the people are almost entirely lost (frames 1946 and 1948, and the bloom over the heads in 1962), they are rebuilt from the frames around them: image editing (Qwen Image Edit 2511) first repairs keyframes on a sheet with their intact neighbours, and those keyframes guide the video model; the pier, posts and buildings come from photographed plates of the shot. Outside the mask, every pixel is the scan.
 
 <figure class="pair">
   <span class="pair-labels"><span>Nitrate scan</span><span>Healed</span></span>
@@ -101,9 +101,9 @@ A second nitrate title, approved on 24 November 2026. The decay is marked as a m
 <figure class="pair">
   <div class="pair-media" data-compare="Lost to decay|Rebuilt">
     <img src="{{ '/images_kebab/examples/fattys-day-off-source-1946.jpg' | relative_url }}" alt="Frame 1946 of the nitrate scan: almost nothing of the picture survives" loading="lazy">
-    <img src="{{ '/images_kebab/examples/fattys-day-off-rebuilt-1946.jpg' | relative_url }}" alt="Frame 1946 rebuilt, guided by repaired keyframes and photographed plates" loading="lazy">
+    <img src="{{ '/images_kebab/examples/fattys-day-off-rebuilt-1946.jpg' | relative_url }}" alt="Frame 1946 rebuilt from the frames around it" loading="lazy">
   </div>
-  <figcaption><em>Fatty's Day Off</em>, frame 1946, almost entirely lost and rebuilt, guided by repaired keyframes and photographed plates of the shot. Drag to compare. Library and Archives Canada / Dawson City.</figcaption>
+  <figcaption><em>Fatty's Day Off</em>, frame 1946, almost entirely lost and rebuilt from the frames around it. Drag to compare. Library and Archives Canada / Dawson City.</figcaption>
 </figure>
 
 ## What works and what doesn't

@@ -105,7 +105,7 @@ One good frame is not enough: every frame has to agree with it. *Counter Attack*
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-r2-s10.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-r2-s10.jpg' | relative_url }}" alt="Colour the whole shot" loading="lazy"></a><div><span class="wf-tag">Approved result</span><p class="wf-step-title">10 · Colour the whole shot</p><p>The adapter colours all 385 frames on the scan's own brightness, at full resolution. Approved 30 September 2026.</p></div></div>
 </div>
 
-A correction to how this shot has been described before: of the 278 teaching frames, 88 came from H3 runs with the Fun ControlNet and 190 from H3 without it. More on [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}).
+Of the 278 teaching frames, 88 came from H3 runs with the Fun ControlNet and 190 from earlier H3 runs without it; the other pages now say the same. More on [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}).
 
 ## 3. Diffusion Full Reconstruction
 
@@ -166,7 +166,7 @@ Healing is targeted: the model fixes declared parts of a frame, and the rest of 
 <figure class="wf-graph"><a href="{{ '/images_kebab/workflows/prod-07c_fdo_passC-full.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-07c_fdo_passC-full.jpg' | relative_url }}" alt="Fatty's Day Off · Wan 2.1 VACE 14B: the whole graph" loading="lazy"></a><figcaption>Fatty's Day Off · Wan 2.1 VACE 14B: the whole graph. <a href="{{ '/images_kebab/workflows/prod-07c_fdo_passC-full.jpg' | relative_url }}">Open full size</a>.</figcaption></figure>
 <div class="wf-steps">
   <div class="wf-item"><a href="{{ '/images_kebab/workflows/prod-07c_fdo_passC-g1.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-07c_fdo_passC-g1.jpg' | relative_url }}" alt="1 · Film inputs" loading="lazy"></a><p><strong>1 · Film inputs</strong> The window from the film, a control video, a mask video (red marks where pixels may change) and a reference frame.</p></div>
-  <div class="wf-item wf-out"><a href="{{ '/images_kebab/workflows/prod-07c_fdo_passC-out.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-07c_fdo_passC-out.jpg' | relative_url }}" alt="What the graph produced" loading="lazy"></a><p><strong>What came out</strong> Frame 1946 rebuilt, guided by the repaired keyframes and the photographed plates of the pier.</p></div>
+  <div class="wf-item wf-out"><a href="{{ '/images_kebab/workflows/prod-07c_fdo_passC-out.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-07c_fdo_passC-out.jpg' | relative_url }}" alt="What the graph produced" loading="lazy"></a><p><strong>What came out</strong> Frame 1946 rebuilt from the frames around it.</p></div>
 </div></div>
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-r4-s7.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-r4-s7.jpg' | relative_url }}" alt="Put the repairs back" loading="lazy"></a><div><span class="wf-tag">Python script</span><p class="wf-step-title">7 · Put the repairs back</p><p>A Python script places each repair into the scan, only inside the mask, with a soft 8-pixel edge. Outside the mask every pixel is the scan.</p></div></div>
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-r4-s8.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-r4-s8.jpg' | relative_url }}" alt="Rebuilt frame 1946" loading="lazy"></a><div><span class="wf-tag">Approved result</span><p class="wf-step-title">8 · Rebuilt frame 1946</p><p>Approved 24 November 2026. Every generated pixel is on record.</p></div></div>
@@ -229,7 +229,7 @@ More on [black-and-white colourization]({{ '/black-and-white-colourization/' | r
 
 **What does it cost?** The hardware and the electricity. Once you have a capable GPU, a run costs nothing per frame, only time. See [where things stand]({{ '/research-status/' | relative_url }}#hardware) for what each area needs.
 
-**Did you train your own model?** I tried, and it didn't work out: a lot of time and money for nothing usable. The exception is the small [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}) adapter, which is trained for one shot in minutes.
+**Did you train your own model?** I tried, and it didn't work out: a lot of time and money for nothing usable. The exception is the small [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}) adapter, which learns one shot in about 90 seconds.
 
 **Will it always look like this?** Probably not. The graphs are complicated because ComfyUI gives you every control at once. In the end most people should only see the input and the output, with the graph underneath. Until then, this page is the graph.
 
