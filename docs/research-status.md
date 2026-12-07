@@ -58,7 +58,7 @@ See [black-and-white colourization]({{ '/black-and-white-colourization/' | relat
 
 ## 7. Scratch repair, now part of Healing
 
-Since 22 November 2026 selective scratch repair is part of [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}): one line for masked repair where the surviving picture is the authority. The rule is the same: declare a repair mask, use the surviving evidence around it, keep the raw diffusion result, and protect everything outside the mask. A first round was approved with notes on 14 October. Later trials on persistent scratches, spots and hairs, in late November, were closed as negative results, so no new scratch result is approved. Gaps of several blank frames are now classed as Full Reconstruction, because nothing of the picture survives inside the gap.
+Since 22 November 2026 selective scratch repair is part of [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}): one line for targeted repair of parts of a frame, with the rest kept as the scan. The rule is the same: declare a repair mask, use the surviving evidence around it, keep the raw diffusion result, and protect everything outside the mask. A first round was approved with notes on 14 October. Later trials on persistent scratches, spots and hairs, in late November, were closed as negative results, so no new scratch result is approved. Gaps of blank frames are classed as Full Reconstruction, because those frames are made from nothing (split restated on 7 December 2026).
 
 ## App integration
 
