@@ -68,11 +68,49 @@ Inside the gaps a video model generates the missing picture. The original idea, 
   <figcaption><em>Knights of the Trail</em>, frame 748. Drag to compare. Courtesy of the George Eastman Museum.</figcaption>
 </figure>
 
+### *Fatty's Day Off* (1913), nitrate
+
+A second nitrate title, approved on 24 November 2026. The decay is marked as a mask, and only the masked area may change. Wan 2.1 VACE 14B heals the decayed edges and the local damage across all 41 frames. Where the people are almost entirely lost (frames 1946 and 1948, and the bloom over the heads in 1962), they are rebuilt from the frames around them: image editing (Qwen Image Edit 2511) first repairs keyframes on a sheet with their intact neighbours, and those keyframes guide the video model; the pier, posts and buildings come from photographed plates of the shot. Outside the mask, every pixel is the scan.
+
+<figure class="pair">
+  <span class="pair-labels"><span>Nitrate scan</span><span>Healed</span></span>
+  <div class="pair-media pair-video">
+    <video controls muted loop playsinline preload="metadata" poster="{{ '/images_kebab/examples/fattys-day-off-sbs-poster.jpg' | relative_url }}">
+      <source src="{{ '/media/examples/fattys-day-off-sbs.av1.mp4' | relative_url }}" type='video/mp4; codecs="av01.0.08M.08"'>
+      <source src="{{ '/media/examples/fattys-day-off-sbs.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </div>
+  <figcaption><em>Fatty's Day Off</em>, 41 frames at the scan's full resolution (1408 × 1024), 18 fps. Library and Archives Canada / Dawson City.</figcaption>
+</figure>
+
+<div class="stage-strip" aria-label="Fatty's Day Off: scan, mask and healed frame 1962; frame 1946 lost and rebuilt">
+  <figure>
+    <img src="{{ '/images_kebab/examples/fattys-day-off-source-1962.jpg' | relative_url }}" alt="Frame 1962 of the nitrate scan: decay over the heads and the edges of the picture" loading="lazy">
+    <figcaption><strong>Scan</strong>Frame 1962. Decay over the heads and edges.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/images_kebab/examples/fattys-day-off-mask-1962.jpg' | relative_url }}" alt="Frame 1962 with the decay marked in red" loading="lazy">
+    <figcaption><strong>Mask</strong>The damage, marked in red. Only here may pixels change.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/images_kebab/examples/fattys-day-off-healed-1962.jpg' | relative_url }}" alt="Frame 1962 healed" loading="lazy">
+    <figcaption><strong>Healed</strong>Outside the mask, the scan.</figcaption>
+  </figure>
+</div>
+
+<figure class="pair">
+  <div class="pair-media" data-compare="Lost to decay|Rebuilt">
+    <img src="{{ '/images_kebab/examples/fattys-day-off-source-1946.jpg' | relative_url }}" alt="Frame 1946 of the nitrate scan: almost nothing of the picture survives" loading="lazy">
+    <img src="{{ '/images_kebab/examples/fattys-day-off-rebuilt-1946.jpg' | relative_url }}" alt="Frame 1946 rebuilt from the frames around it" loading="lazy">
+  </div>
+  <figcaption><em>Fatty's Day Off</em>, frame 1946, almost entirely lost and rebuilt from the frames around it. Drag to compare. Library and Archives Canada / Dawson City.</figcaption>
+</figure>
+
 ## What works and what doesn't
 
 The *Knights of the Trail* shot went through six versions, each one closer to the rule that what moves stays the film's. If that shot were shown on its own, could you tell which part is generated? Probably not, and that is the point. Gaps where whole frames are missing, such as fifteen blank frames in a camera negative, are classed as [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}), because those frames are made from nothing (split restated on 7 December 2026).
 
-The Wong flute players shot, where the emulsion breaks up across the whole frame, is regenerated as a whole and is now on the [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) page (classified there by the owner on 11 November 2026). Healing tests on a public-domain nitrate title began in October and were paused on 25 October 2026, when testing moved into the research application. Working size is the general limit right now. These models run at around 768 × 560 and about ten seconds at a time, so shots are done in overlapping windows and the original-resolution pass is a separate, final step.
+The Wong flute players shot, where the emulsion breaks up across the whole frame, is regenerated as a whole and is now on the [full reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}) page (classified there by the owner on 11 November 2026). Healing tests on a public-domain nitrate title, *Fatty's Day Off*, began in October, paused on 25 October when testing moved into the research application, and resumed in November; the shot above was approved on 24 November 2026. Working size is the general limit right now. These models run at around 768 × 560 and about ten seconds at a time, so shots are done in overlapping windows and the original-resolution pass is a separate, final step.
 
 None of this is a one-click application. It is a lot of curation, a lot of iterations, and the models don't always agree with each other, so it is closer to a VFX job done case by case than to a filter. And a search for public-domain footage with loss on this scale, through 847 films in public archives, found none, which is why these examples come from collections rather than from the trailer reel used elsewhere on the site.
 

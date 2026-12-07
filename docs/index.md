@@ -9,6 +9,7 @@ nav_order: 0
   <p class="hero-lede">Faded colour brought back, decayed nitrate healed, films beyond repair rebuilt, with open-weight models running on local hardware. The film's own picture stays the record; the model only supplies what is lost.</p>
   <div class="hero-buttons">
     <a href="{{ '/research-status/' | relative_url }}" class="btn btn-primary">Where things stand</a>
+    <a href="{{ '/how-the-workflows-work/' | relative_url }}" class="btn btn-outline">How the workflows work</a>
     <a href="{{ '/downloads/' | relative_url }}" class="btn btn-outline">Run it yourself</a>
   </div>
 </div>
@@ -104,8 +105,8 @@ nav_order: 0
   </li>
   <li class="area">
     <div class="area-copy">
-      <h3><a href="{{ '/diffusion-upscaling/' | relative_url }}">Diffusion Upscaling</a></h3>
-      <p>A separate research idea for reference-based video resolution/detail enhancement. No workflow or result has been qualified for this new project.</p>
+      <h3><a href="{{ '/diffusion-upscaling/' | relative_url }}">Magnetic tape diffusion upscaling</a></h3>
+      <p>Upscaling for video and magnetic-tape sources, never for film. A default route has been chosen for testing; no result is published yet.</p>
       <a class="area-link" href="{{ '/diffusion-upscaling/' | relative_url }}">Scope and evidence state</a>
     </div>
   </li>
@@ -122,6 +123,7 @@ nav_order: 0
 ## Talks and writing
 
 - [Where things stand]({{ '/research-status/' | relative_url }}): what works, what doesn't yet, what can be reproduced, and what it costs in hardware and time. October 2026.
-- [Talks]({{ '/talks/' | relative_url }}): companion pages for FIAT/IFTA 2026 (São Paulo) and SEAPAVAA 2026.
+- [How the workflows work]({{ '/how-the-workflows-work/' | relative_url }}): the ComfyUI graphs behind the examples, opened step by step.
+- [Talks]({{ '/talks/' | relative_url }}): companion pages for FIAT/IFTA 2026 (São Paulo) and SEAPAVAA 2026, and the AMIA 2026 workshop and poster (Pittsburgh).
 - [Exploring Experimental Machine Learning in Film Restoration](https://library.imaging.org/archiving/articles/22/1/35), *Archiving Conference* 22(1), 2025: the peer-reviewed paper behind the CopyCat workflow.
 - [Tools]({{ '/tools/' | relative_url }}) used alongside this research, each in its own repository.

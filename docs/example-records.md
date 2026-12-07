@@ -14,7 +14,7 @@ One record for each example on this site: where the source came from, the route,
 | --- | --- | --- | --- |
 | [Reptilicus, beach]({{ '/records/reptilicus-beach/' | relative_url }}) | Faded colour recovery (single frame) | Earlier single-frame route | Inputs and outputs published; the [single-frame kit]({{ '/downloads/colour-recovery-single-frame/' | relative_url }}) is the same route with the later prompt |
 | [Obsession, ballroom]({{ '/records/obsession-ballroom/' | relative_url }}) | Faded colour recovery (home page) | MiniMax H3 from four chosen anchors | Not yet |
-| [Counter Attack, crowd]({{ '/records/counter-attack-crowd/' | relative_url }}) | Faded colour recovery | MiniMax H3 with the Fun ControlNet, Temporal CbCr adapter | Not yet |
+| [Counter Attack, crowd]({{ '/records/counter-attack-crowd/' | relative_url }}) | Faded colour recovery | MiniMax H3 (partly with the Fun ControlNet), Temporal CbCr adapter | Not yet |
 | [Counter Attack, quarry]({{ '/records/counter-attack-quarry/' | relative_url }}) | Faded colour recovery (home page) | MiniMax H3, six sections | Not yet |
 | [Counter Attack, waterfront]({{ '/records/counter-attack-waterfront/' | relative_url }}) | Faded colour recovery | MiniMax H3 with TeleStyle repairs | The first still: [single-frame kit]({{ '/downloads/colour-recovery-single-frame/' | relative_url }}), core-node rerun mean ΔE 1.89 |
 | [Folgers]({{ '/records/folgers/' | relative_url }}) | Faded colour recovery, balanced kit | Balanced-source route | Yes, every stage within ΔE 1.5 |
