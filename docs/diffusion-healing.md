@@ -101,7 +101,7 @@ A second nitrate title, approved on 24 November 2026. The decay is marked as a m
 <figure class="pair">
   <div class="pair-media" data-compare="Lost to decay|Rebuilt">
     <img src="{{ '/images_kebab/examples/fattys-day-off-source-1946.jpg' | relative_url }}" alt="Frame 1946 of the nitrate scan: almost nothing of the picture survives" loading="lazy">
-    <img src="{{ '/images_kebab/examples/fattys-day-off-rebuilt-1946.jpg' | relative_url }}" alt="Frame 1946 rebuilt from the frames around it" loading="lazy">
+    <img src="{{ '/images_kebab/examples/fattys-day-off-rebuilt-1946.jpg' | relative_url }}" alt="Frame 1946 rebuilt, guided by repaired keyframes and photographed plates" loading="lazy">
   </div>
   <figcaption><em>Fatty's Day Off</em>, frame 1946, almost entirely lost and rebuilt, guided by repaired keyframes and photographed plates of the shot. Drag to compare. Library and Archives Canada / Dawson City.</figcaption>
 </figure>
