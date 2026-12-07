@@ -39,6 +39,8 @@ These models can do a lot, and that is the problem. Give one a faded frame and a
   <div class="wf-item"><span class="wf-op" aria-hidden="true">→</span><figure><img src="{{ '/images_kebab/workflows/whole-shot-5.jpg' | relative_url }}" alt="Only its colour, on the scan" loading="lazy"><figcaption><strong>Only its colour, on the scan</strong> The picture is still the film's.</figcaption></figure></div>
 </div>
 
+<figure class="wf-graph wf-process"><video controls muted loop playsinline preload="none" poster="{{ '/images_kebab/process/unman-classroom-process.jpg' | relative_url }}" src="{{ '/media/process/unman-classroom-process.mp4' | relative_url }}"></video><figcaption>The same steps on a whole shot, the classroom from <em>Unman, Wittering and Zigo</em> (1971). The process videos on this page were shown on the AMIA 2026 poster.</figcaption></figure>
+
 Then there is time. One good frame is not hard to get. Making every other frame of the shot agree with it, without the geometry drifting, was the difficult part, and with open-weight models on local hardware it only became possible around June 2026. Section 2 shows how.
 
 ## 1. Faded colour recovery: one frame
@@ -107,6 +109,8 @@ One good frame is not enough: every frame has to agree with it. *Counter Attack*
 
 Of the 278 teaching frames, 88 came from H3 runs with the Fun ControlNet and 190 from earlier H3 runs without it; the other pages now say the same. More on [Temporal CbCr]({{ '/temporal-cbcr/' | relative_url }}).
 
+<figure class="wf-graph wf-process"><video controls muted loop playsinline preload="none" poster="{{ '/images_kebab/process/counter-attack-crowd-process.jpg' | relative_url }}" src="{{ '/media/process/counter-attack-crowd-process.mp4' | relative_url }}"></video><figcaption>The whole crowd shot. The model's frame is soft, and only its colour goes onto the scan.</figcaption></figure>
+
 ## 3. Diffusion Full Reconstruction
 
 *El Tinterillo* survives only as a damaged 16mm print and a soft, cropped telecine. The stairs, 624 frames. The telecine decides the movement; reference stills decide the look; the model rebuilds the picture between them.
@@ -129,6 +133,8 @@ Of the 278 teaching frames, 88 came from H3 runs with the Fun ControlNet and 190
 <div class="wf-step wf-step-text"><div class="wf-card"><p class="wf-card-head">Python: seam blend</p><ul><li>Four overlapping windows (W1, W2B, W3B, W3) are joined at frames 200, 340 and 400, with a 12-frame dissolve.</li><li>The result is the 624-frame Q47 master.</li></ul></div><div><span class="wf-tag">Python script</span><p class="wf-step-title">6 · Join the four windows</p><p>The windows overlap, so the joins can be blended.</p></div></div>
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-r3-s7.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-r3-s7.jpg' | relative_url }}" alt="The approved shot" loading="lazy"></a><div><span class="wf-tag">Approved result</span><p class="wf-step-title">7 · The approved shot</p><p>Q47, approved 26 September 2026. A reconstruction, and labelled as one.</p></div></div>
 </div>
+
+<figure class="wf-graph wf-process"><video controls muted loop playsinline preload="none" poster="{{ '/images_kebab/process/el-tinterillo-stairs-process.jpg' | relative_url }}" src="{{ '/media/process/el-tinterillo-stairs-process.mp4' | relative_url }}"></video><figcaption>The stairs. The telecine gives the movement, and every frame on the right is generated.</figcaption></figure>
 
 The [stairs kit]({{ '/downloads/upscaling-stairs/' | relative_url }}) has the same four graphs, node for node, and the seam blend. More on [Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }}).
 
@@ -172,6 +178,8 @@ Healing is targeted: the model fixes declared parts of a frame, and the rest of 
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-r4-s8.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-r4-s8.jpg' | relative_url }}" alt="Rebuilt frame 1946" loading="lazy"></a><div><span class="wf-tag">Approved result</span><p class="wf-step-title">8 · Rebuilt frame 1946</p><p>Approved 24 November 2026. Every generated pixel is on record.</p></div></div>
 </div>
 
+<figure class="wf-graph wf-process"><video controls muted loop playsinline preload="none" poster="{{ '/images_kebab/process/fattys-day-off-process.jpg' | relative_url }}" src="{{ '/media/process/fattys-day-off-process.mp4' | relative_url }}"></video><figcaption>The 41 frames. Only the white areas are generated, and the rest of the frame is the scan.</figcaption></figure>
+
 The same route on *Knights of the Trail*, nitrate, courtesy of the George Eastman Museum:
 
 <div class="wf-walk">
@@ -189,6 +197,8 @@ The same route on *Knights of the Trail*, nitrate, courtesy of the George Eastma
 </div></div>
 <div class="wf-step"><a href="{{ '/images_kebab/workflows/prod-knights-s4.jpg' | relative_url }}"><img src="{{ '/images_kebab/workflows/prod-knights-s4.jpg' | relative_url }}" alt="Back into the scan" loading="lazy"></a><div><span class="wf-tag">Approved result</span><p class="wf-step-title">4 · Back into the scan</p><p>A script places the result only inside the mask, with a soft 24-pixel edge. 18 frames healed; the other 206 are the scan, byte for byte.</p></div></div>
 </div>
+
+<figure class="wf-graph wf-process"><video controls muted loop playsinline preload="none" poster="{{ '/images_kebab/process/knights-of-the-trail-process.jpg' | relative_url }}" src="{{ '/media/process/knights-of-the-trail-process.mp4' | relative_url }}"></video><figcaption><em>Knights of the Trail</em>. The areas in red were rebuilt.</figcaption></figure>
 
 More on [Diffusion Healing]({{ '/diffusion-healing/' | relative_url }}).
 
