@@ -30,7 +30,7 @@ The Nuke template for CopyCat is on the [releases page](https://github.com/fabio
 
 ## 3. Diffusion healing
 
-Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. A fifteen-frame hole in a camera negative (*Poison Pen*, 1939), with the sound running on, was filled with the actors' movement tracked across the gap; since 7 December 2026 that frame-filling work counts as full reconstruction, because the frames were made from nothing. Those tests were closed on 28 September at test scope and are not shown here. Healing tests on a public-domain nitrate title were paused on 25 October, when testing moved into the research application.
+Nitrate decay healed on a whole shot of *Knights of the Trail*: in the 18 damaged frames the actor stays the film's and only the ruined background is generated, the other 206 frames are untouched, and every generated pixel is on record. Filling gaps of whole blank frames counts as full reconstruction, because those frames are made from nothing (split restated on 7 December 2026). Healing tests on a public-domain nitrate title were paused on 25 October, when testing moved into the research application.
 
 The healed shot is at working size (640 × 512); the pass at the scan's full resolution is a separate step. And none of it is one click.
 

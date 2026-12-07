@@ -12,15 +12,11 @@ Current names and purposes, clarified on 23 October 2026 (Inpainting added 11 No
 - **[Diffusion Full Reconstruction]({{ '/diffusion-full-reconstruction/' | relative_url }})**:
   diffusion makes the whole frame. It creates frames out of nothing (missing or
   blank frames, total-loss gaps), or treats a completely destroyed image as gone
-  and redraws the whole frame against a synthetic target. Examples: Tinterillo,
-  Poison Pen and the Wong flute players.
+  and redraws the whole frame against a synthetic target. Examples: Tinterillo
+  and the Wong flute players, and gaps of blank frames.
 - **[Diffusion Healing]({{ '/diffusion-healing/' | relative_url }})**: targeted
   diffusion fixes on parts of a frame, with the rest of the frame kept as the
   original picture. Examples: Knights of the Trail and Fatty's Day Off.
-
-The test is what the diffusion does, not how damaged the footage looks or which
-model runs: whole frames made is Full Reconstruction; parts of frames fixed is
-Healing.
 - **[Diffusion Upscaling]({{ '/diffusion-upscaling/' | relative_url }})**:
   reference-based video upscaling and basic resolution/detail enhancement.
   This is a new research idea with no qualified workflow or results.
@@ -28,14 +24,17 @@ Healing.
   declared repair mask, with everything outside the mask protected. Experimental;
   its status is on [Where things stand]({{ '/research-status/' | relative_url }}#7-diffusion-inpainting).
 
+The test is what the diffusion does, not how damaged the footage looks or which
+model runs: whole frames made is Full Reconstruction; parts of frames fixed is
+Healing.
+
 ## Reading older names
 
 The Tinterillo project was previously called **Diffusion Upscaling**, then
 **Diffusion Reconstruction**. Its current name is **Diffusion Full
 Reconstruction**. The older Poison Pen and Knights project was called
 **Diffusion Reconstruction** and is now **Diffusion Healing**; under the
-7 December 2026 split, Poison Pen's filled blank frames count as Full
-Reconstruction. Read the subject, date and owning project together; the old word
+7 December 2026 split, filled blank-frame gaps count as Full Reconstruction. Read the subject, date and owning project together; the old word
 alone is ambiguous.
 
 The new Upscaling project is separate from the old use of that name. Historical
