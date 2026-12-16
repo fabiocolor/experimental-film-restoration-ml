@@ -58,7 +58,7 @@ Generated colour or picture is an interpretation unless a known reference backs 
 
 ## Support
 
-If this research is useful to your work, you can [sponsor it on GitHub](https://github.com/sponsors/fabiocolor) or [support it through PayPal](https://paypal.me/fabiocolor).
+Experimental Film Restoration with Machine Learning is free and open source. Developing it is not free, though: inference, AI subscriptions and compute all cost money. If it is useful to you, you can support the work on [Ko-fi](https://ko-fi.com/fabiocolor) or [PayPal](https://paypal.me/fabiocolor). Any help is welcome, and thank you.
 
 ## Rights, licences, and attribution
 
