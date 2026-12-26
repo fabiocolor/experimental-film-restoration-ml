@@ -1,206 +1,206 @@
 {"0": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "Faded colour recovery for balanced scans",
-    "content": "The faded colour recovery route for balanced scans (black is black, white is white, the colour has collapsed). One shot at a time, at 768 × 576 for the video model. Every step was checked against a published shot (record), and the differences are smaller than you can see: average ΔE 0.61 for the palette still, 1.34 for the MiniMax H3 step, 1.20 for the adapter, and the respect step gave identical pixels. ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#faded-colour-recovery-for-balanced-scans",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#faded-colour-recovery-for-balanced-scans"
-  },"1": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "What you need",
-    "content": ". | ComfyUI, recent enough to have the MiniMax H3 nodes. Every node in these graphs is a built-in ComfyUI node; no custom nodes. | Python 3.10+ with opencv-python, numpy and pillow, and ffmpeg/ffprobe on your path. The adapter step also needs PyTorch with an NVIDIA GPU. | Models (put them in the usual ComfyUI folders). These are the exact files used for the check, all public: . | Palette still: . | qwen_image_edit_2511_fp8mixed.safetensors (diffusion_models) | qwen_2.5_vl_7b_fp8_scaled.safetensors (text_encoders) | qwen_image_vae.safetensors (vae) | Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors (loras) | . | Shot: . | minimax_h3_ref2va_int8_convrot.safetensors (diffusion_models) | qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (text_encoders) | minimax_h3_video_vae_fp16.safetensors (vae) | minimax_h3_audio_vae_fp32.safetensors (vae) | MiniMax-H3-Fun-Controlnet-Union.safetensors (model_patches). Use this original release, not 2.0 or a pruned copy. | . | The NVFP4 text encoder needs an NVIDIA Blackwell GPU (RTX 50-series or newer). On older cards, use the int8_convrot or bf16 encoder from the same repo. These have not been checked against the published result, so compare what you get with the example before you trust it. | . | . ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#what-you-need",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#what-you-need"
-  },"2": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "The steps",
-    "content": ". | Prepare the shot. python tools/run_step.py prepare --update-hashes --source shot.mkv --out out/prepare Makes the grey carrier video (context.mp4), the edge video (control.mp4) and the palette frame. The carrier is what the video model follows and the edges are what keeps it from moving things. Edit tools/steps/prepare/prep_spec.json first for your shot’s length, the frame to use for the palette and the start of the 124 frames the video model sees. | Palette still. python tools/prepare_still_inputs.py out/prepare/palette_frame.png still, then load graphs/1_palette_still_fp8mixed_ui.json in ComfyUI (laid out, with notes; 1_palette_still_fp8mixed_local.json is the same graph in API format), point the three Load Image nodes at source_y.png, faded_frame.png and canny.png, and run. Then python tools/composite_still.py still/faded_frame.png &lt;graph output&gt;.png palette.png. This still sets the colour of the whole shot, so only go on if you are happy with it. | The shot with MiniMax H3. Load graphs/2_h3_fun_controlnet_ui.json (laid out, with notes on what the step does and what should and should not happen on the footage; 2_h3_fun_controlnet_local.json is the same graph in API format), give it context.mp4, control.mp4 and palette.png (all three reference images), and run. Only the colour should change; the people and the edges should stay exactly where they are. If something has moved, the section needs running again. | Preview. python tools/run_step.py preview --update-hashes --source shot.mkv --carrier out/prepare/context.mp4 --h3 &lt;H3 output&gt;.mp4 --out out/preview Lines the H3 video up with the film and keeps the frames whose brightness matches. Those are the frames the adapter learns from; the ones where the model drifted are left out, so it never learns a mistake. | Temporal CbCr adapter. python tools/run_step.py adapter --update-hashes --source shot.mkv --targets out/preview/teacher_targets.npz --report out/preview/registration_report.json --out out/adapter Learns the colour of this shot from those frames and colours every frame. List your shot’s frames and their hashes (from the preview report) in tools/steps/adapter/adapter_spec.json. | Respect the surviving colour. python tools/run_step.py respect --update-hashes --source shot.mkv --recovered out/adapter/full_recovered.mp4 --out out/respect The red-green colour that survived in the scan can be strengthened but never flipped or weakened. respect.mp4 is the result. | . Every frame keeps the scan’s brightness; only the colour is new. Yellow is the dye that fades first, so the yellow-blue choices are an interpretation, and the red-green that survived is evidence. ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#the-steps",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#the-steps"
-  },"3": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "Example",
-    "content": "example/ has the shot the kit was checked against: a 1970s Folgers coffee commercial, 135 frames at 1024 × 768. The larger example files are hosted outside the repository. Download them into example/ before you start: . | faded_frame.png | result_respect.mp4 | source_shot.mkv . | source_shot.mkv: the balanced scan. | source_y.png, faded_frame.png, canny.png: the three inputs for the palette graph. | palette.png: the published palette still. | result_respect.mp4: the published result. | . Run the steps on source_shot.mkv and compare your result with result_respect.mp4. Expect small differences: these models don’t give identical output from one run to the next, even at the same seed. ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#example",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#example"
-  },"4": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "Comfy Cloud (palette still only)",
-    "content": "The palette still runs in Comfy Cloud with the same graph. Two versions are provided: . | graphs/1_palette_still_bf16_cloud_ui.json uses the bf16 model, which is in Cloud’s own library, so it runs without importing anything. In testing its colour differed visibly from the published still (ΔE 2.67), so use it to try the route, not to reproduce the example. | graphs/1_palette_still_fp8mixed_ui.json is the published recipe. To run it in Cloud, import qwen_image_edit_2511_fp8mixed.safetensors from Comfy-Org on Hugging Face into your library (Creator plan or higher). The text encoder, the VAE and the Lightning LoRA are already in Cloud’s library. | . | Open Comfy Cloud and import one of the two graphs. | Upload example/source_y.png, faded_frame.png (from the release, below) and example/canny.png into the three Load Image nodes, in that order, and run. | Both graphs save the raw palette proposal (model_output) and a composite on the source brightness made inside the graph (composite). For the shot, make the palette still with tools/composite_still.py on the model output on your computer; it is the reference composite (the model’s picture scaled back onto the source exactly, with a soft shadow gate) and what the H3 step expects. The in-graph composite is within ΔE 1.4 of it. | . The H3 step and the Python steps run locally. Comfy Cloud may need an active plan and credits to run a graph. ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#comfy-cloud-palette-still-only",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#comfy-cloud-palette-still-only"
-  },"5": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "Licences",
-    "content": "The code is under the repository’s licence. The models keep their own licences. ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#licences",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/#licences"
-  },"6": {
-    "doc": "Download: Balanced Sources Kit",
-    "title": "Download: Balanced Sources Kit",
-    "content": "Download kit · ComfyUI + Python, NVIDIA GPU . ",
-    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/",
-    
-    "relUrl": "/downloads/faded-colour-recovery-t185/"
-  },"7": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Faded colour recovery for a single frame",
-    "content": "One faded frame in, one colour frame out, with the frame’s own brightness kept. This is the first step of every shot on the faded colour recovery page: the frame that, once it passes review, guides the rest of the shot. The graph is the “Clara” recipe from the SEAPAVAA 2026 prompt study, on an unbalanced scan: Qwen Image Edit 2511, the Lightning 4-step LoRA, cfg 0.9, seed 0, an edge map of the frame as control and a softly blurred colour chart as the only colour guide. Every node is a built-in ComfyUI node; there are no custom nodes and no Python to run. The composite (colour on the source’s brightness, with a shadow gate) is made inside the graph. Sourcesource.png, 1920 × 1440. Model outputThe published still, 1184 × 880. Your run should come close to this. CompositeIts colour on the scan's brightness, at 1920 × 1440. Counter Attack (1976), waterfront, frame 000007 of the shot's frame dump. The published still is the one the whole-shot route on the colour recovery page started from. Record. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#faded-colour-recovery-for-a-single-frame",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#faded-colour-recovery-for-a-single-frame"
-  },"8": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Files",
-    "content": ". | colour-recovery-single-frame-fp8mixed.jsongraph · 37 KBThe published recipe, with the fp8mixed model. For a local ComfyUI, or Comfy Cloud with the model imported (Creator plan or higher). | colour-recovery-single-frame-bf16-cloud.jsongraph · 37 KBThe same graph with the bf16 model, which is in Comfy Cloud's own library, so it runs without importing anything. Its colour differs slightly from the published still (see below). | source.pngPNG · 1920 × 1440 · 2.9 MBThe test frame. Upload it to 1 · Source frame. | chart.pngPNG · 333 × 238 · 45 KBThe softly blurred colour chart. Upload it to 2 · Colour chart. Keep using it for your own frames. | control.pngPNG · 1920 × 1440 · 18 KBThe edge map of the test frame (OpenCV Canny 80/160). Upload it to 3 · Edge map. | model_output.pngPNG · 1184 × 880 · 1.1 MBThe published still, to compare your model output with. | …_api.jsonAPI format · 8 KBThe same graphs as API-format prompts, for scripting ComfyUI directly. One per model variant. | . ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#files",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#files"
-  },"9": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Models",
-    "content": "All public, from the ComfyUI repackaging on Hugging Face. Put them in the usual ComfyUI folders. | File | Folder | Size | . | qwen_image_edit_2511_fp8mixed.safetensors (published recipe) or qwen_image_edit_2511_bf16.safetensors (Cloud library) | diffusion_models | 20.5 GB / 40.9 GB | . | qwen_2.5_vl_7b_fp8_scaled.safetensors | text_encoders | 9.4 GB | . | qwen_image_vae.safetensors | vae | 254 MB | . | Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors | loras | 850 MB | . ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#models",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#models"
-  },"10": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Run it in Comfy Cloud",
-    "content": ". | Open Comfy Cloud and import colour-recovery-single-frame-bf16-cloud.json (Workflow → Open). The text encoder, the VAE and the Lightning LoRA are in Cloud’s library; the bf16 model is too. | Upload source.png, chart.png and control.png into the three Load Image nodes on the left, in that order. | Run. Two images are saved: model_output (the raw proposal, 1184 × 880) and composite (the colour on the source’s brightness, 1920 × 1440). | To reproduce the published still exactly, import qwen_image_edit_2511_fp8mixed.safetensors from Hugging Face into your Cloud library (Creator plan or higher) and open the fp8mixed graph instead. | . Comfy Cloud may need an active plan and credits to run; the graph can be opened and read without running it. A recorded test run of this graph on Comfy Cloud is planned. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#run-it-in-comfy-cloud",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#run-it-in-comfy-cloud"
-  },"11": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Run it on your own computer",
-    "content": ". | Install or update ComfyUI (the graph needs the Qwen Image Edit Plus and the MiniMax-era image nodes, all built in since autumn 2026). | Download the four model files above into your ComfyUI model folders. | Open colour-recovery-single-frame-fp8mixed.json, point the three Load Image nodes at source.png, chart.png and control.png, and run. | . An NVIDIA GPU with 8 GB of VRAM or more runs the fp8mixed model, with ComfyUI keeping the rest in system RAM (32 GB of RAM or more makes that painless; 16 GB or more of VRAM keeps the model on the card). On a Mac with Apple Silicon the bf16 model runs and the fp8 one does not; the 41 GB file needs a machine with 64 GB of unified memory. A frame takes under a minute on a recent card at 4 steps. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#run-it-on-your-own-computer",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#run-it-on-your-own-computer"
-  },"12": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Your own frames",
-    "content": "Upload your frame as the source. Keep the chart. For the edge map, either make one with OpenCV (cv2.Canny(grey, 80, 160)) and upload it, or use the Detect edges node already in the graph: drag its output into Scale edge map in place of the uploaded edge map. ComfyUI’s edge detector is close to OpenCV’s but not identical, so results differ a little from this test; for your own frames that does not matter. What comes out of the model is an interpretation. Compare the composite with the source at full size: a face that has changed, an object that wasn’t there, colour crossing an edge, clipped highlights and a change in the grain are the usual failures. Nothing in the frame proves what the original colour was. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#your-own-frames",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#your-own-frames"
-  },"13": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "What is reproduced, and how closely",
-    "content": "| Check | Result | . | The graph’s sampler, models and settings against the research graph that made the published still | Identical node for node (switch nodes for the optional 40-step path removed; the Lightning path is fixed). | . | The fp8mixed recipe, core nodes only, run again against the published still | Mean ΔE76 1.89 to the published still, 95th percentile 4.13. Above the 1.5 mark used for the other kits, but visually very close; the model does not give the same output on every machine. | . | The bf16 model (Cloud library) | Not measured on this frame. On the balanced-source palette still it differed from the published result by a mean ΔE of 2.67, a visible difference on some surfaces. Use it to try the route, not to reproduce the still. | . | The in-graph composite against the kit’s reference composite (composite_still.py in the balanced-source kit) | Mean ΔE76 1.39, 95th percentile 3.1. The in-graph version scales plainly instead of inverting the Kontext crop and uses a linear instead of a smoothstep shadow gate. | . ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#what-is-reproduced-and-how-closely",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#what-is-reproduced-and-how-closely"
-  },"14": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Provenance in the graph",
-    "content": "The graph is a complete record of a run: model file names, LoRA, prompt, seed, steps, cfg, sampler, scheduler, shift and the three input images. ComfyUI writes the whole graph into every PNG it saves, so each output carries its own settings. If you want to study the recipe properly, keep the seed fixed, change one widget at a time, and keep the model file hashes (shown on each Hugging Face page) with your notes. See Provenance &amp; Metadata. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#provenance-in-the-graph",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#provenance-in-the-graph"
-  },"15": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Licences",
-    "content": "The graphs and example files on this page may be used freely with attribution. The models keep their own licences (Apache-2.0 for Qwen Image Edit and the Lightning LoRA). The test frame is from a film copy of Counter Attack (1976) used for research; it belongs to its rights holders and is shown here as a workflow demonstration. ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#licences",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/#licences"
-  },"16": {
-    "doc": "Download: Single-Frame Kit",
-    "title": "Download: Single-Frame Kit",
-    "content": "Download kit · ComfyUI, local or Comfy Cloud . ",
-    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/",
-    
-    "relUrl": "/downloads/colour-recovery-single-frame/"
-  },"17": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "Full reconstruction: the second pass",
-    "content": "The last step of the flute players shot on the full reconstruction page (it was on the healing page until 11 November 2026). The first pass (MiniMax H3, with the film’s own drumming kept where H3 couldn’t follow it) leaves two kinds of picture side by side: the model’s and the film’s. A light Wan VACE pass makes them one picture. Nothing should move: the geometry and the motion come out exactly as they went in, and only the look is made consistent. On the example files it matches the published result to ΔE 0.9 on average, and each window to ΔE 0.6 or better, which is smaller than you can see. Source, first pass and models are in the record. ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#full-reconstruction-the-second-pass",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/#full-reconstruction-the-second-pass"
-  },"18": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "What you need",
-    "content": ". | ComfyUI with the built-in Wan nodes. No custom nodes. | Models, all public: . | wan2.1_vace_14B_fp16.safetensors (diffusion_models) | umt5_xxl_fp8_e4m3fn_scaled.safetensors (text_encoders) | wan_2.1_vae.safetensors (vae) | . | Python 3.10+ with numpy and opencv-python, and ffmpeg on your path, for the seam blend. | . ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#what-you-need",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/#what-you-need"
-  },"19": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "Steps",
-    "content": ". | Second pass. Load graph/second_pass_vace_refine_ui.json (laid out, with notes on what the pass does and what should and should not change; second_pass_vace_refine.json is the same graph in API format), point the Load Video node at one 81-frame window of your first pass, and run. It encodes the window as the starting point and samples at denoise 0.30 (seed 0, 30 steps, CFG 4.5), with the same window as the VACE control. The low denoise is the point: the model is only allowed to change the picture a little, so it smooths the join between the two kinds of picture and can’t redraw anything. Run it once for each window. Each window overlaps the next by 30 frames, which is what the seam blend uses. | Pack each window. The graph saves PNG frames. Pack each window losslessly, for example ffmpeg -framerate 24 -i second_pass_%05d_.png -c:v ffv1 -pix_fmt bgr0 W1.mkv. | Seam blend. INPUT_DIR=&lt;folder with W1.mkv W2.mkv W3.mkv&gt; OUTPUT_DIR=out python tools/run_blend_example.py. It uses the overlaps to remove the tone steps at the cuts, so the windows don’t show as a jump in brightness. For your own shot, change the windows and cuts in run_blend_example.py. | . The prompt in the graph describes this shot. Write your own for your footage, and keep the last sentence: it asks the model to keep every person, hand, prop and movement exactly as they are. Without it, the model will take the chance to improve things, which is the last thing you want here. ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#steps",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/#steps"
-  },"20": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "Example",
-    "content": "example/ has the three first-pass windows of the flute players shot (frames 0–80, 51–131 and 102–182, 768 × 560). The published result is the reconstruction video on the full reconstruction page. The larger example files are hosted outside the repository. Download them into example/ before you start: . | first_pass_frames_0_80.mp4 | first_pass_frames_102_182.mp4 | first_pass_frames_51_131.mp4 | . ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#example",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/#example"
-  },"21": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "Comfy Cloud",
-    "content": "The graph uses only built-in nodes and the standard Wan 2.1 files, so it should run on Comfy Cloud. It hasn’t been tried there yet. ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#comfy-cloud",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/#comfy-cloud"
-  },"22": {
-    "doc": "Download: Second Pass (Wong flute players)",
-    "title": "Download: Second Pass (Wong flute players)",
-    "content": " ",
-    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/",
-    
-    "relUrl": "/downloads/gap-filling-second-pass/"
-  },"23": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "Diffusion reconstruction stairs kit: overlapping H3 windows and seam blend",
     "content": "How the stairs shot on the diffusion full reconstruction page was made. MiniMax H3 rebuilds the shot in overlapping sections at 768 × 432, because the model can only do about ten seconds at a time, and a light seam blend removes the tone steps at the cuts. On the four example windows, the seam blend matches the published result to ΔE 1.07 on average, which is smaller than you can see. The hybrid step gives identical pixels. Source and models are in the record. ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/#diffusion-reconstruction-stairs-kit-overlapping-h3-windows-and-seam-blend",
     
     "relUrl": "/downloads/upscaling-stairs/#diffusion-reconstruction-stairs-kit-overlapping-h3-windows-and-seam-blend"
-  },"24": {
+  },"1": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "What you need",
     "content": ". | ComfyUI with the built-in MiniMax H3 reference-to-video nodes for the four window graphs. No custom nodes. | Models, all public: . | minimax_h3_ref2va_pruned_int8_convrot.safetensors (diffusion_models) | qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (text_encoders; needs an NVIDIA Blackwell GPU) | minimax_h3_video_vae_fp16.safetensors and minimax_h3_audio_vae_fp32.safetensors (vae) | . | Python 3.10+ with numpy and opencv-python, and ffmpeg on your path, for the hybrid and the seam blend. | . ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/#what-you-need",
     
     "relUrl": "/downloads/upscaling-stairs/#what-you-need"
-  },"25": {
+  },"2": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "Steps",
     "content": ". | Hybrid and median carrier. For each reference frame, run . python tools/make_hybrid.py --scan FG_01.00000200.png --telecine-dir BG_01/ --frame 200 --last-frame 624 --out hybrids/ . The 16mm frame is median-filtered (23 px) and reduced to 240 × 135 for the full canvas: the median takes out the damage, and most of the detail with it, leaving the geometry of the shot for the model to follow. The closest telecine frame within ±12 frames is registered into it, tone-matched and feathered in. If the registration doesn’t line up, choose another frame. On frame 200 of the stairs shot this gives the same pixels as the published hybrid. | Reference still. Give an image generator the hybrid (Image 1) and one finished still from the shot (Image 2, look only) with the prompt in reference/reference_prompt.txt; replace {FRAME} and {CONTENT}. The stills used for the published shot were made with ChatGPT image generation, which is not an open model, so this step cannot be repeated exactly. Check each still against its hybrid and throw out any where people or architecture have moved; the still sets the look, and the model will follow its geometry too. The stills used are in example/. | Generate each window. Load one of the _ui.json graphs in graphs/ (laid out, with notes on what the window does and what should and should not happen; the matching .json without the suffix is the same graph in API format), point it at the matching example/ source MP4 and three reference stills, and run. The graphs are for this stairs shot: w1 (frames 1–243), w2b (128–370), w3b (300–542) and w3 (382–624). Start each section in a calm passage; the model gets lost if it starts in the middle of a movement. The kit already includes the four H3 windows used for the check (example/w1.mp4 and so on), so you can skip steps 1–3 if you only want to try the join. | Seam blend. From this folder: . INPUT_DIR=example OUTPUT_DIR=out python tools/run_blend_example.py . It uses the overlaps to remove the tone steps at cuts 200, 340 and 400 (half-pool 12, dissolve 12). The windows don’t always agree with each other, so the join is made where they do and dissolved over a few frames. For your own shot, change the windows and cuts in run_blend_example.py. | . ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/#steps",
     
     "relUrl": "/downloads/upscaling-stairs/#steps"
-  },"26": {
+  },"3": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "Example",
     "content": "example/ has the four source windows, their reference stills, and the four H3 windows for the stairs shot. The published result is the stairs video on the diffusion full reconstruction page. The larger example files are hosted outside the repository. Download them into example/ before you start: . | w1.mp4 | w1_source.mp4 | w2b.mp4 | w2b_source.mp4 | w3.mp4 | w3_source.mp4 | w3b_source.mp4 | . ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/#example",
     
     "relUrl": "/downloads/upscaling-stairs/#example"
-  },"27": {
+  },"4": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "Comfy Cloud",
     "content": "The graphs are standard ComfyUI JSON. The kit hasn’t been tried on Comfy Cloud yet. ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/#comfy-cloud",
     
     "relUrl": "/downloads/upscaling-stairs/#comfy-cloud"
-  },"28": {
+  },"5": {
     "doc": "Download: Reconstruction Stairs Kit",
     "title": "Download: Reconstruction Stairs Kit",
     "content": " ",
     "url": "/experimental-film-restoration-ml/downloads/upscaling-stairs/",
     
     "relUrl": "/downloads/upscaling-stairs/"
+  },"6": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "Full reconstruction: the second pass",
+    "content": "The last step of the flute players shot on the full reconstruction page (it was on the healing page until 11 November 2026). The first pass (MiniMax H3, with the film’s own drumming kept where H3 couldn’t follow it) leaves two kinds of picture side by side: the model’s and the film’s. A light Wan VACE pass makes them one picture. Nothing should move: the geometry and the motion come out exactly as they went in, and only the look is made consistent. On the example files it matches the published result to ΔE 0.9 on average, and each window to ΔE 0.6 or better, which is smaller than you can see. Source, first pass and models are in the record. ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#full-reconstruction-the-second-pass",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/#full-reconstruction-the-second-pass"
+  },"7": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "What you need",
+    "content": ". | ComfyUI with the built-in Wan nodes. No custom nodes. | Models, all public: . | wan2.1_vace_14B_fp16.safetensors (diffusion_models) | umt5_xxl_fp8_e4m3fn_scaled.safetensors (text_encoders) | wan_2.1_vae.safetensors (vae) | . | Python 3.10+ with numpy and opencv-python, and ffmpeg on your path, for the seam blend. | . ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#what-you-need",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/#what-you-need"
+  },"8": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "Steps",
+    "content": ". | Second pass. Load graph/second_pass_vace_refine_ui.json (laid out, with notes on what the pass does and what should and should not change; second_pass_vace_refine.json is the same graph in API format), point the Load Video node at one 81-frame window of your first pass, and run. It encodes the window as the starting point and samples at denoise 0.30 (seed 0, 30 steps, CFG 4.5), with the same window as the VACE control. The low denoise is the point: the model is only allowed to change the picture a little, so it smooths the join between the two kinds of picture and can’t redraw anything. Run it once for each window. Each window overlaps the next by 30 frames, which is what the seam blend uses. | Pack each window. The graph saves PNG frames. Pack each window losslessly, for example ffmpeg -framerate 24 -i second_pass_%05d_.png -c:v ffv1 -pix_fmt bgr0 W1.mkv. | Seam blend. INPUT_DIR=&lt;folder with W1.mkv W2.mkv W3.mkv&gt; OUTPUT_DIR=out python tools/run_blend_example.py. It uses the overlaps to remove the tone steps at the cuts, so the windows don’t show as a jump in brightness. For your own shot, change the windows and cuts in run_blend_example.py. | . The prompt in the graph describes this shot. Write your own for your footage, and keep the last sentence: it asks the model to keep every person, hand, prop and movement exactly as they are. Without it, the model will take the chance to improve things, which is the last thing you want here. ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#steps",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/#steps"
+  },"9": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "Example",
+    "content": "example/ has the three first-pass windows of the flute players shot (frames 0–80, 51–131 and 102–182, 768 × 560). The published result is the reconstruction video on the full reconstruction page. The larger example files are hosted outside the repository. Download them into example/ before you start: . | first_pass_frames_0_80.mp4 | first_pass_frames_102_182.mp4 | first_pass_frames_51_131.mp4 | . ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#example",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/#example"
+  },"10": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "Comfy Cloud",
+    "content": "The graph uses only built-in nodes and the standard Wan 2.1 files, so it should run on Comfy Cloud. It hasn’t been tried there yet. ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/#comfy-cloud",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/#comfy-cloud"
+  },"11": {
+    "doc": "Download: Second Pass (Wong flute players)",
+    "title": "Download: Second Pass (Wong flute players)",
+    "content": " ",
+    "url": "/experimental-film-restoration-ml/downloads/gap-filling-second-pass/",
+    
+    "relUrl": "/downloads/gap-filling-second-pass/"
+  },"12": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "Faded colour recovery for balanced scans",
+    "content": "The faded colour recovery route for balanced scans (black is black, white is white, the colour has collapsed). One shot at a time, at 768 × 576 for the video model. Every step was checked against a published shot (record), and the differences are smaller than you can see: average ΔE 0.61 for the palette still, 1.34 for the MiniMax H3 step, 1.20 for the adapter, and the respect step gave identical pixels. ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#faded-colour-recovery-for-balanced-scans",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#faded-colour-recovery-for-balanced-scans"
+  },"13": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "What you need",
+    "content": ". | ComfyUI, recent enough to have the MiniMax H3 nodes. Every node in these graphs is a built-in ComfyUI node; no custom nodes. | Python 3.10+ with opencv-python, numpy and pillow, and ffmpeg/ffprobe on your path. The adapter step also needs PyTorch with an NVIDIA GPU. | Models (put them in the usual ComfyUI folders). These are the exact files used for the check, all public: . | Palette still: . | qwen_image_edit_2511_fp8mixed.safetensors (diffusion_models) | qwen_2.5_vl_7b_fp8_scaled.safetensors (text_encoders) | qwen_image_vae.safetensors (vae) | Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors (loras) | . | Shot: . | minimax_h3_ref2va_int8_convrot.safetensors (diffusion_models) | qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (text_encoders) | minimax_h3_video_vae_fp16.safetensors (vae) | minimax_h3_audio_vae_fp32.safetensors (vae) | MiniMax-H3-Fun-Controlnet-Union.safetensors (model_patches). Use this original release, not 2.0 or a pruned copy. | . | The NVFP4 text encoder needs an NVIDIA Blackwell GPU (RTX 50-series or newer). On older cards, use the int8_convrot or bf16 encoder from the same repo. These have not been checked against the published result, so compare what you get with the example before you trust it. | . | . ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#what-you-need",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#what-you-need"
+  },"14": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "The steps",
+    "content": ". | Prepare the shot. python tools/run_step.py prepare --update-hashes --source shot.mkv --out out/prepare Makes the grey carrier video (context.mp4), the edge video (control.mp4) and the palette frame. The carrier is what the video model follows and the edges are what keeps it from moving things. Edit tools/steps/prepare/prep_spec.json first for your shot’s length, the frame to use for the palette and the start of the 124 frames the video model sees. | Palette still. python tools/prepare_still_inputs.py out/prepare/palette_frame.png still, then load graphs/1_palette_still_fp8mixed_ui.json in ComfyUI (laid out, with notes; 1_palette_still_fp8mixed_local.json is the same graph in API format), point the three Load Image nodes at source_y.png, faded_frame.png and canny.png, and run. Then python tools/composite_still.py still/faded_frame.png &lt;graph output&gt;.png palette.png. This still sets the colour of the whole shot, so only go on if you are happy with it. | The shot with MiniMax H3. Load graphs/2_h3_fun_controlnet_ui.json (laid out, with notes on what the step does and what should and should not happen on the footage; 2_h3_fun_controlnet_local.json is the same graph in API format), give it context.mp4, control.mp4 and palette.png (all three reference images), and run. Only the colour should change; the people and the edges should stay exactly where they are. If something has moved, the section needs running again. | Preview. python tools/run_step.py preview --update-hashes --source shot.mkv --carrier out/prepare/context.mp4 --h3 &lt;H3 output&gt;.mp4 --out out/preview Lines the H3 video up with the film and keeps the frames whose brightness matches. Those are the frames the adapter learns from; the ones where the model drifted are left out, so it never learns a mistake. | Temporal CbCr adapter. python tools/run_step.py adapter --update-hashes --source shot.mkv --targets out/preview/teacher_targets.npz --report out/preview/registration_report.json --out out/adapter Learns the colour of this shot from those frames and colours every frame. List your shot’s frames and their hashes (from the preview report) in tools/steps/adapter/adapter_spec.json. | Respect the surviving colour. python tools/run_step.py respect --update-hashes --source shot.mkv --recovered out/adapter/full_recovered.mp4 --out out/respect The red-green colour that survived in the scan can be strengthened but never flipped or weakened. respect.mp4 is the result. | . Every frame keeps the scan’s brightness; only the colour is new. Yellow is the dye that fades first, so the yellow-blue choices are an interpretation, and the red-green that survived is evidence. ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#the-steps",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#the-steps"
+  },"15": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "Example",
+    "content": "example/ has the shot the kit was checked against: a 1970s Folgers coffee commercial, 135 frames at 1024 × 768. The larger example files are hosted outside the repository. Download them into example/ before you start: . | faded_frame.png | result_respect.mp4 | source_shot.mkv . | source_shot.mkv: the balanced scan. | source_y.png, faded_frame.png, canny.png: the three inputs for the palette graph. | palette.png: the published palette still. | result_respect.mp4: the published result. | . Run the steps on source_shot.mkv and compare your result with result_respect.mp4. Expect small differences: these models don’t give identical output from one run to the next, even at the same seed. ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#example",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#example"
+  },"16": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "Comfy Cloud (palette still only)",
+    "content": "The palette still runs in Comfy Cloud with the same graph. Two versions are provided: . | graphs/1_palette_still_bf16_cloud_ui.json uses the bf16 model, which is in Cloud’s own library, so it runs without importing anything. In testing its colour differed visibly from the published still (ΔE 2.67), so use it to try the route, not to reproduce the example. | graphs/1_palette_still_fp8mixed_ui.json is the published recipe. To run it in Cloud, import qwen_image_edit_2511_fp8mixed.safetensors from Comfy-Org on Hugging Face into your library (Creator plan or higher). The text encoder, the VAE and the Lightning LoRA are already in Cloud’s library. | . | Open Comfy Cloud and import one of the two graphs. | Upload example/source_y.png, faded_frame.png (from the release, below) and example/canny.png into the three Load Image nodes, in that order, and run. | Both graphs save the raw palette proposal (model_output) and a composite on the source brightness made inside the graph (composite). For the shot, make the palette still with tools/composite_still.py on the model output on your computer; it is the reference composite (the model’s picture scaled back onto the source exactly, with a soft shadow gate) and what the H3 step expects. The in-graph composite is within ΔE 1.4 of it. | . The H3 step and the Python steps run locally. Comfy Cloud may need an active plan and credits to run a graph. ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#comfy-cloud-palette-still-only",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#comfy-cloud-palette-still-only"
+  },"17": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "Licences",
+    "content": "The code is under the repository’s licence. The models keep their own licences. ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/#licences",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/#licences"
+  },"18": {
+    "doc": "Download: Balanced Sources Kit",
+    "title": "Download: Balanced Sources Kit",
+    "content": "Download kit · ComfyUI + Python, NVIDIA GPU . ",
+    "url": "/experimental-film-restoration-ml/downloads/faded-colour-recovery-t185/",
+    
+    "relUrl": "/downloads/faded-colour-recovery-t185/"
+  },"19": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Faded colour recovery for a single frame",
+    "content": "One faded frame in, one colour frame out, with the frame’s own brightness kept. This is the first step of every shot on the faded colour recovery page: the frame that, once it passes review, guides the rest of the shot. The graph is the “Clara” recipe from the SEAPAVAA 2026 prompt study, on an unbalanced scan: Qwen Image Edit 2511, the Lightning 4-step LoRA, cfg 0.9, seed 0, an edge map of the frame as control and a softly blurred colour chart as the only colour guide. Every node is a built-in ComfyUI node; there are no custom nodes and no Python to run. The composite (colour on the source’s brightness, with a shadow gate) is made inside the graph. Sourcesource.png, 1920 × 1440. Model outputThe published still, 1184 × 880. Your run should come close to this. CompositeIts colour on the scan's brightness, at 1920 × 1440. Counter Attack (1976), waterfront, frame 000007 of the shot's frame dump. The published still is the one the whole-shot route on the colour recovery page started from. Record. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#faded-colour-recovery-for-a-single-frame",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#faded-colour-recovery-for-a-single-frame"
+  },"20": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Files",
+    "content": ". | colour-recovery-single-frame-fp8mixed.jsongraph · 37 KBThe published recipe, with the fp8mixed model. For a local ComfyUI, or Comfy Cloud with the model imported (Creator plan or higher). | colour-recovery-single-frame-bf16-cloud.jsongraph · 37 KBThe same graph with the bf16 model, which is in Comfy Cloud's own library, so it runs without importing anything. Its colour differs slightly from the published still (see below). | source.pngPNG · 1920 × 1440 · 2.9 MBThe test frame. Upload it to 1 · Source frame. | chart.pngPNG · 333 × 238 · 45 KBThe softly blurred colour chart. Upload it to 2 · Colour chart. Keep using it for your own frames. | control.pngPNG · 1920 × 1440 · 18 KBThe edge map of the test frame (OpenCV Canny 80/160). Upload it to 3 · Edge map. | model_output.pngPNG · 1184 × 880 · 1.1 MBThe published still, to compare your model output with. | …_api.jsonAPI format · 8 KBThe same graphs as API-format prompts, for scripting ComfyUI directly. One per model variant. | . ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#files",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#files"
+  },"21": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Models",
+    "content": "All public, from the ComfyUI repackaging on Hugging Face. Put them in the usual ComfyUI folders. | File | Folder | Size | . | qwen_image_edit_2511_fp8mixed.safetensors (published recipe) or qwen_image_edit_2511_bf16.safetensors (Cloud library) | diffusion_models | 20.5 GB / 40.9 GB | . | qwen_2.5_vl_7b_fp8_scaled.safetensors | text_encoders | 9.4 GB | . | qwen_image_vae.safetensors | vae | 254 MB | . | Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors | loras | 850 MB | . ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#models",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#models"
+  },"22": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Run it in Comfy Cloud",
+    "content": ". | Open Comfy Cloud and import colour-recovery-single-frame-bf16-cloud.json (Workflow → Open). The text encoder, the VAE and the Lightning LoRA are in Cloud’s library; the bf16 model is too. | Upload source.png, chart.png and control.png into the three Load Image nodes on the left, in that order. | Run. Two images are saved: model_output (the raw proposal, 1184 × 880) and composite (the colour on the source’s brightness, 1920 × 1440). | To reproduce the published still exactly, import qwen_image_edit_2511_fp8mixed.safetensors from Hugging Face into your Cloud library (Creator plan or higher) and open the fp8mixed graph instead. | . Comfy Cloud may need an active plan and credits to run; the graph can be opened and read without running it. A recorded test run of this graph on Comfy Cloud is planned. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#run-it-in-comfy-cloud",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#run-it-in-comfy-cloud"
+  },"23": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Run it on your own computer",
+    "content": ". | Install or update ComfyUI (the graph needs the Qwen Image Edit Plus and the MiniMax-era image nodes, all built in since autumn 2026). | Download the four model files above into your ComfyUI model folders. | Open colour-recovery-single-frame-fp8mixed.json, point the three Load Image nodes at source.png, chart.png and control.png, and run. | . An NVIDIA GPU with 8 GB of VRAM or more runs the fp8mixed model, with ComfyUI keeping the rest in system RAM (32 GB of RAM or more makes that painless; 16 GB or more of VRAM keeps the model on the card). On a Mac with Apple Silicon the bf16 model runs and the fp8 one does not; the 41 GB file needs a machine with 64 GB of unified memory. A frame takes under a minute on a recent card at 4 steps. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#run-it-on-your-own-computer",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#run-it-on-your-own-computer"
+  },"24": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Your own frames",
+    "content": "Upload your frame as the source. Keep the chart. For the edge map, either make one with OpenCV (cv2.Canny(grey, 80, 160)) and upload it, or use the Detect edges node already in the graph: drag its output into Scale edge map in place of the uploaded edge map. ComfyUI’s edge detector is close to OpenCV’s but not identical, so results differ a little from this test; for your own frames that does not matter. What comes out of the model is an interpretation. Compare the composite with the source at full size: a face that has changed, an object that wasn’t there, colour crossing an edge, clipped highlights and a change in the grain are the usual failures. Nothing in the frame proves what the original colour was. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#your-own-frames",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#your-own-frames"
+  },"25": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "What is reproduced, and how closely",
+    "content": "| Check | Result | . | The graph’s sampler, models and settings against the research graph that made the published still | Identical node for node (switch nodes for the optional 40-step path removed; the Lightning path is fixed). | . | The fp8mixed recipe, core nodes only, run again against the published still | Mean ΔE76 1.89 to the published still, 95th percentile 4.13. Above the 1.5 mark used for the other kits, but visually very close; the model does not give the same output on every machine. | . | The bf16 model (Cloud library) | Not measured on this frame. On the balanced-source palette still it differed from the published result by a mean ΔE of 2.67, a visible difference on some surfaces. Use it to try the route, not to reproduce the still. | . | The in-graph composite against the kit’s reference composite (composite_still.py in the balanced-source kit) | Mean ΔE76 1.39, 95th percentile 3.1. The in-graph version scales plainly instead of inverting the Kontext crop and uses a linear instead of a smoothstep shadow gate. | . ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#what-is-reproduced-and-how-closely",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#what-is-reproduced-and-how-closely"
+  },"26": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Provenance in the graph",
+    "content": "The graph is a complete record of a run: model file names, LoRA, prompt, seed, steps, cfg, sampler, scheduler, shift and the three input images. ComfyUI writes the whole graph into every PNG it saves, so each output carries its own settings. If you want to study the recipe properly, keep the seed fixed, change one widget at a time, and keep the model file hashes (shown on each Hugging Face page) with your notes. See Provenance &amp; Metadata. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#provenance-in-the-graph",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#provenance-in-the-graph"
+  },"27": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Licences",
+    "content": "The graphs and example files on this page may be used freely with attribution. The models keep their own licences (Apache-2.0 for Qwen Image Edit and the Lightning LoRA). The test frame is from a film copy of Counter Attack (1976) used for research; it belongs to its rights holders and is shown here as a workflow demonstration. ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/#licences",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/#licences"
+  },"28": {
+    "doc": "Download: Single-Frame Kit",
+    "title": "Download: Single-Frame Kit",
+    "content": "Download kit · ComfyUI, local or Comfy Cloud . ",
+    "url": "/experimental-film-restoration-ml/downloads/colour-recovery-single-frame/",
+    
+    "relUrl": "/downloads/colour-recovery-single-frame/"
   },"29": {
     "doc": "Additional Resources",
     "title": "Additional Resources",
@@ -1345,7 +1345,7 @@
   },"192": {
     "doc": "Home",
     "title": "Experimental Film Restoration with Machine Learning",
-    "content": "Faded colour brought back, decayed nitrate healed, films beyond repair rebuilt, with open-weight models running on local hardware. The film's own picture stays the record; the model only supplies what is lost. Where things stand How the workflows work Run it yourself Reveal Obsession (1976), the ballroom. A trailer faded to solid red, 254 frames of dancing and a moving camera; the colour recovered on the scan's own brightness at 2048 × 1556. Record Independent research by Fabio Bedoya, done alongside commercial restoration work in London, into what open-weight AI models can do for the archives that can't afford the commercial route, and how far those models can be trusted. If you think about it, digital restoration was never really about recovery. The usual tools copy information from the frames around the damage and mask it. These models can put back what was actually lost, and that is new. It is also where the risk is, so the rule is the same in every area here: start from the scan, keep its picture, use a model only for what is missing, and write down what the model did. Nothing is automatic. Every result is reviewed at full size before it goes up, and every example has a record of its source, models and settings. ",
+    "content": "Faded colour brought back, decayed nitrate healed, films beyond repair rebuilt, with open-weight models running on local hardware. The film's own picture stays the record; the model only supplies what is lost. Where things stand How the workflows work Run it yourself Free restoration tools Reveal Obsession (1976), the ballroom. A trailer faded to solid red, 254 frames of dancing and a moving camera; the colour recovered on the scan's own brightness at 2048 × 1556. Record Independent research by Fabio Bedoya, done alongside commercial restoration work in London, into what open-weight AI models can do for the archives that can't afford the commercial route, and how far those models can be trusted. If you think about it, digital restoration was never really about recovery. The usual tools copy information from the frames around the damage and mask it. These models can put back what was actually lost, and that is new. It is also where the risk is, so the rule is the same in every area here: start from the scan, keep its picture, use a model only for what is missing, and write down what the model did. Nothing is automatic. Every result is reviewed at full size before it goes up, and every example has a record of its source, models and settings. ",
     "url": "/experimental-film-restoration-ml/",
     
     "relUrl": "/"
@@ -1359,7 +1359,7 @@
   },"194": {
     "doc": "Home",
     "title": "Talks and writing",
-    "content": ". | Where things stand: what works, what doesn’t yet, what can be reproduced, and what it costs in hardware and time. October 2026. | How the workflows work: the ComfyUI graphs behind the examples, opened step by step. | Talks: companion pages for FIAT/IFTA 2026 (São Paulo) and SEAPAVAA 2026, and the AMIA 2026 workshop and poster (Pittsburgh). | Exploring Experimental Machine Learning in Film Restoration, Archiving Conference 22(1), 2025: the peer-reviewed paper behind the CopyCat workflow. | Tools used alongside this research, each in its own repository. | . ",
+    "content": ". | Where things stand: what works, what doesn’t yet, what can be reproduced, and what it costs in hardware and time. December 2026. | How the workflows work: the ComfyUI graphs behind the examples, opened step by step. | Talks: companion pages for FIAT/IFTA 2026 (São Paulo) and SEAPAVAA 2026, and the AMIA 2026 workshop and poster (Pittsburgh). | Exploring Experimental Machine Learning in Film Restoration, Archiving Conference 22(1), 2025: the peer-reviewed paper behind the CopyCat workflow. | Free restoration tools: five open-source tools for gate weave, flicker, dust and faded colour. | . ",
     "url": "/experimental-film-restoration-ml/#talks-and-writing",
     
     "relUrl": "/#talks-and-writing"
@@ -1910,104 +1910,125 @@
     
     "relUrl": "/references/terms-and-definitions/"
   },"273": {
-    "doc": "Tools",
-    "title": "Tools",
-    "content": "Two free tools used alongside this research. Each has its own repository, with its own instructions. | Faded Balancer: a DCTL for DaVinci Resolve that gives a faded scan a neutral, technical balance before anything else is done to it. It is what balanced the Candy Candy scan before it went into Nuke. | Advanced Dirt Removal | . ",
+    "doc": "Free film restoration tools",
+    "title": "Free film restoration tools",
+    "content": "Five free, open-source tools for common problems in film scans. Each has its own repository, with downloads and instructions. Keep the original scan untouched and work on a copy. ",
     "url": "/experimental-film-restoration-ml/tools/",
     
     "relUrl": "/tools/"
   },"274": {
+    "doc": "Free film restoration tools",
+    "title": "Which tool for which problem",
+    "content": ". | The picture weaves or jumps in the gate: FilmGate Stabilizer follows the sprocket holes, frame lines or picture edges and holds the frame still. The scan has to show at least one of them. | The brightness or colour flickers: Fabiocolor Deflicker evens out the flicker, then puts the original grain back. It needs a supported graphics card. On a Mac it needs Apple silicon. | Dust and dirt on single frames: Advanced Dirt Removal fills the spots from the neighbouring frames. Scratches and hairs that stay in place for several frames are left alone. Interlaced video has to be deinterlaced first. | A colour print has faded to pink or red: Faded Balancer Pro balances the colour that survives. It can’t bring back a dye that is completely gone. For that, see faded colour recovery. | The same fading, with full manual control in Resolve Studio: Faded Balancer DCTL is a single text file for DaVinci Resolve Studio 19.1 or later. It gave the Candy Candy scan its neutral balance before it went into Nuke. It still gets bug fixes, but new features go into Faded Balancer Pro. | . ",
+    "url": "/experimental-film-restoration-ml/tools/#which-tool-for-which-problem",
+    
+    "relUrl": "/tools/#which-tool-for-which-problem"
+  },"275": {
+    "doc": "Free film restoration tools",
+    "title": "Where they run",
+    "content": "The first four are OFX plugins for macOS, Windows and Linux. They work in DaVinci Resolve, Nuke and other OFX hosts, and each repository lists what has been tested. The free version of Resolve loads OFX plugins too, but the release tests so far are on Resolve Studio. The DCTL doesn’t run in the free version. Premiere Pro and After Effects don’t load OFX plugins. FilmGate Stabilizer, Fabiocolor Deflicker and Advanced Dirt Removal also run from the command line on DPX and OpenEXR sequences, without a host. ",
+    "url": "/experimental-film-restoration-ml/tools/#where-they-run",
+    
+    "relUrl": "/tools/#where-they-run"
+  },"276": {
+    "doc": "Free film restoration tools",
+    "title": "Licence",
+    "content": "The code of all five is MIT. The AI models inside Advanced Dirt Removal are CC BY-NC 4.0, for non-commercial use. ",
+    "url": "/experimental-film-restoration-ml/tools/#licence",
+    
+    "relUrl": "/tools/#licence"
+  },"277": {
     "doc": "Training, Inference & Review",
     "title": "Training, Inference, and Review",
     "content": "The last stages of the CopyCat workflow. Build the colour target first: Source Y with Reference Cb and Cr. ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#training-inference-and-review",
     
     "relUrl": "/training-inference-review/#training-inference-and-review"
-  },"275": {
+  },"278": {
     "doc": "Training, Inference & Review",
     "title": "Stage 4: Train and monitor",
     "content": "Start with a modest model, and keep back a frame the model never trains on. That held-out frame is how you know whether it has learned the colour or just memorised the pairs. | Setting | Starting point | Review note | . | Model | Medium | Try Large only after pair quality and alignment are sound | . | Patch | 512 | Use 256 when the crop is limited, then expect more steps | . | Batch | 3 | Reduce only when memory requires it | . | Steps | 40,000 to 80,000 | Stop or carry on according to the held-out frame, not the loss alone | . | Checkpoints | Every 10,000 steps | Compare the same held-out material at each checkpoint | . | Contact sheets | About every 100 steps | Use them to spot divergence and memorisation | . A little geometric augmentation is fine when the composition allows it, and mild exposure variation can help. Don’t use anything that changes the colour relationships; colour is the thing the model is learning. The Progress tab shows loss and training crops over time. A held-out preview tells you more than the loss, because it is a frame the model hasn't seen. Check that input and target have the same range and bounding box. Their luminance should still be nearly identical. ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#stage-4-train-and-monitor",
     
     "relUrl": "/training-inference-review/#stage-4-train-and-monitor"
-  },"276": {
+  },"279": {
     "doc": "Training, Inference & Review",
     "title": "Stage 5: Infer the source sequence",
     "content": "You train on a few pairs; you run the model on the whole source. | Read the original source in the same colour-management domain you trained in. | Apply the same live-area crop, but not the alignment transforms, which were only for training. | Repeat any preprocessing you did to the source for training. | Load the chosen .cat checkpoint in an Inference node. | Render 50 to 100 frames from around the shot before you commit to the full range. | Review motion, transitions, first and last frames, and shot joins. | Add new pairs only to fix something you actually saw go wrong, then test again. | . The trained model run over the whole source sequence. For archival renders, follow whatever the project delivers in. A common choice is 16-bit half-float EXR with ZIP or DWAA compression in ACES2065-1. Put the shot, the version and the model or checkpoint in the file name. ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#stage-5-infer-the-source-sequence",
     
     "relUrl": "/training-inference-review/#stage-5-infer-the-source-sequence"
-  },"277": {
+  },"280": {
     "doc": "Training, Inference & Review",
     "title": "Final review",
     "content": "Compare the original and the recovered render in the same colour-managed Resolve project, with grades and effects off. Wipe, split screen or toggle the tracks, then watch the sequence at normal speed as well as frame by frame. Some things only show up at speed. | Protect in the source | Optional Resolve composite | Reject when | . | Luminance and detail | Color | Colour bleeds, flickers, changes identity, or contradicts evidence | . Scopes show you range, luminance and chroma changes, but they don’t tell you whether the result is good. That is decided by a person looking at it. ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#final-review",
     
     "relUrl": "/training-inference-review/#final-review"
-  },"278": {
+  },"281": {
     "doc": "Training, Inference & Review",
     "title": "Record the delivery",
     "content": "Keep: . | the original scan and exact reference edition; | source and reference credits and permissions; | selected pair indices and alignment notes; | model, checkpoint, Nuke version, and colour-management settings; | short validation renders and rejected examples; | a note on the assumptions, what still isn’t right, and who made the final call. | . The provenance guide has a fuller record to follow. ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#record-the-delivery",
     
     "relUrl": "/training-inference-review/#record-the-delivery"
-  },"279": {
+  },"282": {
     "doc": "Training, Inference & Review",
     "title": "Shared troubleshooting",
     "content": "| Problem | First action | . | Residual geometry in a difference view | Return to alignment and use keyed transforms where necessary | . | Training stalls | Better pairs and better alignment before a bigger model | . | Results fail only on certain shots | Add pairs for those shots, or give them a model of their own | . | Full-range output differs from the held-out test | Check that ingest, crop, preprocessing and inference settings match what you trained with | . ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#shared-troubleshooting",
     
     "relUrl": "/training-inference-review/#shared-troubleshooting"
-  },"280": {
+  },"283": {
     "doc": "Training, Inference & Review",
     "title": "Downloads",
     "content": "The images on this page, full size: . | CopyCat Progress contact sheet (PNG, 1.1 MB) | CopyCat held-out preview (PNG, 1.1 MB) | Inference workflow (PNG, 0.6 MB) | . ",
     "url": "/experimental-film-restoration-ml/training-inference-review/#downloads",
     
     "relUrl": "/training-inference-review/#downloads"
-  },"281": {
+  },"284": {
     "doc": "Training, Inference & Review",
     "title": "Training, Inference & Review",
     "content": " ",
     "url": "/experimental-film-restoration-ml/training-inference-review/",
     
     "relUrl": "/training-inference-review/"
-  },"282": {
+  },"285": {
     "doc": "Unman, Wittering and Zigo, choir",
     "title": "Unman, Wittering and Zigo (1971), choir: record",
     "content": "|   |   | . | Source | Unman, Wittering and Zigo trailer, from the archive.org trailer reel scan. One shot of 164 frames, unbalanced, faded to magenta. | . | Route | Synthetic reference. TeleStyle (a LoRA for Qwen Image Edit 2511) made candidate frames; 101 passed review and became teachers (82 for training, 19 for validation). The Temporal CbCr adapter, trained on this shot only, coloured the rest. No MiniMax H3 frames were used. The scan keeps its own luma. | . | Code | temporal-cbcr-adapter. | . | Finished | Shown on the Temporal CbCr page. | . | Colour check | A simple score of how much red, green and blue the result holds: 1.46, against the 3 normally wanted; the shot is mostly skin, blue robes and a grey wall. It is here because it is the strongest synthetic-reference shot with faces. | . | Reproduction | Not yet. The teacher frames and adapter settings for this shot are not published. | . ",
     "url": "/experimental-film-restoration-ml/records/unman-wittering-zigo-choir/#unman-wittering-and-zigo-1971-choir-record",
     
     "relUrl": "/records/unman-wittering-zigo-choir/#unman-wittering-and-zigo-1971-choir-record"
-  },"283": {
+  },"286": {
     "doc": "Unman, Wittering and Zigo, choir",
     "title": "Unman, Wittering and Zigo, choir",
     "content": " ",
     "url": "/experimental-film-restoration-ml/records/unman-wittering-zigo-choir/",
     
     "relUrl": "/records/unman-wittering-zigo-choir/"
-  },"284": {
+  },"287": {
     "doc": "The Wildcat, ranch yard",
     "title": "The Wildcat, ranch yard (1925): record",
     "content": "|   |   | . | Source | The Wildcat (1925), reel 3. Two cowboys in a sunlit ranch yard. Scan frames 12078–12201. | . | Where it came from | US public domain (published before 1931). Prelinger Archives print, scanned by Internet Archive at 4096 × 3072, 16 fps. The item carries no licence URL. archive.org 200358_The_Wildcat_R3. | . | Route | Qwen Image Edit 2511 colour frames from the shot itself (frames 8, 62 and 116), placed on the source picture → MiniMax H3 with the Fun ControlNet (merged Canny control) as a colour donor → colour rebuilt so the chosen stock would record exactly the greyscale on the film. Whole frame, no masks. | . | Models | qwen_image_edit_2511_fp8mixed; MiniMax H3 ref2va, int8 with the NVFP4 text encoder qwen3vl_32b_minimax_h3_nvfp4_awq and minimax_h3_video_vae_fp16; MiniMax-H3-Fun-Controlnet-Union. | . | Settings | Stock reading: early panchromatic negative, daylight, linear R, G, B weights 0.078, 0.119, 0.803, chosen once for the film. Qwen: 4 steps, CFG 1, Euler/simple, seed 0. H3: 768 × 576, 124 frames mapped 1:1, 20 steps, res_multistep/simple, seed 0, control strength 1.0. | . | Finished | 10 October 2026. | . | Reproduction | Not yet. The graphs, prompts and colour frames are in the private black-and-white colourization research repository and have not been run again from public files. | . The still on the black-and-white colourization page is frame 62 of the shot: the original on the left, the result on the right. ",
     "url": "/experimental-film-restoration-ml/records/wildcat-yard/#the-wildcat-ranch-yard-1925-record",
     
     "relUrl": "/records/wildcat-yard/#the-wildcat-ranch-yard-1925-record"
-  },"285": {
+  },"288": {
     "doc": "The Wildcat, ranch yard",
     "title": "The Wildcat, ranch yard",
     "content": " ",
     "url": "/experimental-film-restoration-ml/records/wildcat-yard/",
     
     "relUrl": "/records/wildcat-yard/"
-  },"286": {
+  },"289": {
     "doc": "Wong flute players",
     "title": "Wong flute players: record",
     "content": "|   |   | . | Area | Diffusion Full Reconstruction (whole-shot regeneration; classified by the owner on 11 November 2026, earlier shown under Diffusion Healing). | . | Source | A decayed 16mm shot from the Wong Rengifo collection, 183 frames, 24 fps. | . | Route | 1. One storyboard sheet of restored keyframes. 2. MiniMax H3 across the shot, guided by the sheet. 3. In about 8% of the frame, following the drummer’s hands and beater, the film’s own luma with the restored colour. 4. A low-denoise Wan VACE pass over the assembly, in three 81-frame windows, then a seam blend. | . | Models | H3: minimax_h3_ref2va_int8_convrot, qwen3vl_32b_minimax_h3_nvfp4_awq. Second pass: wan2.1_vace_14B_fp16, umt5_xxl_fp8_e4m3fn_scaled, wan_2.1_vae. | . | Settings | Second pass: denoise 0.30, seed 0, 30 steps, CFG 4.5; windows 0–80, 51–131, 102–182. | . | Finished | 11 October 2026, at working size; parked since 12 October 2026. | . | Reproduction | Second pass and seam blend: ΔE 0.9 on average, 0.6 or better per window (the kit). The first pass (steps 1–3) is described here but its graph is not yet published. | . ",
     "url": "/experimental-film-restoration-ml/records/wong-flute-players/#wong-flute-players-record",
     
     "relUrl": "/records/wong-flute-players/#wong-flute-players-record"
-  },"287": {
+  },"290": {
     "doc": "Wong flute players",
     "title": "Wong flute players",
     "content": " ",
