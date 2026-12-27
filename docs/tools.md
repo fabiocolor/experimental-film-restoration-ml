@@ -3,6 +3,7 @@ layout: default
 title: "Free film restoration tools"
 nav_order: 6
 permalink: /tools/
+tools_lang: en
 description: "Five free, open-source film restoration tools and a practical workflow for small archives: gate weave, flicker, single-frame dust and dirt, and faded colour on 16mm and 35mm scans."
 redirect_from:
   - /tools/faded-balancer/
@@ -10,6 +11,8 @@ redirect_from:
 ---
 
 # Free film restoration tools
+
+<p class="text-small text-grey-dk-100">Also available in <a href="{{ '/tools/es/' | relative_url }}">Español</a>.</p>
 
 Five free, open-source tools for common problems in 16mm, 35mm and Super 8 film scans, built for small archives, educators and independent preservation work. Each has its own repository, with downloads and instructions.
 

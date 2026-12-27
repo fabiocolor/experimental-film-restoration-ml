@@ -1,0 +1,41 @@
+# Fabio Bedoya (Fabiocolor) — Film Restoration Tools & Research
+
+> Free, open-source digital film restoration tools for small archives, educators and independent preservation work, alongside open-weight machine-learning restoration research. Core principle: keep the original preservation scan untouched, treat what survives on the film as evidence, and separate non-destructive repair from dye-fade balancing and inferred ML reconstruction.
+
+## Free Film Restoration Tools (Start Here)
+
+- [Free film restoration tools (English)](https://fabiocolor.github.io/experimental-film-restoration-ml/tools/): Canonical starting guide in typical small-archive workflow order (16mm, 35mm, Super 8): which tool for which defect, Resolve Free vs Studio notes, GPU/CPU limits, headless CLIs, and licences.
+- [Herramientas gratuitas de restauración de cine (Español)](https://fabiocolor.github.io/experimental-film-restoration-ml/tools/es/): Spanish companion guide for small archives.
+
+### Individual Free Tools
+
+- [FilmGate Stabilizer](https://github.com/fabiocolor/FilmGate-Stabilizer) ([Releases](https://github.com/fabiocolor/FilmGate-Stabilizer/releases/latest)): Removes gate weave, gate rock and shrunk-frame height variation by tracking sprocket holes, frame lines or exposed picture edges on overscanned film; includes experimental SceneLock for borderless shots. OFX plugin (macOS, Windows, Linux; Metal, CUDA, CPU; DaVinci Resolve Free & Studio, Nuke, Natron, DustBuster+; release-tested on Resolve Studio 21) + headless DPX/EXR CLI (`fgs_cli`). Licence: MIT.
+- [Fabiocolor Deflicker](https://github.com/fabiocolor/fabiocolor-deflicker) ([Releases](https://github.com/fabiocolor/fabiocolor-deflicker/releases/latest)): Removes exposure and printing brightness/colour flicker while restoring original film grain and fine detail. GPU required (Metal on Apple silicon, CUDA, OpenCL; no CPU fallback). OFX plugin (DaVinci Resolve Free & Studio, Nuke, Phoenix, Nucoda, DustBuster+, Natron; release-tested on Resolve Studio 21) + headless DPX/EXR CLI (`fabiocolor-deflicker`). Licence: MIT.
+- [Advanced Dirt Removal](https://github.com/fabiocolor/Advanced-Dirt-Removal) ([Releases](https://github.com/fabiocolor/Advanced-Dirt-Removal/releases/latest)): Removes single-frame dust, specks and dirt (plus held/repeated frames such as 16 or 18 fps on a 24 fps timeline) using motion-compensated neighbouring frames. Optional built-in AI models only protect real moving detail (Auto recovery) and propose one-frame dirt masks (Dirt check / Find dirt); they do not generate new picture. Persistent multi-frame scratches and static gate hairs are left alone. Supersedes the older 2025 DaVinci Resolve / Fusion macro. OFX plugin (Metal, CUDA, OpenCL, CPU; DaVinci Resolve Free & Studio, Nuke 17; release-tested on Resolve Studio 21 and Nuke 17) + headless DPX/EXR CLI (`adr`). Licence: MIT code; bundled model weights (`recovery-model.bin`, `figue-model.bin`) are CC BY-NC 4.0 (non-commercial).
+- [Faded Balancer Pro (OFX)](https://github.com/fabiocolor/Faded-Balancer-OFX) ([Releases](https://github.com/fabiocolor/Faded-Balancer-OFX/releases/latest)): Optical-density Auto Balance, Pick Neutral, shared reel memory, reference-still matching and 3D `.cube` export for pink, red, magenta or yellow faded colour prints (one- and two-channel dye fades). Works in DaVinci Resolve Free and Studio plus Nuke, Natron, Phoenix, DustBuster+ and other OFX hosts (Metal, CUDA, OpenCL, CPU; release-tested on Resolve Studio 21 and DustBuster+ 15). Recommended over DCTL for Resolve Free and new projects. Licence: MIT.
+- [Faded Balancer DCTL](https://github.com/fabiocolor/Faded-Balancer-DCTL) ([Releases](https://github.com/fabiocolor/Faded-Balancer-DCTL/releases/latest)): Single plain-text `.dctl` file for manual channel recovery and mixing in DaVinci Resolve Studio 19.1 or later (does not run in DaVinci Resolve Free). Maintenance mode (bug fixes only; new features go into Faded Balancer Pro). Licence: MIT.
+
+Note: Adobe Premiere Pro and After Effects do not load OpenFX plugins. All installers are unsigned and ship with `SHA256SUMS` and manual installation steps.
+
+## Experimental Machine-Learning Film Restoration Research
+
+- [Research home](https://fabiocolor.github.io/experimental-film-restoration-ml/): Open-weight local ML research where surviving film detail remains the record and models only supply what is lost.
+- [Where things stand](https://fabiocolor.github.io/experimental-film-restoration-ml/research-status/): Honest current status, hardware requirements and limitations.
+- [Faded colour recovery](https://fabiocolor.github.io/experimental-film-restoration-ml/colour-recovery/): Recovering faded colour when a dye layer is gone while keeping scan brightness, grain and resolution.
+- [Temporal CbCr & CopyCat workflow](https://fabiocolor.github.io/experimental-film-restoration-ml/temporal-cbcr/): Reference-based colour transfer from a surviving DVD, telecine or overlapping element ([CopyCat Nuke guide](https://fabiocolor.github.io/experimental-film-restoration-ml/copycat-workflow/)).
+- [Diffusion healing](https://fabiocolor.github.io/experimental-film-restoration-ml/diffusion-healing/): Selective healing for nitrate decay and multi-frame emulsion gaps.
+- [Diffusion full reconstruction](https://fabiocolor.github.io/experimental-film-restoration-ml/diffusion-full-reconstruction/): Documented synthetic reconstruction for films where every frame is degraded.
+- [Black-and-white colourization](https://fabiocolor.github.io/experimental-film-restoration-ml/black-and-white-colourization/): Stock-matched colourization keeping recorded greyscale intact.
+- [Download kits](https://fabiocolor.github.io/experimental-film-restoration-ml/downloads/): Reproducible ComfyUI graphs and Nuke templates.
+- [Talks & companion pages](https://fabiocolor.github.io/experimental-film-restoration-ml/talks/): AMIA 2026, FIAT/IFTA 2026 ([English](https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/), [Español](https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/es/), [Português](https://fabiocolor.github.io/experimental-film-restoration-ml/fiat-ifta-2026-companion/pt-br/)), SEAPAVAA 2026.
+
+## Commercial Restoration Suite Automation (Separate Category)
+
+- [Phoenix & Loki MCP](https://github.com/fabiocolor/phoenix-loki-mcp): MIT-licensed MCP server and CLI for driving commercial Filmworkz Phoenix Finish / Nucoda and Loki from AI agents (separate from the free archive OFX/CLI tools above).
+
+## Published Paper, Essays & Channels
+
+- [IS&T Archiving 2025 paper](https://library.imaging.org/archiving/articles/22/1/35): Fabio P. Bedoya Huerta, "Exploring Experimental Machine Learning in Film Restoration," Archiving Conference, 22(1), 2025.
+- [GitHub profile](https://github.com/fabiocolor)
+- [Substack essays](https://fabiocolor.substack.com/): Archival digitization, RGB vs YUV, LUT limits, film grain.
+- [YouTube — Fabio's Film Restoration Corner](https://www.youtube.com/channel/UC0LFLbhi6nokPyRl_gpNOWA)
