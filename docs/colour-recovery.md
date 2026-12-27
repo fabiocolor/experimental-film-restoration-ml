@@ -8,6 +8,7 @@ redirect_from:
   - /open-weight-color-recovery/
   - /open-weight-color-recovery/research-routes/
   - /qwen-color-recovery-app/
+description: "Recovering faded colour in archival film scans with open-weight models while keeping the scan's own brightness, grain and resolution."
 ---
 
 <span class="kicker">Research area 1</span>

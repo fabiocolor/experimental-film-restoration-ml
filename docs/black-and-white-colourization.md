@@ -3,6 +3,7 @@ layout: default
 title: "Black-and-White Colourization"
 nav_order: 5
 permalink: /black-and-white-colourization/
+description: "Stock-matched colourization for panchromatic and orthochromatic black-and-white films, keeping the original recorded greyscale intact and documenting palette choices."
 ---
 
 <span class="kicker">Research area 5</span>

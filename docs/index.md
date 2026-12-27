@@ -11,6 +11,7 @@ nav_order: 0
     <a href="{{ '/research-status/' | relative_url }}" class="btn btn-primary">Where things stand</a>
     <a href="{{ '/how-the-workflows-work/' | relative_url }}" class="btn btn-outline">How the workflows work</a>
     <a href="{{ '/downloads/' | relative_url }}" class="btn btn-outline">Run it yourself</a>
+    <a href="{{ '/tools/' | relative_url }}" class="btn btn-outline">Free film restoration tools</a>
   </div>
 </div>
 
@@ -122,8 +123,8 @@ nav_order: 0
 
 ## Talks and writing
 
-- [Where things stand]({{ '/research-status/' | relative_url }}): what works, what doesn't yet, what can be reproduced, and what it costs in hardware and time. October 2026.
+- [Where things stand]({{ '/research-status/' | relative_url }}): what works, what doesn't yet, what can be reproduced, and what it costs in hardware and time. December 2026.
 - [How the workflows work]({{ '/how-the-workflows-work/' | relative_url }}): the ComfyUI graphs behind the examples, opened step by step.
 - [Talks]({{ '/talks/' | relative_url }}): companion pages for FIAT/IFTA 2026 (São Paulo) and SEAPAVAA 2026, and the AMIA 2026 workshop and poster (Pittsburgh).
 - [Exploring Experimental Machine Learning in Film Restoration](https://library.imaging.org/archiving/articles/22/1/35), *Archiving Conference* 22(1), 2025: the peer-reviewed paper behind the CopyCat workflow.
-- [Tools]({{ '/tools/' | relative_url }}) used alongside this research, each in its own repository.
+- [Free film restoration tools]({{ '/tools/' | relative_url }}): five open-source tools for gate weave, flicker, dust and faded colour.

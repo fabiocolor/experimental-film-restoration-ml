@@ -3,6 +3,7 @@ layout: default
 title: "How the Workflows Work"
 nav_order: 6.5
 permalink: /how-the-workflows-work/
+description: "Step-by-step breakdown of the ComfyUI graphs and AMIA 2026 poster process videos behind the experimental film restoration examples."
 ---
 
 # How the workflows work

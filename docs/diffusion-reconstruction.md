@@ -7,6 +7,7 @@ redirect_from:
   - /diffusion-reconstruction/
   - /upscaling/
   - /spatial-recovery/
+description: "Full-reel diffusion reconstruction for heavily damaged films where every frame is degraded, documented as a synthetic reconstruction rather than standard repair."
 ---
 
 <span class="kicker">Research area 4</span>

@@ -7,6 +7,7 @@ permalink: /temporal-cbcr/
 redirect_from:
   - /case-studies/
   - /research-evidence/CANDY_CANDY_CHROMA_COPYCAT/
+description: "Reference-based colour recovery for faded film scans using Temporal CbCr and Nuke CopyCat when a surviving DVD, telecine or overlapping element still holds colour."
 ---
 
 <span class="kicker">Research area 2</span>

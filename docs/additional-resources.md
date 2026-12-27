@@ -3,6 +3,7 @@ layout: default
 title: Additional Resources
 parent: Resources
 nav_order: 1
+description: "Background reading on archival film digitization, why colour prints fade, scanner setup and technical references for restoration."
 ---
 
 # Additional Resources

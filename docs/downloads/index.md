@@ -3,6 +3,7 @@ layout: default
 title: "Downloads"
 nav_order: 5.5
 permalink: /downloads/
+description: "Downloadable ComfyUI graphs and Nuke templates for experimental film restoration, with local GPU and Comfy Cloud requirements and verification notes."
 ---
 
 # Download kits

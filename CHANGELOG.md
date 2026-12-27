@@ -4,6 +4,12 @@ All notable changes to this repository are documented here.
 
 ## [Unreleased]
 
+### 27 December 2026: free film restoration tools guide, sitemap and page metadata
+
+- Rewrote the `/tools/` page as a plain starting guide covering all five free tools (FilmGate Stabilizer, Fabiocolor Deflicker, Advanced Dirt Removal, Faded Balancer Pro and Faded Balancer DCTL) in typical small-archive order, with host/CLI details, Resolve Free vs Studio notes, ADR's non-generative AI model clarification and licences. The address and redirects are unchanged.
+- Linked `/tools/` from the homepage hero, the Talks page (AMIA 2026), the bottom of the homepage and the repository README, and aligned the `research-status` dates (`December 2026` / `2 December 2026`).
+- Enabled `jekyll-sitemap` and added unique page descriptions across the main documentation pages.
+
 ### 7 December 2026 (later): process videos from the AMIA 2026 poster
 
 - How the workflows work now includes the five process videos from the AMIA 2026 poster, each in its own section.

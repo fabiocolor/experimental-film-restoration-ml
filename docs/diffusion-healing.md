@@ -5,6 +5,7 @@ nav_order: 3
 permalink: /diffusion-healing/
 redirect_from: 
   - /gap-filling/
+description: "Selective diffusion healing for nitrate decay, missing frames and broken emulsion, keeping every surviving pixel and recording every generated one."
 ---
 
 <span class="kicker">Research area 3</span>

@@ -3,6 +3,7 @@ layout: default
 title: Where Things Stand
 nav_order: 7
 permalink: /research-status/
+description: "Current status of Fabio Bedoya's open-weight machine-learning film restoration research: what works, what does not yet, hardware needs and reproducible kits."
 ---
 
 

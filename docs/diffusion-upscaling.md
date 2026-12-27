@@ -3,6 +3,7 @@ layout: default
 title: "Magnetic Tape Upscaling"
 nav_order: 6
 permalink: /diffusion-upscaling/
+description: "Experimental diffusion upscaling scoped strictly to video and magnetic-tape sources, never film. Current status and evidence boundaries."
 ---
 
 # Magnetic tape diffusion upscaling

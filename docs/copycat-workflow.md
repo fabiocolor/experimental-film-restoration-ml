@@ -11,6 +11,7 @@ redirect_from:
   - /research-evidence/README/
   - /research-evidence/COPYCAT_CHROMA_METHOD_TRAIL/
   - /research-evidence/DOCUMENTATION_BACKLOG_CHECKPOINT/
+description: "Step-by-step NukeX CopyCat workflow for transferring colour or spatial detail from a historical reference onto a faded film scan while preserving grain and brightness."
 ---
 
 # The CopyCat workflow
